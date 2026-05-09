@@ -1,0 +1,1338 @@
+{
+  "sector_id": "robotics",
+  "sector_name": "로봇/자동화",
+  "nodes": [
+    {
+      "id": "robot_automation_solution_integration",
+      "label": "로봇/자동화 솔루션 통합",
+      "level": 1,
+      "group": "midstream",
+      "tooltip": {
+        "summary": "다양한 로봇 하드웨어, 소프트웨어, 주변 시스템을 결합하여 고객 맞춤형 자동화 환경을 구축하는 핵심 노드입니다. 최종 사용자의 요구에 맞는 최적의 솔루션을 제공하여 산업 전반의 효율성을 극대화합니다.",
+        "market_trend": "글로벌 로봇 시장은 2023년 500억 달러를 넘어섰으며, 연평균 20% 이상 성장하여 2030년에는 2,000억 달러에 달할 것으로 전망됩니다.\n특히 AI 기반의 지능형 솔루션과 클라우드 연동을 통한 유연한 시스템 통합 수요가 급증하고 있습니다.\n산업별 맞춤형 솔루션 제공을 위한 기술 표준화 및 모듈화 노력이 활발하며, 구독형 서비스 모델도 확산 중입니다.",
+        "outlook": "생성형 AI 및 디지털 트윈 기술과의 융합을 통해 로봇 시스템의 자율성과 최적화가 더욱 가속화될 것입니다.\n제조업을 넘어 물류, 의료, 서비스 등 비제조업 분야로의 확장성이 가장 높은 영역으로, 산업 다각화에 따른 성장 잠재력이 큽니다.\n정부 정책 지원 및 기업의 ESG 경영 강화가 맞물려 스마트 팩토리, 물류 자동화 등 대규모 프로젝트 발주가 증가할 것으로 예상됩니다.",
+        "stocks": [
+          {
+            "name": "POSCO DX",
+            "ticker": "022100.KS",
+            "market": "KR",
+            "operating_margin": 4.1
+          },
+          {
+            "name": "두산로보틱스",
+            "ticker": "454910.KQ",
+            "market": "KR",
+            "operating_margin": -22.1
+          },
+          {
+            "name": "ABB",
+            "ticker": "ABB",
+            "market": "US",
+            "operating_margin": 13.9
+          },
+          {
+            "name": "Rockwell Automation",
+            "ticker": "ROK",
+            "market": "US",
+            "operating_margin": 20.3
+          }
+        ]
+      }
+    },
+    {
+      "id": "robot_hardware_manufacturing",
+      "label": "로봇 하드웨어 제조",
+      "level": 2,
+      "group": "midstream",
+      "tooltip": {
+        "summary": "로봇의 물리적 구동을 담당하는 핵심 부품(로봇 팔, 이동 플랫폼 등)을 설계하고 생산하는 노드입니다. 정밀성, 내구성, 경량화가 중요한 경쟁 요소이며, 비용 효율적인 생산이 전체 로봇 가격에 영향을 미칩니다.",
+        "market_trend": "협동 로봇 및 모바일 로봇 시장의 성장에 힘입어 다관절 로봇 팔 및 자율이동로봇(AMR) 플랫폼 수요가 증가하고 있습니다.\n첨단 금속 및 복합 소재 적용을 통해 로봇의 성능과 효율성을 높이는 연구가 활발하며, 모듈형 설계가 확산되고 있습니다.\n소형화 및 고중량 작업 가능한 로봇 개발 경쟁이 심화되고 있습니다. 특히, 가반하중 10kg 미만의 로봇이 전체 시장의 약 60%를 차지합니다.",
+        "outlook": "다양한 산업 환경에 적합한 특수 목적 로봇(방수, 방폭 등) 및 사람과 안전하게 협업하는 협동 로봇의 개발이 지속될 것입니다.\n생산 단가 절감 및 공급망 안정화를 위한 수직 계열화 및 지역 내 생산 체계 구축이 중요해질 것입니다.\n3D 프린팅 기술을 활용한 맞춤형 부품 생산 및 시제품 개발이 가속화되어 개발 사이클이 단축될 수 있습니다.",
+        "stocks": [
+          {
+            "name": "현대위아",
+            "ticker": "011210.KS",
+            "market": "KR",
+            "operating_margin": 1.7
+          },
+          {
+            "name": "로보티즈",
+            "ticker": "108490.KQ",
+            "market": "KR",
+            "operating_margin": -7.2
+          },
+          {
+            "name": "FANUC",
+            "ticker": "6954.T",
+            "market": "US",
+            "operating_margin": 22.1
+          },
+          {
+            "name": "KUKA AG",
+            "ticker": "KUK.DE",
+            "market": "US",
+            "operating_margin": 5.8
+          }
+        ]
+      }
+    },
+    {
+      "id": "ai_robot_control_software_platform",
+      "label": "AI 로봇 제어 SW/플랫폼",
+      "level": 2,
+      "group": "midstream",
+      "tooltip": {
+        "summary": "로봇의 인지, 판단, 제어를 담당하는 두뇌 역할을 하는 소프트웨어 및 운영체제입니다. AI 기반의 자율 학습 및 상황 인식 능력을 통해 로봇의 지능과 유연성을 결정하며, 하드웨어 성능을 극대화합니다.",
+        "market_trend": "ROS(Robot Operating System)와 같은 오픈소스 플랫폼을 넘어 클라우드 기반의 통합 AI 플랫폼 도입이 확산되고 있습니다.\n생성형 AI 모델을 로봇 제어에 적용하여 복잡한 작업 지시를 자연어 처리하고, 실시간 환경 변화에 대응하는 기술 개발이 활발합니다.\n엣지 AI 프로세싱을 통해 데이터 처리 지연을 최소화하고, 보안성을 강화하는 추세입니다.",
+        "outlook": "초거대 AI 모델 및 강화 학습 기술의 발전으로 로봇이 스스로 복잡한 작업을 계획하고 수행하는 자율성이 크게 향상될 것입니다.\n데이터 수집 및 분석을 통해 로봇의 운영 효율을 최적화하고, 예측 유지보수 기능을 제공하는 서비스형 소프트웨어(SaaS) 모델이 성장할 것입니다.\n가상 환경에서 로봇을 시뮬레이션하고 학습시키는 디지털 트윈 기술이 개발 및 배포 속도를 가속화할 것입니다.",
+        "stocks": [
+          {
+            "name": "네이버",
+            "ticker": "035420.KS",
+            "market": "KR",
+            "operating_margin": 7.4
+          },
+          {
+            "name": "카카오",
+            "ticker": "035720.KS",
+            "market": "KR",
+            "operating_margin": 5.0
+          },
+          {
+            "name": "NVIDIA",
+            "ticker": "NVDA",
+            "market": "US",
+            "operating_margin": 58.9
+          },
+          {
+            "name": "Google (Alphabet)",
+            "ticker": "GOOGL",
+            "market": "US",
+            "operating_margin": 26.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "robot_vision_sensors",
+      "label": "로봇 비전/센서",
+      "level": 2,
+      "group": "midstream",
+      "tooltip": {
+        "summary": "로봇이 주변 환경을 인식하고 사물을 감지하는 눈과 귀 역할을 하는 핵심 부품입니다. 고정밀 3D 비전, 라이다, 레이더, 촉각 센서 등 다양한 센서 기술이 융합되어 로봇의 인지 능력을 향상시킵니다.",
+        "market_trend": "고해상도 3D 비전 센서와 AI 기반 이미지 처리 기술이 발전하면서 로봇의 물체 인식 및 위치 추적 정확도가 99% 이상으로 향상되었습니다.\n산업용 로봇에 적용되는 비전 시스템 시장은 연평균 15% 이상 성장하며, 특히 딥러닝 기반의 불량 검사 및 조립 가이드 솔루션 수요가 큽니다.\nLiDAR, ToF(Time-of-Flight) 센서의 소형화 및 저가화가 진행되면서 모바일 로봇 및 서비스 로봇 적용이 확대되고 있습니다.",
+        "outlook": "다중 센서 융합 기술과 엣지 AI 프로세싱을 통해 로봇이 더욱 복잡하고 비정형적인 환경에서도 정밀하게 작업할 수 있게 될 것입니다.\n증강현실(AR) 및 가상현실(VR) 기술과의 연동을 통해 로봇 작업자의 원격 제어 및 모니터링 효율성이 극대화될 수 있습니다.\n생체 모방 센서 기술(예: 전자 피부) 개발로 로봇의 촉각 인지 능력이 향상되어 섬세한 작업이 가능해질 것입니다.",
+        "stocks": [
+          {
+            "name": "LG이노텍",
+            "ticker": "011070.KS",
+            "market": "KR",
+            "operating_margin": 2.5
+          },
+          {
+            "name": "자비스",
+            "ticker": "254120.KQ",
+            "market": "KR",
+            "operating_margin": -20.6
+          },
+          {
+            "name": "Cognex",
+            "ticker": "CGNX",
+            "market": "US",
+            "operating_margin": 23.3
+          },
+          {
+            "name": "Keyence",
+            "ticker": "6861.T",
+            "market": "US",
+            "operating_margin": 45.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "precision_reducers",
+      "label": "정밀 감속기",
+      "level": 2,
+      "group": "midstream",
+      "tooltip": {
+        "summary": "로봇 관절의 회전 속도를 줄이고 토크를 증폭시켜 로봇의 정밀한 움직임과 강력한 힘을 가능하게 하는 핵심 부품입니다. 로봇의 동작 정확도와 반복 정밀도를 결정하는 데 필수적입니다.",
+        "market_trend": "로봇용 정밀 감속기 시장은 일본 기업(Harmonic Drive, Nabtesco)이 80% 이상을 독점하고 있으며, 진입 장벽이 높은 고부가가치 산업입니다.\n글로벌 정밀 감속기 시장은 연간 10% 이상 성장하여 2028년 약 30억 달러 규모에 이를 것으로 예상됩니다.\n소형화, 경량화 및 백래시(Backlash) 최소화 기술 개발이 지속되고 있으며, 특히 협동 로봇 및 소형 로봇에 대한 수요가 증가하고 있습니다.",
+        "outlook": "국내외 기업들의 기술 독립 및 국산화 노력이 가속화될 것이며, 이는 로봇 생산 비용 절감 및 공급망 안정화에 기여할 것입니다.\n하모닉 드라이브, 사이클로이드 등 특정 방식 외에 새로운 구동 방식의 감속기 개발을 통해 효율성과 내구성이 개선될 수 있습니다.\n극한 환경(고온, 저온, 방진)에서도 안정적인 성능을 유지하는 특수 감속기 시장이 성장할 것으로 예상됩니다.",
+        "stocks": [
+          {
+            "name": "SPG",
+            "ticker": "058610.KQ",
+            "market": "KR",
+            "operating_margin": 4.6
+          },
+          {
+            "name": "에스비비테크",
+            "ticker": "365340.KQ",
+            "market": "KR",
+            "operating_margin": -63.7
+          },
+          {
+            "name": "Harmonic Drive Systems",
+            "ticker": "6324.T",
+            "market": "US",
+            "operating_margin": 14.5
+          },
+          {
+            "name": "Nabtesco",
+            "ticker": "6268.T",
+            "market": "US",
+            "operating_margin": 10.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "servo_motors_drives",
+      "label": "서보 모터/드라이브",
+      "level": 2,
+      "group": "midstream",
+      "tooltip": {
+        "summary": "로봇의 팔이나 이동 시스템을 정확하게 움직이고 제어하는 동력원입니다. 서보 모터는 정밀한 위치, 속도, 토크 제어를 담당하며, 서보 드라이브는 모터를 구동하고 제어하는 역할을 합니다.",
+        "market_trend": "산업용 로봇의 고속, 고정밀 움직임 요구가 증가함에 따라 고성능 서보 모터 및 드라이브 수요가 지속적으로 증가하고 있습니다.\n에너지 효율이 높은 영구자석형 동기 모터(PMSM) 기반의 서보 시스템이 주류를 이루며, 스마트 제어 알고리즘과의 융합이 확대되고 있습니다.\n최근에는 협동 로봇 및 서비스 로봇의 경량화 및 소형화 추세에 맞춰 저전력, 고효율 서보 시스템 개발이 가속화되고 있습니다.",
+        "outlook": "인공지능 기반의 예측 제어 기술이 적용되어 로봇의 동작 오차를 최소화하고, 응답성을 극대화하는 방향으로 발전할 것입니다.\n전력 소비 효율을 더욱 높이고, 발열 문제를 해결하는 신소재 적용 및 설계 기술이 중요해질 것입니다.\n통합된 단일 칩 솔루션(System-on-Chip) 형태로 서보 모터와 드라이브, 심지어 감속기까지 결합되어 로봇의 복잡성을 줄일 수 있습니다.",
+        "stocks": [
+          {
+            "name": "RS오토메이션",
+            "ticker": "140670.KQ",
+            "market": "KR",
+            "operating_margin": -11.4
+          },
+          {
+            "name": "S&T다이내믹스",
+            "ticker": "053950.KS",
+            "market": "KR",
+            "operating_margin": 1.7
+          },
+          {
+            "name": "Yaskawa Electric",
+            "ticker": "6506.T",
+            "market": "US",
+            "operating_margin": 12.8
+          },
+          {
+            "name": "Siemens AG",
+            "ticker": "SIE.DE",
+            "market": "US",
+            "operating_margin": 12.3
+          }
+        ]
+      }
+    },
+    {
+      "id": "automation_system_integration",
+      "label": "자동화 시스템 통합",
+      "level": 2,
+      "group": "midstream",
+      "tooltip": {
+        "summary": "다양한 자동화 장비(로봇, 컨베이어, PLC 등)와 정보 시스템을 연결하여 생산 공정 전체를 효율적으로 운영하는 시스템을 설계하고 구축하는 노드입니다. 스마트 팩토리 구현의 핵심 단계입니다.",
+        "market_trend": "글로벌 스마트 팩토리 시장은 연평균 10% 이상 성장하며, 공정 최적화 및 생산성 향상을 위한 통합 자동화 시스템 구축 수요가 큽니다.\nOT(운영 기술)와 IT(정보 기술)의 융합이 가속화되면서, 실시간 데이터 분석 및 제어 기능을 갖춘 MES(생산 실행 시스템) 도입이 확대되고 있습니다.\n특히, 중소기업을 위한 모듈형, 구독형 자동화 솔루션과 클라우드 기반의 유연한 시스템 통합 서비스가 주목받고 있습니다.",
+        "outlook": "디지털 트윈 기술을 활용하여 물리적 공정과 가상 공정을 실시간으로 동기화하고, 최적의 운영 시나리오를 시뮬레이션 및 적용하는 기술이 발전할 것입니다.\nAI 기반의 자율 최적화 시스템이 도입되어 생산 라인의 문제점을 스스로 진단하고 해결하며, 생산 계획을 유연하게 조정할 수 있게 될 것입니다.\n산업 보안 위협 증가에 대응하여 OT/IT 통합 보안 솔루션이 중요해질 것이며, 이는 신뢰성 높은 자동화 시스템 구축에 필수적입니다.",
+        "stocks": [
+          {
+            "name": "삼성SDS",
+            "ticker": "018260.KS",
+            "market": "KR",
+            "operating_margin": 5.9
+          },
+          {
+            "name": "한화테크윈",
+            "ticker": "012450.KS",
+            "market": "KR",
+            "operating_margin": null
+          },
+          {
+            "name": "Emerson Electric",
+            "ticker": "EMR",
+            "market": "US",
+            "operating_margin": 16.2
+          },
+          {
+            "name": "Honeywell",
+            "ticker": "HON",
+            "market": "US",
+            "operating_margin": 17.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "collaborative_robots",
+      "label": "협동 로봇",
+      "level": 2,
+      "group": "midstream",
+      "tooltip": {
+        "summary": "사람과 같은 공간에서 안전하게 상호작용하며 작업할 수 있도록 설계된 로봇입니다. 복잡하고 반복적인 작업을 보조하여 생산성을 높이고 작업자의 부담을 줄입니다.",
+        "market_trend": "협동 로봇 시장은 2023년 10억 달러를 넘어섰으며, 연평균 30% 이상의 고성장이 예상되어 2028년에는 약 80억 달러 규모에 이를 것으로 전망됩니다.\n안전 센서 및 충돌 감지 기술이 고도화되어 별도의 안전 펜스 없이 작업 가능한 영역이 확대되고 있습니다.\n다양한 작업에 쉽게 재배치하고 프로그래밍할 수 있는 유연성이 강점으로, 중소기업의 자동화 도입 장벽을 낮추는 역할을 합니다.",
+        "outlook": "AI 기반의 비전 시스템과 학습 능력이 강화되어, 사람의 작업 패턴을 관찰하고 스스로 학습하여 작업을 수행하는 자율 협동 로봇이 등장할 것입니다.\n더욱 가볍고 유연한 소재 및 설계 기술이 발전하여 이동성과 배치 용이성이 향상될 것이며, 이는 협동 로봇의 활용 범위를 넓힐 것입니다.\n산업 현장을 넘어 의료 보조, 재활, 교육 등 다양한 서비스 분야로의 확장이 기대되며, 특히 돌봄 분야에서 큰 성장이 예상됩니다.",
+        "stocks": [
+          {
+            "name": "두산로보틱스",
+            "ticker": "454910.KQ",
+            "market": "KR",
+            "operating_margin": -22.1
+          },
+          {
+            "name": "뉴로메카",
+            "ticker": "348340.KQ",
+            "market": "KR",
+            "operating_margin": -23.4
+          },
+          {
+            "name": "Universal Robots",
+            "ticker": "TER.CO (Parent)",
+            "market": "US",
+            "operating_margin": null
+          },
+          {
+            "name": "Rethink Robotics",
+            "ticker": null,
+            "market": "US",
+            "operating_margin": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "mobile_robots_amr_agv",
+      "label": "모바일 로봇 (AMR/AGV)",
+      "level": 2,
+      "group": "midstream",
+      "tooltip": {
+        "summary": "자율이동로봇(AMR)과 무인운반차(AGV)를 포함하는 로봇으로, 물류 및 생산 현장에서 자재나 제품을 자동으로 운반하며, 생산 라인 간의 연결성을 높이고 인력 의존도를 줄입니다.",
+        "market_trend": "글로벌 AMR/AGV 시장은 2023년 약 30억 달러 규모로, 연평균 25% 이상 성장하여 2030년에는 150억 달러에 달할 것으로 전망됩니다.\nAMR은 AGV보다 유연한 경로 설정 및 장애물 회피 능력으로 인해 물류센터 및 스마트 팩토리에서 빠르게 채택되고 있습니다.\n배터리 기술 및 충전 인프라 개선으로 장시간 운영이 가능해지고 있으며, 다수 로봇의 군집 제어 기술이 고도화되고 있습니다.",
+        "outlook": "실시간 환경 인식 및 딥러닝 기반 경로 최적화 기술이 발전하여, 로봇이 더욱 복잡하고 변화무쌍한 환경에서 효율적으로 자율 이동할 수 있게 될 것입니다.\n다양한 유형의 로봇(예: 로봇 팔이 장착된 AMR)과의 통합을 통해 운반을 넘어 피킹, 조립 등 복합적인 작업을 수행하는 능력이 강화될 것입니다.\n클라우드 기반의 중앙 관제 시스템을 통해 수백 대의 로봇을 효율적으로 관리하고, 데이터 분석을 통한 물류 흐름 최적화가 가능해질 것입니다.",
+        "stocks": [
+          {
+            "name": "유진로봇",
+            "ticker": "056080.KQ",
+            "market": "KR",
+            "operating_margin": -13.6
+          },
+          {
+            "name": "티로보틱스",
+            "ticker": "117730.KQ",
+            "market": "KR",
+            "operating_margin": -13.3
+          },
+          {
+            "name": "iRobot (Amazon)",
+            "ticker": "AMZN (Parent)",
+            "market": "US",
+            "operating_margin": null
+          },
+          {
+            "name": "Zebra Technologies",
+            "ticker": "ZBRA",
+            "market": "US",
+            "operating_margin": 10.6
+          }
+        ]
+      }
+    },
+    {
+      "id": "us_china_tech_hegemony",
+      "label": "미중 기술 패권 경쟁",
+      "level": 3,
+      "group": "macro",
+      "tooltip": {
+        "summary": "미국과 중국 간의 기술 주도권 경쟁은 핵심 부품 및 기술 공급망에 불확실성을 가중시키고, 각국의 로봇 및 자동화 산업 정책에 직접적인 영향을 미칩니다.",
+        "market_trend": "미국은 반도체법(CHIPS Act)과 인플레이션 감축법(IRA) 등을 통해 첨단 기술 및 제조 역량의 자국 내 유치를 장려하고 있습니다.\n중국은 '제조 2025'를 통해 로봇, AI 등 핵심 기술 분야의 자급률을 높이고 글로벌 선두 주자로 도약하려는 목표를 가지고 있습니다.\n이러한 경쟁은 특정 국가 또는 기업에 대한 기술 수출 통제 및 수입 규제로 이어져 글로벌 공급망에 교란을 초래하고 있습니다.",
+        "outlook": "각국 정부의 전략적 투자가 증가하면서 로봇 및 자동화 기술의 국산화 및 탈중국/탈미국화 노력이 가속화될 것입니다.\n기술 동맹 강화 또는 다변화된 공급망 구축을 통해 지정학적 리스크에 대비하는 기업들의 움직임이 더욱 활발해질 것입니다.\n첨단 로봇 기술 표준화 경쟁이 심화될 것이며, 이는 장기적으로 산업 생태계의 판도를 바꿀 수 있습니다.",
+        "stocks": []
+      }
+    },
+    {
+      "id": "global_inflation_high_interest_rates",
+      "label": "글로벌 인플레이션/고금리",
+      "level": 3,
+      "group": "macro",
+      "tooltip": {
+        "summary": "전 세계적인 인플레이션과 고금리 기조는 로봇 및 자동화 기업의 생산 비용, 투자 자금 조달 비용을 증가시켜 신규 투자 및 시장 확대에 영향을 미칩니다.",
+        "market_trend": "2022년 이후 주요국 중앙은행들의 금리 인상으로 기업의 차입 비용이 상승하고, 자본 지출(CapEx) 결정에 신중한 태도를 보이게 하고 있습니다.\n높은 인플레이션은 로봇 부품(반도체, 금속 등) 원자재 가격 상승으로 이어져 로봇 제조사의 수익성을 악화시키는 요인이 됩니다.\n소비 심리 위축 및 경기 둔화 우려로 인해 자동화 솔루션 도입을 위한 기업들의 초기 투자 부담이 커지고 있습니다.",
+        "outlook": "단기적으로는 기업 투자 위축으로 로봇 시장의 성장 속도가 조절될 수 있으나, 장기적으로는 인건비 절감 및 생산 효율화 압박이 커져 자동화 수요는 견고할 것입니다.\n고금리 환경은 투자 유치 난이도를 높여 스타트업 및 기술 개발 기업의 자금 조달에 어려움을 가중시킬 수 있습니다.\n인건비 상승 압력이 지속될 경우, 자동화 투자의 경제성이 더욱 부각되어 로봇/자동화 시장 성장의 촉매제가 될 수 있습니다.",
+        "stocks": []
+      }
+    },
+    {
+      "id": "government_robot_industry_promotion",
+      "label": "각국 정부 로봇 산업 육성 정책",
+      "level": 3,
+      "group": "macro",
+      "tooltip": {
+        "summary": "각국 정부의 로봇 산업 육성 정책은 연구 개발 투자, 보조금 지급, 세금 혜택 등을 통해 로봇 기술 혁신과 시장 성장을 촉진하며, 특정 분야의 로봇 수요를 창출합니다.",
+        "market_trend": "미국은 국방 및 첨단 제조 분야에서 로봇 기술 개발에 대규모 투자를 단행하고 있으며, EU는 Horizon Europe을 통해 AI 및 로봇 연구를 지원하고 있습니다.\n한국은 '첨단로봇 산업 비전과 전략'을 통해 2030년까지 로봇 산업 시장 규모를 15조 원으로 확대하고, 핵심 기술 개발 및 보급 확산을 추진 중입니다.\n이러한 정책은 로봇 기업의 투자 심리를 개선하고, 신기술 개발 및 상용화를 가속화하는 중요한 동인이 됩니다.",
+        "outlook": "국가 안보 및 핵심 산업 보호 차원에서 전략적으로 중요한 로봇 기술에 대한 정부의 직접적인 연구 개발 자금 지원이 확대될 것입니다.\n로봇 도입 기업에 대한 세제 혜택 및 보조금 지원을 통해 중소기업의 자동화 전환을 유도하고, 시장 확대를 촉진할 것입니다.\n공공 서비스(방역, 순찰, 재난 대응) 분야에서의 로봇 도입을 의무화하거나 장려하여 초기 시장을 형성하고 기술 검증 기회를 제공할 수 있습니다.",
+        "stocks": []
+      }
+    },
+    {
+      "id": "deglobalization_reshoring",
+      "label": "탈세계화 및 리쇼어링",
+      "level": 3,
+      "group": "macro",
+      "tooltip": {
+        "summary": "글로벌 공급망 재편과 자국 생산 회귀(리쇼어링) 추세는 해외 생산 시설의 국내 복귀를 유도하고, 이는 국내 스마트 팩토리 및 자동화 시스템 구축 수요를 증가시킵니다.",
+        "market_trend": "팬데믹 이후 공급망 불안정과 지정학적 리스크가 부각되면서, 미국, 유럽 등 주요국들이 핵심 산업의 국내 생산 회귀를 장려하고 있습니다.\n리쇼어링을 추진하는 기업들은 높은 국내 인건비 부담을 상쇄하기 위해 고도의 자동화 및 로봇 도입을 필수적으로 고려하고 있습니다.\n미국 제조 기업의 약 80%가 지난 2년간 리쇼어링을 검토했거나 이미 실행 중인 것으로 나타났습니다.",
+        "outlook": "자국 내 제조 거점 확충과 공급망 안정화가 기업 경쟁력의 핵심 요소로 부각되면서, 로봇 및 자동화 설비 투자가 더욱 활발해질 것입니다.\n첨단 로봇 기반의 스마트 팩토리 구축이 리쇼어링의 핵심 전략으로 자리매김하여, 국내외 자동화 솔루션 기업들에게 새로운 기회를 제공할 것입니다.\n지역별 특화된 자동화 기술 및 로봇 솔루션 개발이 가속화될 것이며, 이는 글로벌 시장의 다각화를 유도할 수 있습니다.",
+        "stocks": []
+      }
+    },
+    {
+      "id": "low_birth_rate_aging_society",
+      "label": "저출산/고령화 사회",
+      "level": 3,
+      "group": "macro",
+      "tooltip": {
+        "summary": "전 세계적인 저출산 및 고령화 추세는 노동력 부족 심화와 생산성 저하 문제로 이어지며, 이를 해결하기 위한 로봇 및 자동화 기술 도입의 강력한 동인으로 작용합니다.",
+        "market_trend": "한국, 일본, 유럽 등 주요 선진국들은 이미 고령화 사회에 진입했으며, 2050년에는 전 세계 인구의 20% 이상이 65세 이상이 될 것으로 예상됩니다.\n생산 가능 인구 감소로 인한 인력난은 제조, 물류, 서비스 등 전 산업 분야에서 로봇 및 자동화 도입을 촉진하는 핵심 요인입니다.\n특히 고령층의 건강 관리와 삶의 질 향상을 위한 의료, 헬스케어, 돌봄 로봇에 대한 수요가 빠르게 증가하고 있습니다.",
+        "outlook": "고령화 사회에 특화된 서비스 로봇(돌봄, 가사 보조, 재활) 및 의료 로봇 시장이 폭발적으로 성장할 것입니다.\n노동력 부족 문제를 해결하기 위한 스마트 팩토리, 물류 자동화 등 산업 전반의 로봇 도입이 가속화될 것입니다.\n인간과 로봇의 협업을 통해 고령층의 생산 활동 참여를 지원하고, 안전한 작업 환경을 제공하는 기술 개발이 중요해질 것입니다.",
+        "stocks": []
+      }
+    },
+    {
+      "id": "minimum_wage_labor_shortage",
+      "label": "최저임금 인상/노동력 부족",
+      "level": 3,
+      "group": "macro",
+      "tooltip": {
+        "summary": "최저임금의 지속적인 인상과 숙련된 노동력의 감소는 기업의 인건비 부담을 가중시키고 생산성을 저하시켜, 로봇 및 자동화 솔루션 도입을 통한 비용 절감 및 효율화의 필요성을 증대시킵니다.",
+        "market_trend": "미국, 유럽 등 선진국에서는 코로나19 팬데믹 이후 노동 시장의 구조적 변화로 인해 인력난이 심화되고 있으며, 임금 상승 압력이 지속되고 있습니다.\n특히 단순 반복 작업이 많은 제조업, 물류, 요식업 등에서 인력 확보의 어려움과 높은 이직률로 인해 로봇 도입이 적극적으로 검토되고 있습니다.\nOECD 국가들의 평균 최저임금은 지난 5년간 연평균 4% 이상 상승하며 기업의 자동화 투자 유인을 높이고 있습니다.",
+        "outlook": "인건비 상승 압박은 기업의 자동화 투자 수익률(ROI)을 더욱 매력적으로 만들어, 로봇 도입을 가속화하는 강력한 동기가 될 것입니다.\n단순 반복 작업뿐만 아니라, 육체적으로 힘들거나 위험한 작업 분야에서도 로봇 대체가 활발해질 것이며, 이는 작업 환경 개선에도 기여할 것입니다.\n스마트 팩토리, 물류 자동화, 서비스 로봇 시장의 성장을 견인하며, 로봇 기술의 발전과 보급을 촉진할 것입니다.",
+        "stocks": []
+      }
+    },
+    {
+      "id": "high_performance_ai_semiconductors",
+      "label": "고성능 반도체 (AI칩)",
+      "level": 3,
+      "group": "upstream",
+      "tooltip": {
+        "summary": "로봇의 복잡한 AI 연산, 이미지 처리, 센서 데이터 분석 등을 고속으로 처리하는 핵심 부품입니다. 로봇의 지능과 자율성을 구현하는 데 필수적인 하드웨어 기반을 제공합니다.",
+        "market_trend": "AI 반도체 시장은 엔비디아(NVIDIA)가 GPU 시장을 주도하고 있으며, 데이터센터 및 엣지 디바이스용 AI 칩 수요가 폭증하고 있습니다.\n로봇 애플리케이션에 특화된 저전력, 고성능 AI 칩 개발이 활발하며, 엣지 AI를 통해 실시간 응답성 및 보안성을 강화하고 있습니다.\n글로벌 AI 칩 시장은 2023년 500억 달러 규모로, 2030년에는 3,000억 달러 이상으로 성장할 것으로 예상됩니다.",
+        "outlook": "고성능 AI 칩의 발전은 로봇이 더욱 복잡한 환경에서 실시간으로 학습하고 추론하는 능력을 크게 향상시킬 것입니다.\n소형화 및 저전력화된 AI 칩은 서비스 로봇 및 웨어러블 로봇 등 다양한 모바일 플랫폼에 AI 기능을 탑재하는 것을 가능하게 할 것입니다.\nGPU뿐만 아니라 NPU(Neural Processing Unit) 등 다양한 AI 가속기 개발을 통해 로봇의 특정 AI 작업 처리 효율이 극대화될 것입니다.",
+        "stocks": [
+          {
+            "name": "삼성전자",
+            "ticker": "005930.KS",
+            "market": "KR",
+            "operating_margin": 6.9
+          },
+          {
+            "name": "SK하이닉스",
+            "ticker": "000660.KS",
+            "market": "KR",
+            "operating_margin": 10.3
+          },
+          {
+            "name": "NVIDIA",
+            "ticker": "NVDA",
+            "market": "US",
+            "operating_margin": 58.9
+          },
+          {
+            "name": "TSMC",
+            "ticker": "TSM",
+            "market": "US",
+            "operating_margin": 39.8
+          }
+        ]
+      }
+    },
+    {
+      "id": "advanced_metals_composite_materials",
+      "label": "첨단 금속/복합 소재",
+      "level": 3,
+      "group": "upstream",
+      "tooltip": {
+        "summary": "로봇의 경량화, 내구성, 강도를 높이는 데 사용되는 티타늄, 알루미늄 합금, 탄소섬유 복합재 등입니다. 로봇의 성능 및 수명, 그리고 에너지 효율에 직접적인 영향을 미칩니다.",
+        "market_trend": "로봇 시장의 성장에 따라 티타늄, 알루미늄 합금, 탄소섬유 복합재 등 경량 고강도 소재 수요가 증가하고 있습니다.\n최근에는 로봇의 유연성과 충격 흡수 능력을 향상시키는 스마트 소재(예: 형상기억합금, 압전 소재) 개발이 활발합니다.\n재활용 및 친환경 공정이 가능한 소재 개발을 통해 ESG 경영 요구에 부합하려는 노력이 확대되고 있습니다.",
+        "outlook": "나노 기술 및 신소재 공정 기술 발전을 통해 로봇의 경량화 및 고강도화가 더욱 가속화될 것이며, 이는 로봇의 가반하중 증가 및 이동 속도 향상에 기여할 것입니다.\n자가 복구 기능이나 온도/압력 변화에 반응하는 지능형 소재가 로봇에 적용되어 로봇의 내구성과 자율 유지보수 기능이 향상될 수 있습니다.\n생체 모방 소재 기술 개발을 통해 인간 피부와 유사한 촉각 및 유연성을 갖춘 로봇 외피 제작이 가능해질 것입니다.",
+        "stocks": [
+          {
+            "name": "포스코홀딩스",
+            "ticker": "005490.KS",
+            "market": "KR",
+            "operating_margin": 10.4
+          },
+          {
+            "name": "LG화학",
+            "ticker": "051910.KS",
+            "market": "KR",
+            "operating_margin": 4.1
+          },
+          {
+            "name": "Teijin Ltd.",
+            "ticker": "3401.T",
+            "market": "US",
+            "operating_margin": 4.5
+          },
+          {
+            "name": "DuPont de Nemours",
+            "ticker": "DD",
+            "market": "US",
+            "operating_margin": 17.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "battery_power_systems",
+      "label": "배터리/전력 시스템",
+      "level": 3,
+      "group": "upstream",
+      "tooltip": {
+        "summary": "모바일 로봇 및 서비스 로봇에 안정적인 전력을 공급하는 리튬이온 배터리, 충전 시스템, 전력 관리 솔루션입니다. 로봇의 운용 시간 및 효율성에 결정적인 영향을 미칩니다.",
+        "market_trend": "글로벌 모바일 로봇 시장의 성장에 따라 고용량, 고출력 리튬이온 배터리 및 무선 충전 시스템 수요가 급증하고 있습니다.\n배터리 관리 시스템(BMS) 기술이 발전하여 배터리 수명 연장 및 안전성이 향상되고 있으며, 충전 시간 단축 기술도 빠르게 개발되고 있습니다.\n특히, 물류 로봇 및 배달 로봇에 적용되는 배터리팩은 하루 종일 운영이 가능한 수준의 에너지 밀도와 빠른 충전 속도가 요구됩니다.",
+        "outlook": "전고체 배터리, 리튬황 배터리 등 차세대 배터리 기술의 상용화는 로봇의 에너지 밀도를 혁신적으로 높여 운용 시간을 대폭 연장할 것입니다.\n고속 무선 충전 및 배터리 교체(Swap) 시스템이 더욱 보편화되어 로봇의 가동 중단 시간을 최소화하고 운영 효율을 극대화할 것입니다.\n태양광 등 신재생 에너지와의 연계를 통해 로봇 충전 인프라를 구축하고, 지속 가능한 로봇 운영 모델을 개발할 수 있습니다.",
+        "stocks": [
+          {
+            "name": "LG에너지솔루션",
+            "ticker": "373220.KS",
+            "market": "KR",
+            "operating_margin": 6.3
+          },
+          {
+            "name": "삼성SDI",
+            "ticker": "006400.KS",
+            "market": "KR",
+            "operating_margin": 6.8
+          },
+          {
+            "name": "Panasonic Holdings",
+            "ticker": "6752.T",
+            "market": "US",
+            "operating_margin": 4.5
+          },
+          {
+            "name": "CATL",
+            "ticker": "300750.SZ",
+            "market": "US",
+            "operating_margin": 13.9
+          }
+        ]
+      }
+    },
+    {
+      "id": "precision_component_machining",
+      "label": "정밀 부품 가공 기술",
+      "level": 3,
+      "group": "upstream",
+      "tooltip": {
+        "summary": "로봇의 정밀한 움직임과 조립을 가능하게 하는 기어, 베어링, 샤프트 등 미세 부품을 고도로 정밀하게 가공하는 기술입니다. 로봇의 성능과 내구성을 좌우하는 핵심 기반 기술입니다.",
+        "market_trend": "로봇 관절에 들어가는 감속기, 모터 부품 등은 ㎛(마이크로미터) 단위의 초정밀 가공이 요구되며, 이는 높은 기술력을 필요로 합니다.\n5축 가공기, 레이저 가공, 방전 가공 등 첨단 장비와 기술이 접목되어 복잡한 형상의 부품을 고정밀로 생산하고 있습니다.\n항공우주, 의료기기 분야에서 요구되는 수준의 정밀 가공 기술이 로봇 부품 제조에도 점차 확대 적용되고 있습니다.",
+        "outlook": "AI 기반의 스마트 가공 시스템이 도입되어 가공 오류를 실시간으로 예측하고 보정하며, 생산성을 극대화할 것입니다.\n나노 스케일의 정밀 가공 기술과 미세 조립 기술이 발전하여 로봇의 소형화 및 초정밀화가 더욱 가속화될 것입니다.\n소재 특성에 최적화된 가공 공법 및 표면 처리 기술 개발을 통해 부품의 내마모성 및 수명이 획기적으로 향상될 수 있습니다.",
+        "stocks": [
+          {
+            "name": "아진엑스텍",
+            "ticker": "059120.KQ",
+            "market": "KR",
+            "operating_margin": 6.9
+          },
+          {
+            "name": "신성이엔지",
+            "ticker": "053910.KS",
+            "market": "KR",
+            "operating_margin": 1.9
+          },
+          {
+            "name": "DMG Mori",
+            "ticker": "6141.T",
+            "market": "US",
+            "operating_margin": 8.1
+          },
+          {
+            "name": "GF Machining Solutions",
+            "ticker": "GEF.VX (Parent)",
+            "market": "US",
+            "operating_margin": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "smart_factory",
+      "label": "스마트 팩토리",
+      "level": 3,
+      "group": "downstream",
+      "tooltip": {
+        "summary": "제조 공정 전반에 걸쳐 로봇, AI, IoT, 빅데이터 기술을 융합하여 생산 효율성을 극대화하고, 불량률을 최소화하며, 유연한 생산이 가능한 지능형 공장입니다.",
+        "market_trend": "글로벌 스마트 팩토리 시장은 연평균 10% 이상 성장하여 2028년에는 1,500억 달러 규모에 이를 것으로 예상됩니다.\n특히 로봇 기반의 자동화 라인, 실시간 생산 데이터 분석, 예측 유지보수 시스템 도입이 확산되고 있습니다.\n제조업 경쟁력 강화와 인력난 해소를 위해 국내 대기업뿐 아니라 중소기업에서도 스마트 팩토리 구축을 적극 추진하고 있습니다.",
+        "outlook": "디지털 트윈 기술과 생성형 AI의 결합을 통해 공장 전체의 운영을 가상 환경에서 시뮬레이션하고 최적화하여, 예측 불가능한 상황에도 유연하게 대응할 수 있게 될 것입니다.\n사람의 개입을 최소화하고 로봇과 AI가 자율적으로 생산 계획을 수립하고 실행하는 '다크 팩토리' 모델이 점차 현실화될 것입니다.\n맞춤형 대량 생산(Mass Customization)이 가능해지며, 이는 고객 요구 변화에 빠르게 대응하고 제품 경쟁력을 높이는 핵심 전략이 될 것입니다.",
+        "stocks": [
+          {
+            "name": "삼성SDS",
+            "ticker": "018260.KS",
+            "market": "KR",
+            "operating_margin": 5.9
+          },
+          {
+            "name": "현대로템",
+            "ticker": "064350.KS",
+            "market": "KR",
+            "operating_margin": 2.2
+          },
+          {
+            "name": "Siemens AG",
+            "ticker": "SIE.DE",
+            "market": "US",
+            "operating_margin": 12.3
+          },
+          {
+            "name": "Schneider Electric",
+            "ticker": "SU.PA",
+            "market": "US",
+            "operating_margin": 17.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "logistics_distribution_automation",
+      "label": "물류/유통 자동화",
+      "level": 3,
+      "group": "downstream",
+      "tooltip": {
+        "summary": "물류센터 및 유통 과정에서 상품의 입고, 보관, 분류, 피킹, 출고에 이르는 전 과정을 로봇 및 자동화 시스템으로 처리하여 운영 효율과 정확성을 높입니다.",
+        "market_trend": "전자상거래 시장의 폭발적인 성장과 인력난 심화로 물류 자동화 수요가 급증하고 있으며, 글로벌 시장은 연평균 15% 이상 성장 중입니다.\n자율이동로봇(AMR), 로봇 팔 기반의 자동 피킹 시스템, 자동 창고 시스템(AS/RS) 도입이 확산되고 있습니다.\n특히 콜드체인 물류, 신선식품 배송 등 특수 물류 분야에서의 자동화 수요가 빠르게 증가하고 있습니다.",
+        "outlook": "AI 기반의 물류 최적화 알고리즘이 발전하여 실시간 재고 관리, 배송 경로 최적화, 수요 예측 등이 더욱 정교해질 것입니다.\n드론, 자율주행 배송 로봇 등 라스트마일(Last-Mile) 배송 자동화 기술이 상용화되어 물류 비용을 절감하고 배송 속도를 높일 것입니다.\n수십, 수백 대의 모바일 로봇을 효율적으로 제어하고 관리하는 로봇 군집 지능 기술이 발전하여 물류 처리 능력이 획기적으로 향상될 것입니다.",
+        "stocks": [
+          {
+            "name": "CJ대한통운",
+            "ticker": "000120.KS",
+            "market": "KR",
+            "operating_margin": 3.7
+          },
+          {
+            "name": "큐렉소",
+            "ticker": "060280.KQ",
+            "market": "KR",
+            "operating_margin": -13.0
+          },
+          {
+            "name": "Amazon",
+            "ticker": "AMZN",
+            "market": "US",
+            "operating_margin": 5.6
+          },
+          {
+            "name": "Daifuku",
+            "ticker": "6390.T",
+            "market": "US",
+            "operating_margin": 7.8
+          }
+        ]
+      }
+    },
+    {
+      "id": "medical_healthcare_robots",
+      "label": "의료/헬스케어 로봇",
+      "level": 3,
+      "group": "downstream",
+      "tooltip": {
+        "summary": "수술 보조, 재활 치료, 간병, 약물 전달 등 의료 및 헬스케어 분야에서 활용되는 로봇입니다. 의료진의 업무 부담을 줄이고 환자의 회복을 돕는 역할을 합니다.",
+        "market_trend": "글로벌 의료 로봇 시장은 2023년 150억 달러를 넘었으며, 연평균 20% 이상 성장하여 2030년에는 800억 달러 규모에 이를 것으로 예상됩니다.\n특히 수술 로봇(다빈치 로봇 등)은 정밀성과 최소 침습 수술을 가능하게 하여 환자 회복 기간 단축에 기여하고 있습니다.\n고령화 사회 심화로 간병 로봇, 재활 로봇, 웨어러블 로봇 등 돌봄 및 보조 로봇 수요가 빠르게 증가하고 있습니다.",
+        "outlook": "AI 기반의 정밀 수술 로봇은 의사의 수술 계획을 보조하고, 실시간으로 환자 상태를 분석하여 수술 정확도와 안전성을 더욱 높일 것입니다.\n개인 맞춤형 재활 로봇 및 웨어러블 로봇이 발전하여 환자의 상태에 따라 최적화된 치료를 제공하고, 가정에서도 효과적인 재활이 가능해질 것입니다.\n원격 진료 및 로봇 기반의 비대면 의료 서비스가 확대되어 의료 접근성을 높이고, 의료 인력 부족 문제 해결에 기여할 것입니다.",
+        "stocks": [
+          {
+            "name": "큐렉소",
+            "ticker": "060280.KQ",
+            "market": "KR",
+            "operating_margin": -13.0
+          },
+          {
+            "name": "고영테크놀러지",
+            "ticker": "098460.KQ",
+            "market": "KR",
+            "operating_margin": 9.1
+          },
+          {
+            "name": "Intuitive Surgical",
+            "ticker": "ISRG",
+            "market": "US",
+            "operating_margin": 33.1
+          },
+          {
+            "name": "Stryker",
+            "ticker": "SYK",
+            "market": "US",
+            "operating_margin": 19.3
+          }
+        ]
+      }
+    },
+    {
+      "id": "service_robots",
+      "label": "서비스 로봇 (서빙/청소/안내)",
+      "level": 3,
+      "group": "downstream",
+      "tooltip": {
+        "summary": "호텔, 식당, 공항, 가정 등 다양한 서비스 분야에서 사람을 대신하여 청소, 서빙, 안내, 보안 등 반복적이고 일상적인 업무를 수행하는 로봇입니다. 인건비 절감과 서비스 품질 향상에 기여합니다.",
+        "market_trend": "글로벌 서비스 로봇 시장은 2023년 200억 달러를 넘어섰으며, 연평균 25% 이상 성장하여 2030년에는 1,000억 달러 규모에 이를 것으로 예상됩니다.\n식음료(F&B) 분야의 서빙 로봇, 건물 관리 및 청소 로봇, 안내 로봇 도입이 빠르게 확산되고 있습니다.\nAI 기반의 음성 인식 및 자연어 처리 기술 발전으로 로봇과의 상호작용이 더욱 자연스러워지고 있습니다.",
+        "outlook": "생성형 AI 기술의 발전으로 로봇이 더욱 복잡한 대화와 상황 인지를 통해 고도화된 고객 맞춤형 서비스를 제공할 수 있게 될 것입니다.\n다양한 형태의 서비스 로봇(예: 배달 로봇, 교육 로봇)이 등장하여 도시 생활의 편리성을 높이고, 새로운 비즈니스 모델을 창출할 것입니다.\n공공장소에서의 안전 및 보안 감시, 비상 상황 대응 등 사람의 접근이 어려운 환경에서 로봇의 활용도가 더욱 커질 것입니다.",
+        "stocks": [
+          {
+            "name": "유진로봇",
+            "ticker": "056080.KQ",
+            "market": "KR",
+            "operating_margin": -13.6
+          },
+          {
+            "name": "퓨처메인",
+            "ticker": "355810.KQ",
+            "market": "KR",
+            "operating_margin": -48.7
+          },
+          {
+            "name": "SoftBank Group (via Robotics)",
+            "ticker": "9984.T",
+            "market": "US",
+            "operating_margin": 10.5
+          },
+          {
+            "name": "Boston Dynamics (Hyundai Motor Co. subsidiary)",
+            "ticker": "005380.KS (Parent)",
+            "market": "US",
+            "operating_margin": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "defense_disaster_safety_robots",
+      "label": "국방/재난 안전 로봇",
+      "level": 3,
+      "group": "downstream",
+      "tooltip": {
+        "summary": "군사 작전, 폭발물 처리, 재난 현장 수색 및 구조, 유해 물질 제거 등 인간이 수행하기 위험하거나 어려운 임무를 수행하는 로봇입니다. 인명 피해를 최소화하고 효율적인 대응을 가능하게 합니다.",
+        "market_trend": "전 세계적으로 테러, 자연재해, 산업 재해 발생 빈도가 증가하면서 국방 및 안전 분야 로봇 수요가 급증하고 있습니다.\n폭발물 탐지 및 제거 로봇, 무인 수색 로봇, 화재 진압 로봇 등 다양한 특수 목적 로봇의 개발 및 도입이 활발합니다.\n특히 AI 기반의 자율 비행 드론과 무인 지상 차량(UGV)은 감시, 정찰, 전투 지원 등 국방 분야에서 핵심적인 역할을 수행하고 있습니다.",
+        "outlook": "다중 로봇 시스템 및 협업 기술 발전을 통해 재난 현장에서 더 넓은 지역을 동시에 수색하고, 복잡한 임무를 분담하여 수행하는 능력이 향상될 것입니다.\n극심한 환경(방사능, 유독가스, 심해 등)에서도 작동 가능한 고내열, 방수, 방폭 성능을 갖춘 특수 로봇 개발이 가속화될 것입니다.\nAI 기반의 상황 인지 및 의사결정 능력을 갖춘 자율 로봇이 발전하여, 인간의 개입 없이도 위험 상황에 신속하고 정확하게 대응할 수 있게 될 것입니다.",
+        "stocks": [
+          {
+            "name": "LIG넥스원",
+            "ticker": "079550.KS",
+            "market": "KR",
+            "operating_margin": 5.9
+          },
+          {
+            "name": "한화에어로스페이스",
+            "ticker": "012450.KS",
+            "market": "KR",
+            "operating_margin": 8.0
+          },
+          {
+            "name": "Lockheed Martin",
+            "ticker": "LMT",
+            "market": "US",
+            "operating_margin": 11.1
+          },
+          {
+            "name": "Raytheon Technologies",
+            "ticker": "RTX",
+            "market": "US",
+            "operating_margin": 11.8
+          }
+        ]
+      }
+    },
+    {
+      "id": "low_cost_human_labor",
+      "label": "저숙련 저가 인력",
+      "level": 4,
+      "group": "substitute",
+      "tooltip": {
+        "summary": "자동화 및 로봇 도입의 주된 대안으로, 특히 비용에 민감한 산업에서 저렴한 인건비를 활용하는 전략입니다. 로봇 도입의 초기 투자 비용과 비교하여 경제성을 판단하는 기준이 됩니다.",
+        "market_trend": "개발도상국 등 일부 지역에서는 여전히 저렴하고 풍부한 노동력이 로봇 자동화에 대한 강력한 대체재로 작용하고 있습니다.\n팬데믹 이후 노동 시장의 구조적 변화와 최저임금 인상 압력으로 저가 인력의 확보가 점차 어려워지고 있습니다.\n단순 반복 작업뿐 아니라 복잡하고 섬세한 작업에서도 인간의 유연성과 적응력은 여전히 로봇보다 우월한 경우가 많습니다.",
+        "outlook": "인건비 상승과 노동력 부족 문제가 전 세계적으로 심화되면서, 장기적으로는 저가 인력만으로 산업 경쟁력을 유지하기 어려워질 것입니다.\n로봇 및 자동화 기술의 발전과 가격 하락은 점차 인간 노동의 경제적 우위를 잠식할 것이며, 특히 단순 반복 작업은 빠르게 대체될 것입니다.\n인간은 로봇이 수행하기 어려운 창의적이고 문제 해결 중심의 고부가가치 작업으로 전환될 것이며, 로봇과의 협업 능력이 중요해질 것입니다.",
+        "stocks": []
+      }
+    },
+    {
+      "id": "iot_based_light_automation",
+      "label": "IoT 기반 경량 자동화",
+      "level": 4,
+      "group": "substitute",
+      "tooltip": {
+        "summary": "값싼 IoT 센서와 클라우드 기반의 소프트웨어를 활용하여 비교적 저렴한 비용으로 생산 및 운영 프로세스를 자동화하는 방식입니다. 대규모 로봇 시스템 도입이 부담스러운 중소기업의 대안이 될 수 있습니다.",
+        "market_trend": "산업용 IoT(IIoT) 시장은 연평균 20% 이상 성장하며, 기존의 대규모 자동화 시스템보다 유연하고 비용 효율적인 경량 자동화 솔루션 수요가 증가하고 있습니다.\n다양한 스마트 센서와 무선 통신 기술의 발전으로 기존 설비에 손쉽게 부착하여 데이터를 수집하고 제어하는 것이 가능해졌습니다.\n클라우드 기반의 구독형 소프트웨어(SaaS) 형태로 제공되어 초기 투자 비용 부담을 줄이는 모델이 확산되고 있습니다.",
+        "outlook": "엣지 컴퓨팅 및 AI 기술이 결합되어 IoT 디바이스 자체에서 실시간 데이터 분석 및 자율 제어가 가능해지며, 더욱 지능적인 경량 자동화 시스템이 구현될 것입니다.\n블록체인 기술을 활용하여 IoT 데이터의 보안성과 신뢰성을 강화하고, 데이터 공유를 통해 산업 생태계의 효율성을 높일 수 있습니다.\n경량 자동화 시스템은 로봇 자동화와 상호 보완적으로 발전하여, 로봇이 수행하기 어려운 간접 영역에서의 자동화를 가능하게 할 것입니다.",
+        "stocks": [
+          {
+            "name": "코콤",
+            "ticker": "014580.KS",
+            "market": "KR",
+            "operating_margin": 8.1
+          },
+          {
+            "name": "케이씨에스",
+            "ticker": "115500.KQ",
+            "market": "KR",
+            "operating_margin": 2.5
+          },
+          {
+            "name": "PTC Inc.",
+            "ticker": "PTC",
+            "market": "US",
+            "operating_margin": 20.2
+          },
+          {
+            "name": "Advantech Co.",
+            "ticker": "2395.TW",
+            "market": "US",
+            "operating_margin": 15.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "3d_printing_on_demand",
+      "label": "3D 프린팅 온디맨드 생산",
+      "level": 4,
+      "group": "substitute",
+      "tooltip": {
+        "summary": "3D 프린팅 기술을 활용하여 필요한 부품이나 제품을 즉시 생산하는 방식입니다. 소량 다품종 생산이나 맞춤형 제품 제작에 유리하며, 로봇 조립 공정의 일부를 대체하거나 보완할 수 있습니다.",
+        "market_trend": "글로벌 3D 프린팅 시장은 연평균 20% 이상 성장하여 2028년에는 500억 달러 규모에 이를 것으로 전망됩니다.\n금속 3D 프린팅 기술의 발전으로 항공우주, 의료 분야에서 복잡하고 정밀한 부품 생산에 활용도가 높아지고 있습니다.\n온디맨드 생산을 통해 재고 비용을 절감하고, 공급망 위험을 분산하는 대안으로 주목받고 있습니다.",
+        "outlook": "다양한 소재(금속, 플라스틱, 세라믹 등)와 복합 소재를 활용한 3D 프린팅 기술이 발전하여, 로봇 부품 및 완제품 생산에 더욱 폭넓게 활용될 것입니다.\nAI 기반의 3D 설계 최적화 및 프린팅 공정 제어 기술이 발전하여 생산 속도와 품질을 향상시키고, 불량률을 최소화할 것입니다.\n분산형 3D 프린팅 네트워크를 통해 전 세계 어디서든 필요한 부품을 즉시 생산할 수 있게 되어, 물류 및 생산 효율성을 극대화할 것입니다.",
+        "stocks": [
+          {
+            "name": "신도리코",
+            "ticker": "029530.KS",
+            "market": "KR",
+            "operating_margin": 2.9
+          },
+          {
+            "name": "모아데이타",
+            "ticker": "396770.KQ",
+            "market": "KR",
+            "operating_margin": -13.1
+          },
+          {
+            "name": "3D Systems",
+            "ticker": "DDD",
+            "market": "US",
+            "operating_margin": -14.2
+          },
+          {
+            "name": "Stratasys",
+            "ticker": "SSYS",
+            "market": "US",
+            "operating_margin": -10.3
+          }
+        ]
+      }
+    },
+    {
+      "id": "remote_work_collaboration",
+      "label": "재택근무/원격 협업 플랫폼",
+      "level": 4,
+      "group": "substitute",
+      "tooltip": {
+        "summary": "원격 근무 환경을 지원하는 소프트웨어 및 플랫폼으로, 물리적 노동력의 필요성을 줄이고 업무 효율성을 유지하는 대안이 될 수 있습니다. 특정 서비스 로봇의 역할을 대체하거나 보완합니다.",
+        "market_trend": "팬데믹 이후 재택근무 및 원격 협업이 보편화되면서 Zoom, Microsoft Teams 등 관련 플랫폼 시장이 급성장했습니다.\n가상현실(VR) 및 증강현실(AR) 기술이 접목된 협업 도구들이 등장하여 원격 환경에서의 몰입감과 상호작용성을 높이고 있습니다.\n원격 교육, 원격 의료, 가상 오피스 등 다양한 분야에서 활용도가 확대되고 있으며, 노동력 부족 문제의 한 가지 해결책으로도 기능합니다.",
+        "outlook": "메타버스 기술과의 융합을 통해 더욱 현실감 있고 몰입감 높은 원격 협업 환경이 구축될 것이며, 이는 물리적 이동의 필요성을 더욱 줄일 것입니다.\nAI 기반의 회의록 작성, 실시간 번역, 업무 추천 기능 등이 강화되어 원격 업무의 생산성이 극대화될 것입니다.\n원격 로봇 제어 및 유지보수 플랫폼과의 연동을 통해 숙련된 인력이 물리적 현장에 없어도 로봇 시스템을 관리하고 문제를 해결할 수 있게 될 것입니다.",
+        "stocks": [
+          {
+            "name": "알체라",
+            "ticker": "347860.KQ",
+            "market": "KR",
+            "operating_margin": -38.6
+          },
+          {
+            "name": "한글과컴퓨터",
+            "ticker": "030520.KS",
+            "market": "KR",
+            "operating_margin": 10.5
+          },
+          {
+            "name": "Zoom Video Communications",
+            "ticker": "ZM",
+            "market": "US",
+            "operating_margin": 19.3
+          },
+          {
+            "name": "Microsoft",
+            "ticker": "MSFT",
+            "market": "US",
+            "operating_margin": 42.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "modular_subscription_robotics",
+      "label": "모듈형/구독형 로봇 솔루션",
+      "level": 4,
+      "group": "substitute",
+      "tooltip": {
+        "summary": "로봇 하드웨어 또는 소프트웨어를 모듈 형태로 제공하고, 월별/연간 구독료를 받는 서비스 모델입니다. 로봇 도입의 초기 투자 부담을 줄여 대규모 자동화 시스템의 대안이 될 수 있습니다.",
+        "market_trend": "로봇as-a-Service(RaaS) 시장은 연평균 30% 이상 성장하며, 특히 중소기업을 중심으로 빠르게 확산되고 있습니다.\n소프트웨어뿐 아니라 하드웨어까지 구독 형태로 제공되어, 기업들은 로봇 유지보수 및 업그레이드 부담 없이 최신 기술을 활용할 수 있습니다.\n모듈형 로봇은 필요에 따라 기능을 확장하거나 변경하기 용이하여 다양한 산업 환경에 유연하게 적용될 수 있습니다.",
+        "outlook": "다양한 로봇 애플리케이션을 위한 표준화된 모듈 및 플랫폼 개발이 가속화되어, 로봇 시스템의 구축 및 재배치 비용이 더욱 절감될 것입니다.\nAI 기반의 예측 유지보수 및 원격 진단 서비스가 구독 모델에 통합되어 로봇의 가동률을 극대화하고 운영 효율성을 높일 것입니다.\nRaaS 모델은 초기 비용 부담으로 로봇 도입을 주저했던 기업들에게 자동화의 문턱을 낮춰주어, 시장 저변 확대를 이끌 것입니다.",
+        "stocks": [
+          {
+            "name": "고영테크놀러지",
+            "ticker": "098460.KQ",
+            "market": "KR",
+            "operating_margin": 9.1
+          },
+          {
+            "name": "에브리봇",
+            "ticker": "270660.KQ",
+            "market": "KR",
+            "operating_margin": 6.8
+          },
+          {
+            "name": "Teradyne (Universal Robots Parent)",
+            "ticker": "TER",
+            "market": "US",
+            "operating_margin": 26.2
+          },
+          {
+            "name": "UiPath",
+            "ticker": "PATH",
+            "market": "US",
+            "operating_margin": -13.5
+          }
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "robot_hardware_manufacturing",
+      "to": "robot_automation_solution_integration",
+      "type": "supply",
+      "weight": 4
+    },
+    {
+      "from": "ai_robot_control_software_platform",
+      "to": "robot_automation_solution_integration",
+      "type": "supply",
+      "weight": 5
+    },
+    {
+      "from": "robot_vision_sensors",
+      "to": "ai_robot_control_software_platform",
+      "type": "supply",
+      "weight": 4
+    },
+    {
+      "from": "precision_reducers",
+      "to": "robot_hardware_manufacturing",
+      "type": "supply",
+      "weight": 4
+    },
+    {
+      "from": "servo_motors_drives",
+      "to": "robot_hardware_manufacturing",
+      "type": "supply",
+      "weight": 4
+    },
+    {
+      "from": "automation_system_integration",
+      "to": "robot_automation_solution_integration",
+      "type": "supply",
+      "weight": 4
+    },
+    {
+      "from": "collaborative_robots",
+      "to": "robot_automation_solution_integration",
+      "type": "supply",
+      "weight": 3
+    },
+    {
+      "from": "mobile_robots_amr_agv",
+      "to": "robot_automation_solution_integration",
+      "type": "supply",
+      "weight": 3
+    },
+    {
+      "from": "robot_automation_solution_integration",
+      "to": "smart_factory",
+      "type": "demand",
+      "weight": 5
+    },
+    {
+      "from": "robot_automation_solution_integration",
+      "to": "logistics_distribution_automation",
+      "type": "demand",
+      "weight": 5
+    },
+    {
+      "from": "robot_automation_solution_integration",
+      "to": "medical_healthcare_robots",
+      "type": "demand",
+      "weight": 4
+    },
+    {
+      "from": "robot_automation_solution_integration",
+      "to": "service_robots",
+      "type": "demand",
+      "weight": 4
+    },
+    {
+      "from": "robot_automation_solution_integration",
+      "to": "defense_disaster_safety_robots",
+      "type": "demand",
+      "weight": 4
+    },
+    {
+      "from": "us_china_tech_hegemony",
+      "to": "high_performance_ai_semiconductors",
+      "type": "influence",
+      "weight": 4
+    },
+    {
+      "from": "us_china_tech_hegemony",
+      "to": "advanced_metals_composite_materials",
+      "type": "influence",
+      "weight": 3
+    },
+    {
+      "from": "global_inflation_high_interest_rates",
+      "to": "robot_hardware_manufacturing",
+      "type": "influence",
+      "weight": 3
+    },
+    {
+      "from": "global_inflation_high_interest_rates",
+      "to": "automation_system_integration",
+      "type": "influence",
+      "weight": 3
+    },
+    {
+      "from": "government_robot_industry_promotion",
+      "to": "robot_automation_solution_integration",
+      "type": "influence",
+      "weight": 5
+    },
+    {
+      "from": "government_robot_industry_promotion",
+      "to": "smart_factory",
+      "type": "influence",
+      "weight": 4
+    },
+    {
+      "from": "deglobalization_reshoring",
+      "to": "smart_factory",
+      "type": "demand",
+      "weight": 4
+    },
+    {
+      "from": "deglobalization_reshoring",
+      "to": "logistics_distribution_automation",
+      "type": "demand",
+      "weight": 3
+    },
+    {
+      "from": "low_birth_rate_aging_society",
+      "to": "medical_healthcare_robots",
+      "type": "demand",
+      "weight": 5
+    },
+    {
+      "from": "low_birth_rate_aging_society",
+      "to": "service_robots",
+      "type": "demand",
+      "weight": 4
+    },
+    {
+      "from": "low_birth_rate_aging_society",
+      "to": "minimum_wage_labor_shortage",
+      "type": "influence",
+      "weight": 4
+    },
+    {
+      "from": "minimum_wage_labor_shortage",
+      "to": "robot_automation_solution_integration",
+      "type": "demand",
+      "weight": 5
+    },
+    {
+      "from": "minimum_wage_labor_shortage",
+      "to": "collaborative_robots",
+      "type": "demand",
+      "weight": 4
+    },
+    {
+      "from": "minimum_wage_labor_shortage",
+      "to": "mobile_robots_amr_agv",
+      "type": "demand",
+      "weight": 4
+    },
+    {
+      "from": "high_performance_ai_semiconductors",
+      "to": "ai_robot_control_software_platform",
+      "type": "supply",
+      "weight": 5
+    },
+    {
+      "from": "high_performance_ai_semiconductors",
+      "to": "robot_vision_sensors",
+      "type": "supply",
+      "weight": 4
+    },
+    {
+      "from": "advanced_metals_composite_materials",
+      "to": "robot_hardware_manufacturing",
+      "type": "supply",
+      "weight": 4
+    },
+    {
+      "from": "advanced_metals_composite_materials",
+      "to": "precision_reducers",
+      "type": "supply",
+      "weight": 3
+    },
+    {
+      "from": "battery_power_systems",
+      "to": "mobile_robots_amr_agv",
+      "type": "supply",
+      "weight": 4
+    },
+    {
+      "from": "battery_power_systems",
+      "to": "service_robots",
+      "type": "supply",
+      "weight": 3
+    },
+    {
+      "from": "precision_component_machining",
+      "to": "precision_reducers",
+      "type": "supply",
+      "weight": 4
+    },
+    {
+      "from": "precision_component_machining",
+      "to": "servo_motors_drives",
+      "type": "supply",
+      "weight": 4
+    },
+    {
+      "from": "ai_robot_control_software_platform",
+      "to": "collaborative_robots",
+      "type": "supply",
+      "weight": 4
+    },
+    {
+      "from": "ai_robot_control_software_platform",
+      "to": "mobile_robots_amr_agv",
+      "type": "supply",
+      "weight": 4
+    },
+    {
+      "from": "robot_vision_sensors",
+      "to": "robot_hardware_manufacturing",
+      "type": "supply",
+      "weight": 3
+    },
+    {
+      "from": "precision_reducers",
+      "to": "collaborative_robots",
+      "type": "supply",
+      "weight": 4
+    },
+    {
+      "from": "servo_motors_drives",
+      "to": "collaborative_robots",
+      "type": "supply",
+      "weight": 4
+    },
+    {
+      "from": "automation_system_integration",
+      "to": "smart_factory",
+      "type": "demand",
+      "weight": 4
+    },
+    {
+      "from": "automation_system_integration",
+      "to": "logistics_distribution_automation",
+      "type": "demand",
+      "weight": 4
+    },
+    {
+      "from": "collaborative_robots",
+      "to": "smart_factory",
+      "type": "demand",
+      "weight": 4
+    },
+    {
+      "from": "collaborative_robots",
+      "to": "medical_healthcare_robots",
+      "type": "demand",
+      "weight": 3
+    },
+    {
+      "from": "mobile_robots_amr_agv",
+      "to": "logistics_distribution_automation",
+      "type": "demand",
+      "weight": 5
+    },
+    {
+      "from": "mobile_robots_amr_agv",
+      "to": "smart_factory",
+      "type": "demand",
+      "weight": 4
+    },
+    {
+      "from": "smart_factory",
+      "to": "logistics_distribution_automation",
+      "type": "demand",
+      "weight": 3
+    },
+    {
+      "from": "logistics_distribution_automation",
+      "to": "smart_factory",
+      "type": "influence",
+      "weight": 2
+    },
+    {
+      "from": "low_cost_human_labor",
+      "to": "robot_automation_solution_integration",
+      "type": "substitute",
+      "weight": 4
+    },
+    {
+      "from": "low_cost_human_labor",
+      "to": "smart_factory",
+      "type": "substitute",
+      "weight": 4
+    },
+    {
+      "from": "iot_based_light_automation",
+      "to": "automation_system_integration",
+      "type": "substitute",
+      "weight": 3
+    },
+    {
+      "from": "iot_based_light_automation",
+      "to": "collaborative_robots",
+      "type": "substitute",
+      "weight": 2
+    },
+    {
+      "from": "3d_printing_on_demand",
+      "to": "robot_hardware_manufacturing",
+      "type": "substitute",
+      "weight": 2
+    },
+    {
+      "from": "3d_printing_on_demand",
+      "to": "smart_factory",
+      "type": "influence",
+      "weight": 3
+    },
+    {
+      "from": "remote_work_collaboration",
+      "to": "service_robots",
+      "type": "substitute",
+      "weight": 2
+    },
+    {
+      "from": "remote_work_collaboration",
+      "to": "low_birth_rate_aging_society",
+      "type": "influence",
+      "weight": 3
+    },
+    {
+      "from": "modular_subscription_robotics",
+      "to": "robot_automation_solution_integration",
+      "type": "substitute",
+      "weight": 4
+    },
+    {
+      "from": "modular_subscription_robotics",
+      "to": "automation_system_integration",
+      "type": "substitute",
+      "weight": 3
+    },
+    {
+      "from": "global_inflation_high_interest_rates",
+      "to": "low_cost_human_labor",
+      "type": "influence",
+      "weight": 3
+    },
+    {
+      "from": "minimum_wage_labor_shortage",
+      "to": "low_cost_human_labor",
+      "type": "substitute",
+      "weight": 4
+    },
+    {
+      "from": "government_robot_industry_promotion",
+      "to": "robot_hardware_manufacturing",
+      "type": "influence",
+      "weight": 4
+    },
+    {
+      "from": "high_performance_ai_semiconductors",
+      "to": "service_robots",
+      "type": "supply",
+      "weight": 3
+    },
+    {
+      "from": "advanced_metals_composite_materials",
+      "to": "collaborative_robots",
+      "type": "supply",
+      "weight": 3
+    },
+    {
+      "from": "battery_power_systems",
+      "to": "defense_disaster_safety_robots",
+      "type": "supply",
+      "weight": 3
+    },
+    {
+      "from": "precision_component_machining",
+      "to": "robot_automation_solution_integration",
+      "type": "supply",
+      "weight": 2
+    },
+    {
+      "from": "us_china_tech_hegemony",
+      "to": "government_robot_industry_promotion",
+      "type": "influence",
+      "weight": 4
+    },
+    {
+      "from": "low_birth_rate_aging_society",
+      "to": "robot_automation_solution_integration",
+      "type": "demand",
+      "weight": 4
+    },
+    {
+      "from": "global_inflation_high_interest_rates",
+      "to": "government_robot_industry_promotion",
+      "type": "influence",
+      "weight": 2
+    },
+    {
+      "from": "ai_robot_control_software_platform",
+      "to": "medical_healthcare_robots",
+      "type": "supply",
+      "weight": 3
+    },
+    {
+      "from": "robot_vision_sensors",
+      "to": "defense_disaster_safety_robots",
+      "type": "supply",
+      "weight": 3
+    },
+    {
+      "from": "modular_subscription_robotics",
+      "to": "smart_factory",
+      "type": "substitute",
+      "weight": 3
+    },
+    {
+      "from": "remote_work_collaboration",
+      "to": "logistics_distribution_automation",
+      "type": "substitute",
+      "weight": 2
+    }
+  ]
+}

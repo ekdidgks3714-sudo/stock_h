@@ -1,0 +1,142 @@
+[
+  {
+    "id": "ai_semiconductor",
+    "name": "AI 반도체",
+    "emoji": "🤖",
+    "description": "GPU·NPU·HBM·온디바이스AI",
+    "tags": ["AI", "GPU", "NPU", "HBM", "반도체", "엔비디아"]
+  },
+  {
+    "id": "ai_datacenter",
+    "name": "AI 데이터센터",
+    "emoji": "🏗️",
+    "description": "서버·전력·냉각·인프라",
+    "tags": ["데이터센터", "AI", "서버", "전력", "냉각"]
+  },
+  {
+    "id": "secondary_battery",
+    "name": "2차전지",
+    "emoji": "🔋",
+    "description": "배터리·양극재·전해질·BMS",
+    "tags": ["2차전지", "배터리", "리튬", "양극재", "LFP"]
+  },
+  {
+    "id": "defense",
+    "name": "방위산업",
+    "emoji": "🛡️",
+    "description": "K-방산·무기수출·드론",
+    "tags": ["방산", "방위", "K방산", "무기", "드론"]
+  },
+  {
+    "id": "shipbuilding_sector",
+    "name": "조선/해운",
+    "emoji": "🚢",
+    "description": "LNG선·친환경선박·해운",
+    "tags": ["조선", "해운", "LNG", "친환경", "VLCC"]
+  },
+  {
+    "id": "biotech",
+    "name": "바이오/신약",
+    "emoji": "💊",
+    "description": "신약개발·ADC·바이오시밀러",
+    "tags": ["바이오", "신약", "ADC", "mRNA", "제약"]
+  },
+  {
+    "id": "robotics",
+    "name": "로봇/자동화",
+    "emoji": "🦾",
+    "description": "협동로봇·휴머노이드·FA",
+    "tags": ["로봇", "휴머노이드", "협동로봇", "FA", "자동화"]
+  },
+  {
+    "id": "nuclear_smr",
+    "name": "원자력/SMR",
+    "emoji": "⚛️",
+    "description": "소형원자로·핵융합·우라늄",
+    "tags": ["원자력", "SMR", "핵융합", "우라늄", "원전"]
+  },
+  {
+    "id": "electric_vehicle",
+    "name": "전기차/EV",
+    "emoji": "🚗",
+    "description": "EV·충전인프라·파워트레인",
+    "tags": ["전기차", "EV", "충전", "테슬라", "파워트레인"]
+  },
+  {
+    "id": "autonomous_driving",
+    "name": "자율주행",
+    "emoji": "🚦",
+    "description": "카메라·라이다·V2X·AI",
+    "tags": ["자율주행", "라이다", "카메라", "V2X", "웨이모"]
+  },
+  {
+    "id": "space_aerospace",
+    "name": "우주항공",
+    "emoji": "🚀",
+    "description": "위성·발사체·우주관광",
+    "tags": ["우주", "위성", "발사체", "스페이스X", "항공"]
+  },
+  {
+    "id": "hydrogen_energy",
+    "name": "수소에너지",
+    "emoji": "💧",
+    "description": "그린수소·연료전지·수전해",
+    "tags": ["수소", "그린수소", "연료전지", "수전해", "암모니아"]
+  },
+  {
+    "id": "quantum_computing",
+    "name": "양자컴퓨팅",
+    "emoji": "🔬",
+    "description": "큐비트·양자암호·양자통신",
+    "tags": ["양자", "양자컴퓨터", "큐비트", "양자암호", "IBM"]
+  },
+  {
+    "id": "cybersecurity",
+    "name": "사이버보안",
+    "emoji": "🔐",
+    "description": "제로트러스트·AI보안·클라우드보안",
+    "tags": ["보안", "사이버", "제로트러스트", "AI보안", "랜섬웨어"]
+  },
+  {
+    "id": "cloud_saas",
+    "name": "클라우드/SaaS",
+    "emoji": "☁️",
+    "description": "하이퍼스케일러·SaaS·엣지컴퓨팅",
+    "tags": ["클라우드", "SaaS", "AWS", "Azure", "엣지"]
+  },
+  {
+    "id": "digital_health",
+    "name": "디지털헬스",
+    "emoji": "🏥",
+    "description": "AI진단·디지털치료제·원격의료",
+    "tags": ["디지털헬스", "AI진단", "원격의료", "웨어러블", "DTx"]
+  },
+  {
+    "id": "semiconductor_equipment",
+    "name": "반도체 장비",
+    "emoji": "⚙️",
+    "description": "노광·식각·증착·세정장비",
+    "tags": ["반도체장비", "노광", "ASML", "식각", "증착"]
+  },
+  {
+    "id": "renewable_energy",
+    "name": "태양광/풍력",
+    "emoji": "☀️",
+    "description": "태양광·해상풍력·ESS·인버터",
+    "tags": ["태양광", "풍력", "ESS", "인버터", "해상풍력"]
+  },
+  {
+    "id": "metaverse_xr",
+    "name": "메타버스/XR",
+    "emoji": "🥽",
+    "description": "VR·AR·공간컴퓨팅·디지털트윈",
+    "tags": ["메타버스", "VR", "AR", "XR", "공간컴퓨팅"]
+  },
+  {
+    "id": "fintech",
+    "name": "핀테크",
+    "emoji": "💳",
+    "description": "CBDC·블록체인·AI금융·토큰증권",
+    "tags": ["핀테크", "CBDC", "블록체인", "토큰증권", "AI금융"]
+  }
+]

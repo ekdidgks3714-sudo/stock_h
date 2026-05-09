@@ -1,0 +1,36 @@
+# Ultimate Quant System — Additional Dependencies
+# Install with: pip install -r requirements_quant.txt
+#
+# NOTE: TA-Lib is intentionally excluded due to Windows C/Fortran build failures.
+# All technical analysis uses pandas-ta (pure Python).
+
+# ── Technical Analysis ──────────────────────────────────────────────────────
+pandas-ta>=0.3.14b
+scipy>=1.12.0
+
+# ── Korean Market Data ──────────────────────────────────────────────────────
+finance-datareader>=0.9.50
+
+# ── Machine Learning ────────────────────────────────────────────────────────
+scikit-learn>=1.4.0
+xgboost>=2.0.3
+lightgbm>=4.3.0
+
+# ── Portfolio Optimization ──────────────────────────────────────────────────
+PyPortfolioOpt>=1.5.5
+
+# ── Backtesting ─────────────────────────────────────────────────────────────
+vectorbt>=0.26.2
+
+# ── Macro Data ──────────────────────────────────────────────────────────────
+fredapi>=0.5.2
+
+# ── Korean Financial Disclosure (DART) ─────────────────────────────────────
+dart-fss>=0.4.4
+
+# ── Core (likely already installed, pinned for safety) ─────────────────────
+numpy>=1.26.0
+pandas>=2.0.0
+yfinance>=0.2.54
+plotly>=5.20.0
+streamlit>=1.35.0

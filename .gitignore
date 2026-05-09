@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 사용자 개인 데이터 (커밋 금지)
+data/user_portfolio.json
+
+# 캐시 / 로그
+*.log
+.streamlit/secrets.toml

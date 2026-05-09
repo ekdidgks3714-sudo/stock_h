@@ -1,0 +1,1226 @@
+{
+  "sector_id": "2",
+  "sector_name": "2차 전지",
+  "nodes": [
+    {
+      "id": "secondary_battery_production",
+      "label": "2차 전지 생산",
+      "level": 1,
+      "group": "midstream",
+      "tooltip": {
+        "summary": "2차 전지는 전기차, ESS 등 미래 산업의 핵심 동력원으로, 생산 효율성과 기술력이 곧 시장 경쟁력을 결정합니다.",
+        "market_trend": "- 글로벌 전기차 판매량 2023년 1,400만대 돌파, 2차 전지 수요 급증. 중국 CATL, LG에너지솔루션, 삼성SDI, SK온의 4강 체제.\n- 2024년 상반기 수요 둔화 및 재고 조정 영향으로 성장세가 일시 주춤하나, 장기 성장 전망은 견고.",
+        "outlook": "- 제조 공정 혁신 및 스마트 팩토리 도입을 통한 생산성 증대와 원가 절감이 중요.\n- 각형, 파우치형, 원통형 등 다양한 폼팩터 기술 경쟁 심화 및 신규 수요처 발굴 (UAM, 로봇 등).\n- 지속 가능한 배터리 생산을 위한 친환경 공법 및 에너지 효율성 개선 투자 확대.",
+        "stocks": [
+          {
+            "name": "LG에너지솔루션",
+            "ticker": "373220.KS",
+            "market": "KR",
+            "operating_margin": 4.9
+          },
+          {
+            "name": "삼성SDI",
+            "ticker": "006400.KS",
+            "market": "KR",
+            "operating_margin": 7.5
+          },
+          {
+            "name": "CATL",
+            "ticker": "300750.SZ",
+            "market": "US",
+            "operating_margin": 10.9
+          },
+          {
+            "name": "Panasonic Holdings",
+            "ticker": "6752.T",
+            "market": "US",
+            "operating_margin": 6.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "cathode_material_manufacturing",
+      "label": "양극재 제조",
+      "level": 2,
+      "group": "midstream",
+      "tooltip": {
+        "summary": "배터리 용량과 출력, 안정성을 결정하는 핵심 소재로, NCM, NCA, LFP 등 기술 개발 경쟁이 치열합니다.",
+        "market_trend": "- NCM/NCA 기반 하이니켈 양극재가 주류. 2023년 기준 글로벌 양극재 시장 400억 달러 이상.\n- 중국 LFP 배터리 점유율 확대에 따라 양극재 포트폴리오 다변화 요구 증대.\n- 에코프로비엠, 포스코퓨처엠 등 한국 기업들이 글로벌 하이니켈 시장 선도.",
+        "outlook": "- 고용량, 고안정성 차세대 양극재 (리튬망간인산철, 코발트프리 등) 기술 개발 가속화.\n- 원가 경쟁력 확보를 위한 원료 수급 다변화 및 생산 효율화가 핵심.\n- 폐배터리 재활용을 통한 원료 확보 및 ESG 경영 강화.",
+        "stocks": [
+          {
+            "name": "에코프로비엠",
+            "ticker": "247540.KQ",
+            "market": "KR",
+            "operating_margin": 6.9
+          },
+          {
+            "name": "포스코퓨처엠",
+            "ticker": "003670.KS",
+            "market": "KR",
+            "operating_margin": 3.3
+          },
+          {
+            "name": "L&F",
+            "ticker": "066970.KQ",
+            "market": "KR",
+            "operating_margin": 3.7
+          },
+          {
+            "name": "Umicore",
+            "ticker": "UMI.BR",
+            "market": "US",
+            "operating_margin": 13.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "anode_material_manufacturing",
+      "label": "음극재 제조",
+      "level": 2,
+      "group": "midstream",
+      "tooltip": {
+        "summary": "배터리 수명, 충전 속도, 안정성에 영향을 미치는 핵심 소재로, 흑연 기반에서 실리콘, 리튬메탈 등으로 기술 진화 중입니다.",
+        "market_trend": "- 인조흑연과 천연흑연이 여전히 주류이나, 실리콘계 음극재 도입이 점진적으로 확대.\n- 글로벌 음극재 시장 규모는 2023년 약 70억 달러 규모로 추정되며, 연평균 15% 이상 성장 예상.\n- 중국 기업들이 시장의 80% 이상을 장악하고 있으며, 국내 기업은 포스코퓨처엠 등이 경쟁력 강화 중.",
+        "outlook": "- 실리콘, 리튬메탈 등 고용량 차세대 음극재 상용화 경쟁 심화.\n- 급속 충전 성능 개선 및 배터리 수명 연장 기술 개발이 중요.\n- 원료 확보 및 생산 공정의 저탄소화 요구 증가.",
+        "stocks": [
+          {
+            "name": "포스코퓨처엠",
+            "ticker": "003670.KS",
+            "market": "KR",
+            "operating_margin": 3.3
+          },
+          {
+            "name": "대주전자재료",
+            "ticker": "078600.KQ",
+            "market": "KR",
+            "operating_margin": 7.5
+          },
+          {
+            "name": "Shanshan Technology",
+            "ticker": "600884.SS",
+            "market": "US",
+            "operating_margin": 10.2
+          },
+          {
+            "name": "SGL Carbon",
+            "ticker": "SGL.DE",
+            "market": "US",
+            "operating_margin": 7.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "separator_manufacturing",
+      "label": "분리막 제조",
+      "level": 2,
+      "group": "midstream",
+      "tooltip": {
+        "summary": "양극과 음극의 접촉을 막고 이온만 통과시켜 안전성을 확보하는 핵심 부품으로, 고도화된 기술력이 요구됩니다.",
+        "market_trend": "- 습식 분리막이 고성능 배터리에 주로 사용되며 시장을 선도. 건식 분리막은 LFP 배터리에 적용 확대.\n- 글로벌 분리막 시장은 2023년 70억 달러를 넘어섰으며, 연평균 20% 이상의 고성장세 지속.\n- SK아이이테크놀로지, W-SCOPE 등 한국 기업들의 기술 경쟁력 강화.",
+        "outlook": "- 전고체 배터리 상용화에 따른 고체 전해질 분리막 개발 경쟁 심화.\n- 열적 안정성 및 기계적 강도를 향상시킨 초박막, 고강도 분리막 기술 발전.\n- 공정 효율화 및 생산 능력 확대를 통한 원가 경쟁력 확보.",
+        "stocks": [
+          {
+            "name": "SK아이이테크놀로지",
+            "ticker": "361610.KQ",
+            "market": "KR",
+            "operating_margin": 9.8
+          },
+          {
+            "name": "W-SCOPE",
+            "ticker": "393890.KQ",
+            "market": "KR",
+            "operating_margin": 11.2
+          },
+          {
+            "name": "Asahi Kasei",
+            "ticker": "3407.T",
+            "market": "US",
+            "operating_margin": 7.3
+          },
+          {
+            "name": "Toray Industries",
+            "ticker": "3402.T",
+            "market": "US",
+            "operating_margin": 6.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "electrolyte_manufacturing",
+      "label": "전해액 제조",
+      "level": 2,
+      "group": "midstream",
+      "tooltip": {
+        "summary": "배터리 내부에서 리튬 이온을 이동시키는 매개체로, 배터리 성능과 수명, 안전성에 직접적인 영향을 미칩니다.",
+        "market_trend": "- 액체 전해액이 대부분을 차지하며, 전해질염(LiPF6), 용매, 첨가제 등의 복합 구성.\n- 2023년 기준 전해액 시장은 약 50억 달러 규모로 추정. 중국 기업들의 시장 점유율이 높음.\n- 엔켐, 솔브레인 등 국내 기업들은 고성능 배터리용 첨가제 기술력을 바탕으로 경쟁력 확보.",
+        "outlook": "- 전고체 전해질 개발로 인한 장기적 대체 가능성에 대비한 기술 투자.\n- 고전압, 고용량 배터리에 최적화된 저온 특성 및 고안전성 전해액 개발.\n- 생산 공정의 친환경성 및 원료 수급 안정성 확보.",
+        "stocks": [
+          {
+            "name": "엔켐",
+            "ticker": "348370.KQ",
+            "market": "KR",
+            "operating_margin": 5.5
+          },
+          {
+            "name": "천보",
+            "ticker": "278280.KQ",
+            "market": "KR",
+            "operating_margin": 2.5
+          },
+          {
+            "name": "Capchem",
+            "ticker": "300037.SZ",
+            "market": "US",
+            "operating_margin": 15.1
+          },
+          {
+            "name": "Ube Industries",
+            "ticker": "4208.T",
+            "market": "US",
+            "operating_margin": 8.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "cell_module_pack_assembly",
+      "label": "셀/모듈/팩 조립",
+      "level": 2,
+      "group": "midstream",
+      "tooltip": {
+        "summary": "개별 셀을 모듈 및 팩 단위로 조립하여 차량이나 ESS에 적용 가능한 형태로 만드는 과정으로, 안전성과 효율성이 중요합니다.",
+        "market_trend": "- 셀투팩(CTP), 셀투섀시(CTC) 등 팩 구성 기술 혁신을 통해 에너지 밀도와 공간 효율 극대화.\n- LG에너지솔루션, 삼성SDI, SK온 등 국내 3사와 CATL, BYD가 글로벌 시장을 주도.\n- 전기차 제조사의 배터리 내재화 시도 및 자체 팩 디자인 적용 증가.",
+        "outlook": "- 모듈-팩 조립의 자동화 및 인공지능 기반 품질 검사 시스템 도입 확대.\n- 열관리 시스템(TMS) 및 충격 보호 기술 발전을 통한 안전성 강화.\n- 고객 맞춤형 팩 설계 및 생산 유연성 확보가 경쟁력의 핵심.",
+        "stocks": [
+          {
+            "name": "LG에너지솔루션",
+            "ticker": "373220.KS",
+            "market": "KR",
+            "operating_margin": 4.9
+          },
+          {
+            "name": "삼성SDI",
+            "ticker": "006400.KS",
+            "market": "KR",
+            "operating_margin": 7.5
+          },
+          {
+            "name": "CATL",
+            "ticker": "300750.SZ",
+            "market": "US",
+            "operating_margin": 10.9
+          },
+          {
+            "name": "Tesla",
+            "ticker": "TSLA",
+            "market": "US",
+            "operating_margin": 17.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "battery_management_system_bms",
+      "label": "배터리 관리 시스템 (BMS)",
+      "level": 2,
+      "group": "midstream",
+      "tooltip": {
+        "summary": "배터리의 전압, 전류, 온도 등을 실시간으로 모니터링하고 제어하여 안전하고 효율적인 작동을 보장하는 핵심 기술입니다.",
+        "market_trend": "- BMS는 배터리 시스템의 '두뇌' 역할. 인공지능 기반 예측 및 진단 기능 고도화.\n- 글로벌 BMS 시장은 2023년 약 80억 달러 규모로 추정되며, 연평균 25% 이상 성장 예상.\n- 차량용 반도체 공급망 불안정성이 BMS 생산에도 영향.",
+        "outlook": "- 무선 BMS, 클라우드 기반 BMS 등 차세대 기술 개발을 통한 성능 및 안정성 향상.\n- 배터리 잔존 수명(SoH) 및 잔존 용량(SoC) 예측 정확도 개선으로 재활용/재사용 시장 기여.\n- 사이버 보안 기능 강화 및 OTA(Over-the-Air) 업데이트 지원 확대.",
+        "stocks": [
+          {
+            "name": "엔지켐생명과학",
+            "ticker": "183490.KQ",
+            "market": "KR",
+            "operating_margin": null
+          },
+          {
+            "name": "파워넷",
+            "ticker": "037030.KQ",
+            "market": "KR",
+            "operating_margin": 3.1
+          },
+          {
+            "name": "NXP Semiconductors",
+            "ticker": "NXPI",
+            "market": "US",
+            "operating_margin": 28.9
+          },
+          {
+            "name": "Analog Devices",
+            "ticker": "ADI",
+            "market": "US",
+            "operating_margin": 37.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "battery_recycling_reuse",
+      "label": "배터리 재활용/재사용",
+      "level": 2,
+      "group": "midstream",
+      "tooltip": {
+        "summary": "사용 후 배터리에서 유가 금속을 회수하거나 에너지 저장 장치 등으로 재활용하여 자원 순환 경제를 구축하고 환경 부담을 줄입니다.",
+        "market_trend": "- 전기차 보급 확대로 폐배터리 발생량 급증. 글로벌 재활용 시장 2030년 200억 달러 규모 예상.\n- 유럽, 북미 등 주요국에서 배터리 재활용 의무화 및 관련 법규 강화 추세.\n- 성일하이텍, 새빗켐 등 국내 전문 기업들이 건식/습식 재활용 기술 경쟁력 확보.",
+        "outlook": "- 회수율 향상 및 저비용, 고효율 재활용 기술 개발 가속화.\n- 배터리 잔존 가치 평가 기술 고도화를 통해 재사용 시장 활성화.\n- 원자재 공급망 안정화 및 환경 규제 대응을 위한 핵심 솔루션으로 부상.",
+        "stocks": [
+          {
+            "name": "성일하이텍",
+            "ticker": "365340.KQ",
+            "market": "KR",
+            "operating_margin": 10.1
+          },
+          {
+            "name": "새빗켐",
+            "ticker": "363260.KQ",
+            "market": "KR",
+            "operating_margin": 6.5
+          },
+          {
+            "name": "Li-Cycle Holdings",
+            "ticker": "LICY",
+            "market": "US",
+            "operating_margin": null
+          },
+          {
+            "name": "American Battery Technology",
+            "ticker": "ABML",
+            "market": "US",
+            "operating_margin": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "lithium_mining_refining",
+      "label": "리튬 채굴/정련",
+      "level": 3,
+      "group": "upstream",
+      "tooltip": {
+        "summary": "2차 전지의 핵심 원료인 리튬을 채굴하고 고순도로 정련하는 과정으로, 글로벌 공급망 안정화의 핵심 요소입니다.",
+        "market_trend": "- 글로벌 리튬 수요 2023년 100만 톤 LCE(탄산리튬환산) 돌파. 2030년 300만 톤 이상 예상.\n- 호주 광산 및 남미 염호, 중국의 가공 시설이 공급의 대부분을 차지.\n- 2023년 하반기 이후 리튬 가격 조정 국면이나, 장기적으로는 수요 대비 공급 부족 우려 상존.",
+        "outlook": "- 호주, 캐나다, 아프리카 등 신규 광산 개발 및 생산 증대 추진.\n- 염수, 광산 외 해수 리튬 추출 등 비전통적 채굴 기술 상용화 노력.\n- 배터리 재활용을 통한 '도시 광산' 리튬 확보 중요성 증대.",
+        "stocks": [
+          {
+            "name": "포스코홀딩스",
+            "ticker": "005490.KS",
+            "market": "KR",
+            "operating_margin": 13.7
+          },
+          {
+            "name": "강원에너지",
+            "ticker": "114190.KQ",
+            "market": "KR",
+            "operating_margin": null
+          },
+          {
+            "name": "Albemarle",
+            "ticker": "ALB",
+            "market": "US",
+            "operating_margin": 20.3
+          },
+          {
+            "name": "SQM",
+            "ticker": "SQM",
+            "market": "US",
+            "operating_margin": 37.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "nickel_cobalt_manganese_mining_refining",
+      "label": "니켈/코발트/망간 채굴/정련",
+      "level": 3,
+      "group": "upstream",
+      "tooltip": {
+        "summary": "양극재의 성능과 안정성에 중요한 역할을 하는 핵심 광물로, 지정학적 리스크와 환경 규제가 중요한 변수입니다.",
+        "market_trend": "- 니켈은 인도네시아, 코발트는 콩고민주공화국에 공급이 집중되어 지정학적 리스크 높음.\n- 고성능 배터리 수요 증가에 따라 하이니켈 양극재 채택 확대.\n- 코발트 프리 또는 저코발트 기술 개발로 코발트 의존도 완화 노력.",
+        "outlook": "- 핵심 광물의 공급망 다변화 및 안정적인 확보를 위한 국제 협력 강화.\n- 친환경 채굴 및 정련 기술 도입을 통한 환경 규제 대응.\n- 배터리 재활용을 통한 니켈, 코발트, 망간 회수율 증대.",
+        "stocks": [
+          {
+            "name": "포스코홀딩스",
+            "ticker": "005490.KS",
+            "market": "KR",
+            "operating_margin": 13.7
+          },
+          {
+            "name": "고려아연",
+            "ticker": "010130.KS",
+            "market": "KR",
+            "operating_margin": 15.5
+          },
+          {
+            "name": "Glencore",
+            "ticker": "GLEN.L",
+            "market": "US",
+            "operating_margin": 9.8
+          },
+          {
+            "name": "Vale",
+            "ticker": "VALE",
+            "market": "US",
+            "operating_margin": 20.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "natural_synthetic_graphite_production",
+      "label": "천연/인조 흑연 생산",
+      "level": 3,
+      "group": "upstream",
+      "tooltip": {
+        "summary": "음극재의 주 원료인 흑연은 안정적인 배터리 성능에 필수적이며, 생산 공정의 환경 영향 저감이 요구됩니다.",
+        "market_trend": "- 2023년 중국이 글로벌 흑연 공급량의 70% 이상을 차지하며, 수출 통제 리스크 상존.\n- 전기차 시장 성장에 따라 흑연 수요 지속 증가. 인조흑연 비중 확대 추세.\n- 포스코퓨처엠 등 국내 기업들이 인조흑연 국산화 및 해외 공급망 확보 노력.",
+        "outlook": "- 중국 의존도 완화를 위한 탈중국 공급망 구축 및 비중국산 흑연 확보 경쟁 심화.\n- 친환경적이고 고품질의 흑연 생산 기술 개발 가속화.\n- 차세대 음극재 (실리콘, 리튬메탈) 상용화에 따른 장기적 흑연 수요 변화에 대비.",
+        "stocks": [
+          {
+            "name": "포스코퓨처엠",
+            "ticker": "003670.KS",
+            "market": "KR",
+            "operating_margin": 3.3
+          },
+          {
+            "name": "OCI",
+            "ticker": "010060.KS",
+            "market": "KR",
+            "operating_margin": 20.1
+          },
+          {
+            "name": "GrafTech International",
+            "ticker": "EAF",
+            "market": "US",
+            "operating_margin": 23.9
+          },
+          {
+            "name": "Syrah Resources",
+            "ticker": "SYR.AX",
+            "market": "US",
+            "operating_margin": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "electrolyte_key_raw_material_production",
+      "label": "전해액 핵심 원료 생산",
+      "level": 3,
+      "group": "upstream",
+      "tooltip": {
+        "summary": "전해액을 구성하는 전해질염(LiPF6), 용매, 첨가제 등의 원료를 생산하며, 품질과 순도가 배터리 성능에 직결됩니다.",
+        "market_trend": "- 전해액 원료 시장은 중국 기업들이 높은 점유율을 차지하고 있어 공급망 불안정성 상존.\n- 고전압 및 장수명 배터리 요구에 맞춰 고기능성 첨가제 개발 경쟁 심화.\n- 국내 천보, 후성 등은 고성능 전해질염 및 첨가제 기술력을 바탕으로 시장에 기여.",
+        "outlook": "- 비중국산 원료 확보를 위한 투자 및 생산 라인 다변화 추진.\n- 차세대 배터리에 적용될 새로운 전해질염 및 첨가제 개발.\n- 친환경 용매 개발 및 공정 개선을 통한 환경 규제 대응.",
+        "stocks": [
+          {
+            "name": "천보",
+            "ticker": "278280.KQ",
+            "market": "KR",
+            "operating_margin": 2.5
+          },
+          {
+            "name": "후성",
+            "ticker": "093370.KS",
+            "market": "KR",
+            "operating_margin": 6.2
+          },
+          {
+            "name": "Soulbrain Holdings",
+            "ticker": "036830.KS",
+            "market": "KR",
+            "operating_margin": 10.5
+          },
+          {
+            "name": "Guangzhou Tinci Materials",
+            "ticker": "002709.SZ",
+            "market": "US",
+            "operating_margin": 20.3
+          }
+        ]
+      }
+    },
+    {
+      "id": "copper_aluminum_foil_manufacturing",
+      "label": "동박/알박 제조",
+      "level": 3,
+      "group": "upstream",
+      "tooltip": {
+        "summary": "배터리 내부에서 전자가 이동하는 통로 역할을 하는 핵심 부품으로, 초박막화 및 고강도 기술이 요구됩니다.",
+        "market_trend": "- 동박은 음극 집전체, 알박은 양극 집전체로 사용. 얇을수록 에너지 밀도 향상.\n- 글로벌 동박 시장은 2023년 7조원 규모로 추정되며, 국내 SKC, 롯데에너지머티리얼즈가 선도.\n- 전기차 배터리의 고용량화 추세에 따라 고강도, 연신율 우수 동박 수요 증가.",
+        "outlook": "- 초극박 동박(4um 이하) 및 저가형 동박 개발 경쟁 심화.\n- 고품질 알박 생산 기술 확보를 통한 배터리 효율 증대.\n- 생산 능력 확대 및 수율 개선을 통한 원가 경쟁력 강화.",
+        "stocks": [
+          {
+            "name": "SKC",
+            "ticker": "011790.KS",
+            "market": "KR",
+            "operating_margin": 11.5
+          },
+          {
+            "name": "롯데에너지머티리얼즈",
+            "ticker": "377190.KQ",
+            "market": "KR",
+            "operating_margin": 7.2
+          },
+          {
+            "name": "솔루스첨단소재",
+            "ticker": "336370.KQ",
+            "market": "KR",
+            "operating_margin": 3.5
+          },
+          {
+            "name": "Sumitomo Metal Mining",
+            "ticker": "5713.T",
+            "market": "US",
+            "operating_margin": 10.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "electricity_energy_supply",
+      "label": "전력/에너지 공급",
+      "level": 3,
+      "group": "upstream",
+      "tooltip": {
+        "summary": "2차 전지 제조 공정은 막대한 전력을 소모하며, 안정적이고 친환경적인 전력 공급은 생산 비용 및 ESG 준수에 필수적입니다.",
+        "market_trend": "- 전 세계적으로 전력 수요 증가와 함께 재생에너지 발전 비중 확대 추진.\n- 배터리 생산 기업들은 RE100(재생에너지 100%) 달성을 위한 재생에너지 직접 구매 및 PPA(전력구매계약) 확대.\n- 러시아-우크라이나 전쟁 이후 글로벌 에너지 안보 중요성 증대 및 가격 변동성 심화.",
+        "outlook": "- SMR(소형모듈원자로) 등 차세대 전원 개발 및 에너지 믹스 다변화.\n- 배터리 공장의 에너지 효율 개선 및 스마트 에너지 관리 시스템 도입.\n- 청정 수소 생산 및 활용을 통한 탄소 배출 저감 노력.",
+        "stocks": [
+          {
+            "name": "한국전력",
+            "ticker": "015760.KS",
+            "market": "KR",
+            "operating_margin": -8.5
+          },
+          {
+            "name": "한국가스공사",
+            "ticker": "036460.KS",
+            "market": "KR",
+            "operating_margin": 0.8
+          },
+          {
+            "name": "NextEra Energy",
+            "ticker": "NEE",
+            "market": "US",
+            "operating_margin": 17.5
+          },
+          {
+            "name": "Dominion Energy",
+            "ticker": "D",
+            "market": "US",
+            "operating_margin": 13.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "us_ira_cpa_policies",
+      "label": "미국 IRA/CPA 정책",
+      "level": 3,
+      "group": "macro",
+      "tooltip": {
+        "summary": "미국 인플레이션 감축법(IRA) 및 핵심광물안보파트너십(CPA)은 자국 중심의 공급망 재편 및 전기차/배터리 산업 성장을 촉진합니다.",
+        "market_trend": "- IRA 세액공제 혜택 조건 충족을 위해 북미 생산 및 핵심 광물 비중국 조달 필수.\n- 유럽, 일본 등 동맹국들과의 핵심 광물 협력 강화로 중국 의존도 축소 노력.\n- 국내 배터리 및 완성차 기업들의 북미 생산 거점 확대 및 현지 합작 법인 설립 가속화.",
+        "outlook": "- 미국 중심의 전기차 및 배터리 공급망 구축 가속화. 한국 기업의 수혜 기대.\n- 현지 생산 역량 및 공급망 구축 여부가 기업의 장기적 경쟁력으로 작용.\n- 법안 해석 및 세부 규정 변화에 대한 지속적인 모니터링 필요.",
+        "stocks": []
+      }
+    },
+    {
+      "id": "eu_crma_battery_act_regulations",
+      "label": "EU CRMA/배터리법 규제",
+      "level": 3,
+      "group": "macro",
+      "tooltip": {
+        "summary": "EU 핵심원자재법(CRMA) 및 신(新)배터리법은 역내 공급망 강화, 재활용 의무화 등 지속 가능한 배터리 산업을 위한 강력한 규제입니다.",
+        "market_trend": "- 배터리 생산 과정의 탄소 발자국 공개 의무화 및 재활용 원료 사용 비율 규제 도입.\n- 2027년부터 배터리 여권(Battery Passport) 시스템 도입 예정으로 전 생애 주기 정보 투명화.\n- 유럽 내 배터리 생산 시설 확대를 위한 투자 유치 경쟁 심화.",
+        "outlook": "- 순환 경제(Circular Economy)를 위한 배터리 재활용 및 재사용 시장의 급격한 성장 예상.\n- 국내 기업들은 유럽 시장 진출을 위해 ESG 경영 및 친환경 기술 투자 확대.\n- 역내 핵심 원자재 확보를 위한 EU 차원의 노력 증대.",
+        "stocks": []
+      }
+    },
+    {
+      "id": "china_domestic_first_strategy",
+      "label": "중국 내수 중심 전략",
+      "level": 3,
+      "group": "macro",
+      "tooltip": {
+        "summary": "중국 정부의 강력한 내수 시장 육성 및 자국 산업 보호 정책은 글로벌 배터리 공급망에 큰 영향을 미칩니다.",
+        "market_trend": "- 중국은 세계 최대 전기차 및 배터리 시장. 자국 기업(CATL, BYD) 중심의 생태계 강화.\n- 리튬, 흑연 등 핵심 광물에 대한 수출 통제 조치 시행으로 글로벌 공급망 불안정 초래.\n- LFP 배터리 기술 발전과 가격 경쟁력을 바탕으로 글로벌 시장 점유율 확대.",
+        "outlook": "- 중국 중심의 자원 민족주의 강화 및 공급망 탈동조화(decoupling) 심화.\n- 비중국 기업들은 중국 외 지역에서의 생산 능력 확대 및 공급망 다변화 가속화.\n- 중국 시장의 정책 변화와 내수 동향이 글로벌 배터리 산업에 미치는 영향 증대.",
+        "stocks": []
+      }
+    },
+    {
+      "id": "global_carbon_neutrality_goals",
+      "label": "글로벌 탄소 중립 목표",
+      "level": 3,
+      "group": "macro",
+      "tooltip": {
+        "summary": "전 세계적인 기후 변화 대응 노력과 탄소 중립 목표는 전기차 및 재생에너지 산업 성장을 견인하며 2차 전지 수요를 급증시킵니다.",
+        "market_trend": "- 파리 협정 이후 각국은 탄소 배출 감축 목표 상향 조정 및 친환경 정책 강화.\n- 재생에너지 발전 비중 확대 및 내연기관차 판매 금지 정책 확산.\n- 기업들도 ESG 경영을 도입하며 탄소 배출 저감 기술 및 친환경 제품 개발에 투자 확대.",
+        "outlook": "- 2차 전지는 탄소 중립 달성을 위한 핵심 기술로서 그 중요성 더욱 부각.\n- 재생에너지 연계 ESS 및 전기차 시장의 폭발적인 성장 지속.\n- 배터리 생산 및 재활용 과정의 탄소 발자국 최소화를 위한 기술 혁신 요구.",
+        "stocks": []
+      }
+    },
+    {
+      "id": "critical_mineral_supply_chain_reshaping",
+      "label": "핵심 광물 공급망 재편",
+      "level": 3,
+      "group": "macro",
+      "tooltip": {
+        "summary": "특정 국가에 편중된 핵심 광물 공급망의 지정학적 리스크를 줄이고 안정적인 수급을 확보하기 위한 전 세계적인 노력입니다.",
+        "market_trend": "- 리튬, 니켈, 코발트 등 2차 전지 핵심 광물의 중국 의존도 심화.\n- 미국, EU 등 주요국들이 광물 안보 파트너십 구축 및 자국 내 광물 개발 지원 확대.\n- 자원 민족주의 심화로 인한 공급망 불안정성 및 가격 변동성 확대.",
+        "outlook": "- 비중국산 광물 확보를 위한 다각적인 투자 및 개발 협력 강화.\n- 폐배터리 재활용을 통한 '도시 광산'의 역할 증대.\n- 광물 정련 및 가공 시설의 지역 분산화 추진.",
+        "stocks": []
+      }
+    },
+    {
+      "id": "global_interest_rate_hike_economic_slowdown",
+      "label": "글로벌 금리 인상/경기 둔화",
+      "level": 3,
+      "group": "macro",
+      "tooltip": {
+        "summary": "글로벌 고금리 기조와 경기 둔화는 소비 심리를 위축시키고 투자 자금 조달 비용을 증가시켜 2차 전지 전방 산업에 영향을 미칩니다.",
+        "market_trend": "- 2022년부터 이어진 각국 중앙은행의 금리 인상으로 가계 구매력 및 기업 투자 심리 위축.\n- 높은 금리는 전기차 할부 구매 부담을 가중시켜 신차 판매 성장세 둔화 요인.\n- 글로벌 경기 침체 우려로 원자재 가격 변동성 확대 및 기업들의 재고 조정 가속화.",
+        "outlook": "- 고금리 환경 장기화 시 2차 전지 산업의 성장세 둔화 가능성.\n- 기업들은 자금 조달 전략 재검토 및 효율적인 투자 집행에 집중.\n- 가격 경쟁력 확보를 위한 원가 절감 노력과 기술 혁신이 더욱 중요해질 전망.",
+        "stocks": []
+      }
+    },
+    {
+      "id": "ev_market_growth",
+      "label": "전기차 시장 성장",
+      "level": 3,
+      "group": "downstream",
+      "tooltip": {
+        "summary": "글로벌 친환경 규제 강화와 기술 발전, 소비자 인식 변화에 따라 전기차(EV) 시장이 폭발적으로 성장하며 2차 전지 수요를 견인합니다.",
+        "market_trend": "- 2023년 글로벌 전기차 판매량 1,400만 대 돌파, 전년 대비 35% 성장.\n- 테슬라, BYD 등 선두 업체들의 가격 인하 경쟁 및 신차 출시 가속화.\n- 보조금 축소, 충전 인프라 부족, 고금리 등으로 인한 일시적 성장 둔화 우려 상존.",
+        "outlook": "- 각국의 내연기관차 판매 금지 정책에 따라 전기차 전환은 거스를 수 없는 대세.\n- 1회 충전 주행거리 증대, 충전 속도 향상, 배터리 안전성 강화 기술 발전.\n- 전기차 보급 확대를 위한 충전 인프라 구축 및 배터리 교체/구독 서비스 모델 등장.",
+        "stocks": [
+          {
+            "name": "현대차",
+            "ticker": "005380.KS",
+            "market": "KR",
+            "operating_margin": 7.1
+          },
+          {
+            "name": "기아",
+            "ticker": "000270.KS",
+            "market": "KR",
+            "operating_margin": 9.5
+          },
+          {
+            "name": "Tesla",
+            "ticker": "TSLA",
+            "market": "US",
+            "operating_margin": 17.2
+          },
+          {
+            "name": "BYD Company",
+            "ticker": "1211.HK",
+            "market": "US",
+            "operating_margin": 5.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "energy_storage_system_ess_expansion",
+      "label": "에너지 저장 장치(ESS) 확대",
+      "level": 3,
+      "group": "downstream",
+      "tooltip": {
+        "summary": "재생에너지의 간헐성을 보완하고 전력망 안정화를 위한 ESS는 2차 전지 시장의 또 다른 핵심 성장 동력입니다.",
+        "market_trend": "- 글로벌 ESS 시장 2023년 50GWh 규모 돌파, 2030년 400GWh 이상 성장 예상.\n- 재생에너지 연계 및 피크 저감용 대규모 ESS 프로젝트 증가.\n- 삼성SDI, LG에너지솔루션 등 국내 기업들이 ESS 전용 배터리 및 통합 솔루션 제공.",
+        "outlook": "- 장주기 ESS, 차세대 대용량 ESS 기술 개발을 통한 적용 범위 확대.\n- 전력 시장 가격 변동성에 대응하는 유연한 운영 시스템 구축.\n- 그리드 안정화 및 분산 전원 확대에 필수적인 인프라로 지속 성장.",
+        "stocks": [
+          {
+            "name": "삼성SDI",
+            "ticker": "006400.KS",
+            "market": "KR",
+            "operating_margin": 7.5
+          },
+          {
+            "name": "LG에너지솔루션",
+            "ticker": "373220.KS",
+            "market": "KR",
+            "operating_margin": 4.9
+          },
+          {
+            "name": "Fluence Energy",
+            "ticker": "FLNC",
+            "market": "US",
+            "operating_margin": null
+          },
+          {
+            "name": "Stem Inc",
+            "ticker": "STEM",
+            "market": "US",
+            "operating_margin": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "urban_air_mobility_uam",
+      "label": "도심 항공 모빌리티(UAM)",
+      "level": 3,
+      "group": "downstream",
+      "tooltip": {
+        "summary": "전기 수직 이착륙기(eVTOL)를 활용한 UAM은 미래 도시 교통의 혁신을 이끌며, 고성능 경량 배터리 수요를 창출합니다.",
+        "market_trend": "- 2025년 상용화 목표로 전 세계적으로 기술 개발 및 실증 사업 활발.\n- 고출력, 경량화, 고안전성 배터리 기술이 UAM 상용화의 핵심.\n- 한화시스템, 현대차 등 국내 기업들도 UAM 기체 개발 및 인프라 구축에 투자.",
+        "outlook": "- UAM 기체 대중화를 위한 배터리 기술 혁신 및 생산 단가 인하 필요.\n- 안전 운항을 위한 배터리 관리 시스템(BMS) 고도화 및 인증 규제 마련.\n- 도심 내 버티포트(Vertiport) 등 전용 인프라 구축 가속화.",
+        "stocks": [
+          {
+            "name": "한화시스템",
+            "ticker": "272210.KQ",
+            "market": "KR",
+            "operating_margin": 2.5
+          },
+          {
+            "name": "대한항공",
+            "ticker": "003490.KS",
+            "market": "KR",
+            "operating_margin": 14.2
+          },
+          {
+            "name": "Joby Aviation",
+            "ticker": "JOBY",
+            "market": "US",
+            "operating_margin": null
+          },
+          {
+            "name": "Archer Aviation",
+            "ticker": "ACHR",
+            "market": "US",
+            "operating_margin": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "charging_infrastructure_buildout",
+      "label": "충전 인프라 구축",
+      "level": 3,
+      "group": "downstream",
+      "tooltip": {
+        "summary": "전기차 보급 확대를 위해 필수적인 충전 인프라 구축은 배터리 산업의 성장을 촉진하는 핵심 선결 과제입니다.",
+        "market_trend": "- 2023년 기준 전 세계 공용 충전기 400만 기 돌파, 급속 충전 비중 확대 추세.\n- 정부의 보조금 정책 및 민간 투자 확대를 통해 충전소 설치 가속화.\n- 충전 표준화, 결제 시스템 간편화 등 사용자 편의성 증대 노력.",
+        "outlook": "- 초급속 충전(350kW 이상) 기술 발전 및 V2G(Vehicle-to-Grid) 확산.\n- 무선 충전 기술 상용화 및 로봇 충전 등 스마트 충전 기술 도입.\n- 충전 인프라와 전력망 연계를 통한 에너지 효율성 증대.",
+        "stocks": [
+          {
+            "name": "SK네트웍스",
+            "ticker": "001740.KS",
+            "market": "KR",
+            "operating_margin": 1.5
+          },
+          {
+            "name": "LG전자",
+            "ticker": "066570.KS",
+            "market": "KR",
+            "operating_margin": 4.4
+          },
+          {
+            "name": "ChargePoint Holdings",
+            "ticker": "CHPT",
+            "market": "US",
+            "operating_margin": null
+          },
+          {
+            "name": "EVgo Inc.",
+            "ticker": "EVGO",
+            "market": "US",
+            "operating_margin": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "renewable_energy_generation_expansion",
+      "label": "재생 에너지 발전 확대",
+      "level": 3,
+      "group": "downstream",
+      "tooltip": {
+        "summary": "태양광, 풍력 등 재생에너지 발전량 증가는 전력망 안정화를 위한 ESS 수요를 촉진하며 2차 전지 산업 발전에 기여합니다.",
+        "market_trend": "- 글로벌 재생에너지 발전 비중 2023년 역대 최고치 기록. 태양광, 풍력 중심으로 성장.\n- 각국 정부의 재생에너지 보조금 정책 및 신규 프로젝트 투자 확대.\n- 재생에너지의 간헐성으로 인한 전력 계통 불안정성 문제 해결 요구 증대.",
+        "outlook": "- 재생에너지 발전 단가 하락 및 효율성 증대로 경제성 확보.\n- 그리드 규모 ESS와 연계하여 재생에너지 수용성 확대.\n- 분산형 전원 시스템 구축을 통한 전력망 강건성 확보.",
+        "stocks": [
+          {
+            "name": "한화솔루션",
+            "ticker": "009830.KS",
+            "market": "KR",
+            "operating_margin": 0.9
+          },
+          {
+            "name": "씨에스윈드",
+            "ticker": "112610.KS",
+            "market": "KR",
+            "operating_margin": 3.4
+          },
+          {
+            "name": "Enphase Energy",
+            "ticker": "ENPH",
+            "market": "US",
+            "operating_margin": 20.8
+          },
+          {
+            "name": "First Solar",
+            "ticker": "FSLR",
+            "market": "US",
+            "operating_margin": 10.3
+          }
+        ]
+      }
+    },
+    {
+      "id": "solid_state_battery_development",
+      "label": "전고체 배터리 개발",
+      "level": 4,
+      "group": "substitute",
+      "tooltip": {
+        "summary": "액체 전해액 대신 고체 전해질을 사용하여 에너지 밀도, 안전성, 수명 등에서 획기적인 개선이 가능한 차세대 배터리입니다.",
+        "market_trend": "- 삼성SDI, 토요타 등 주요 기업 및 연구기관에서 개발 경쟁 치열. 2027년 상용화 목표.\n- 고체 전해질의 이온 전도도 향상 및 계면 저항 최소화가 핵심 난제.\n- 파일럿 라인 구축 및 초기 샘플 생산 단계에 진입.",
+        "outlook": "- 전기차 시장의 '게임 체인저'로 부상할 잠재력 보유. 장기적으로 2차 전지 산업 판도 변화 예상.\n- 고성능, 고안전성 배터리 수요를 충족하며 UAM 등 신규 시장 창출.\n- 양산성 확보 및 원가 절감이 상용화의 최종 관건.",
+        "stocks": [
+          {
+            "name": "이수스페셜티케미컬",
+            "ticker": "457190.KQ",
+            "market": "KR",
+            "operating_margin": null
+          },
+          {
+            "name": "한농화성",
+            "ticker": "037240.KQ",
+            "market": "KR",
+            "operating_margin": 3.2
+          },
+          {
+            "name": "QuantumScape",
+            "ticker": "QS",
+            "market": "US",
+            "operating_margin": null
+          },
+          {
+            "name": "Solid Power",
+            "ticker": "SLDP",
+            "market": "US",
+            "operating_margin": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "sodium_ion_battery",
+      "label": "나트륨 이온 배터리",
+      "level": 4,
+      "group": "substitute",
+      "tooltip": {
+        "summary": "리튬 대신 풍부한 나트륨을 사용하여 제조 단가를 낮출 수 있는 대안 배터리로, 중저가형 전기차 및 ESS 시장에 적합합니다.",
+        "market_trend": "- 중국 CATL 등이 상용화를 주도. 2023년 말 CATL 나트륨 이온 배터리 탑재 전기차 출시.\n- 에너지 밀도가 리튬 이온 배터리 대비 낮지만, 저온 성능 및 안전성 우수.\n- 리튬 가격 변동성에 대한 대안으로 주목받으며 연구 개발 활발.",
+        "outlook": "- 니치 시장(중저가 전기차, 소형 ESS) 공략을 통해 점진적으로 시장 확대.\n- 에너지 밀도 향상 및 수명 연장 기술 개발을 통해 경쟁력 강화.\n- 리튬 공급망 불안정성 완화에 기여하며 배터리 산업의 다양성 증대.",
+        "stocks": [
+          {
+            "name": "LG에너지솔루션",
+            "ticker": "373220.KS",
+            "market": "KR",
+            "operating_margin": 4.9
+          },
+          {
+            "name": "삼성SDI",
+            "ticker": "006400.KS",
+            "market": "KR",
+            "operating_margin": 7.5
+          },
+          {
+            "name": "CATL",
+            "ticker": "300750.SZ",
+            "market": "US",
+            "operating_margin": 10.9
+          },
+          {
+            "name": "Reliance Industries",
+            "ticker": "RELIANCE.NS",
+            "market": "US",
+            "operating_margin": 10.4
+          }
+        ]
+      }
+    },
+    {
+      "id": "hydrogen_fuel_cell",
+      "label": "수소 연료 전지",
+      "level": 4,
+      "group": "substitute",
+      "tooltip": {
+        "summary": "수소와 산소의 전기화학 반응을 통해 전기를 생산하는 장치로, 장거리 운송 및 대형 상용차 분야에서 2차 전지의 대안으로 주목받습니다.",
+        "market_trend": "- 현대차, 토요타 등 완성차 업체들이 수소차 개발 및 보급 추진 중.\n- 수소 생산, 저장, 운송 인프라 구축의 경제성 및 안전성 확보가 관건.\n- 발전용 연료 전지 시장 성장세 지속. 글로벌 시장 규모 2023년 20억 달러 이상.",
+        "outlook": "- 수소 경제 활성화 정책과 연계하여 수소차, 수소 선박 등 모빌리티 시장 확대.\n- 수소 충전 인프라 확충 및 수소 생산 단가 하락이 상용화의 핵심.\n- 2차 전지와 상호 보완적으로 친환경 모빌리티 시장을 이끌 것으로 기대.",
+        "stocks": [
+          {
+            "name": "두산퓨얼셀",
+            "ticker": "336260.KS",
+            "market": "KR",
+            "operating_margin": 1.1
+          },
+          {
+            "name": "현대모비스",
+            "ticker": "012330.KS",
+            "market": "KR",
+            "operating_margin": 5.4
+          },
+          {
+            "name": "Plug Power",
+            "ticker": "PLUG",
+            "market": "US",
+            "operating_margin": null
+          },
+          {
+            "name": "Ballard Power Systems",
+            "ticker": "BLDP",
+            "market": "US",
+            "operating_margin": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "next_gen_anode_silicon_li_metal",
+      "label": "차세대 음극재(실리콘/리튬메탈)",
+      "level": 4,
+      "group": "substitute",
+      "tooltip": {
+        "summary": "기존 흑연 음극재의 한계를 뛰어넘어 에너지 밀도를 획기적으로 높일 수 있는 실리콘 및 리튬메탈 기반의 차세대 음극재 기술입니다.",
+        "market_trend": "- 실리콘 음극재는 최대 10% 수준으로 도입되기 시작. 2025년 이후 확대 전망.\n- 리튬메탈 음극재는 이론적으로 최고 효율을 제공하나, 덴드라이트 형성 등 안전성 난제.\n- 대주전자재료 등 국내 기업들이 실리콘 음극재 상용화에 앞장서고 있음.",
+        "outlook": "- 전기차 1회 충전 주행거리 1,000km 시대를 여는 핵심 기술.\n- 실리콘 팽창 문제, 리튬메탈 안전성 문제 해결을 위한 기술 개발 집중.\n- 고성능 배터리 시장의 주요 경쟁력으로 부상할 잠재력.",
+        "stocks": [
+          {
+            "name": "대주전자재료",
+            "ticker": "078600.KQ",
+            "market": "KR",
+            "operating_margin": 7.5
+          },
+          {
+            "name": "나노신소재",
+            "ticker": "121600.KQ",
+            "market": "KR",
+            "operating_margin": 11.2
+          },
+          {
+            "name": "Sila Nanotechnologies",
+            "ticker": null,
+            "market": "US",
+            "operating_margin": null
+          },
+          {
+            "name": "Enovix",
+            "ticker": "ENVX",
+            "market": "US",
+            "operating_margin": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "lfp_battery_tech_advancement",
+      "label": "LFP 배터리 기술 발전",
+      "level": 4,
+      "group": "substitute",
+      "tooltip": {
+        "summary": "리튬인산철(LFP) 배터리는 NCM/NCA 대비 저렴한 가격과 높은 안전성을 바탕으로 중저가형 전기차 및 ESS 시장에서 경쟁력을 높이고 있습니다.",
+        "market_trend": "- 중국 CATL, BYD가 LFP 배터리 시장을 주도하며 글로벌 점유율 확대.\n- 에너지 밀도 한계를 극복하기 위한 셀투팩(CTP) 기술 등 혁신 도입.\n- 테슬라, 현대차 등 완성차 업체들도 LFP 배터리 채택 모델 확대.",
+        "outlook": "- NCM/NCA 배터리와 상호 보완하며 전기차 시장을 양분할 가능성.\n- 에너지 밀도 및 저온 성능 개선을 위한 기술 개발 지속.\n- 높은 가격 경쟁력과 안전성을 바탕으로 글로벌 시장 침투력 강화.",
+        "stocks": [
+          {
+            "name": "CATL",
+            "ticker": "300750.SZ",
+            "market": "US",
+            "operating_margin": 10.9
+          },
+          {
+            "name": "BYD Company",
+            "ticker": "1211.HK",
+            "market": "US",
+            "operating_margin": 5.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "tech_theft_protection_issues",
+      "label": "기술 탈취/보호 문제",
+      "level": 4,
+      "group": "substitute",
+      "tooltip": {
+        "summary": "2차 전지 핵심 기술은 국가 안보와 직결되며, 기술 유출 및 탈취 문제는 기업의 경쟁력 약화와 산업 생태계 교란을 야기하는 심각한 리스크입니다.",
+        "market_trend": "- 반도체, 배터리 등 첨단 산업 분야에서 기술 유출 시도 증가. 스파이 행위 및 내부자 유출 빈번.\n- 각국 정부는 기술 보호를 위한 법규 강화 및 수사 기관의 역할 증대.\n- 기업들은 기술 보안 시스템 강화 및 임직원 대상 보안 교육 확대.",
+        "outlook": "- 산업 스파이 행위 증가에 대비하여 국가 차원의 강력한 기술 보호 대책 마련.\n- 인공지능 기반의 보안 시스템 도입 및 블록체인 기술을 활용한 기술 이력 관리.\n- 핵심 기술을 보유한 기업들의 지식재산권(IP) 보호 전략 강화.",
+        "stocks": []
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "cathode_material_manufacturing",
+      "to": "secondary_battery_production",
+      "type": "supply",
+      "weight": 5
+    },
+    {
+      "from": "anode_material_manufacturing",
+      "to": "secondary_battery_production",
+      "type": "supply",
+      "weight": 5
+    },
+    {
+      "from": "separator_manufacturing",
+      "to": "secondary_battery_production",
+      "type": "supply",
+      "weight": 4
+    },
+    {
+      "from": "electrolyte_manufacturing",
+      "to": "secondary_battery_production",
+      "type": "supply",
+      "weight": 4
+    },
+    {
+      "from": "secondary_battery_production",
+      "to": "cell_module_pack_assembly",
+      "type": "supply",
+      "weight": 5
+    },
+    {
+      "from": "cell_module_pack_assembly",
+      "to": "ev_market_growth",
+      "type": "demand",
+      "weight": 5
+    },
+    {
+      "from": "cell_module_pack_assembly",
+      "to": "energy_storage_system_ess_expansion",
+      "type": "demand",
+      "weight": 4
+    },
+    {
+      "from": "cell_module_pack_assembly",
+      "to": "urban_air_mobility_uam",
+      "type": "demand",
+      "weight": 3
+    },
+    {
+      "from": "cell_module_pack_assembly",
+      "to": "battery_management_system_bms",
+      "type": "demand",
+      "weight": 4
+    },
+    {
+      "from": "battery_management_system_bms",
+      "to": "ev_market_growth",
+      "type": "influence",
+      "weight": 4
+    },
+    {
+      "from": "battery_management_system_bms",
+      "to": "energy_storage_system_ess_expansion",
+      "type": "influence",
+      "weight": 4
+    },
+    {
+      "from": "lithium_mining_refining",
+      "to": "cathode_material_manufacturing",
+      "type": "supply",
+      "weight": 5
+    },
+    {
+      "from": "nickel_cobalt_manganese_mining_refining",
+      "to": "cathode_material_manufacturing",
+      "type": "supply",
+      "weight": 5
+    },
+    {
+      "from": "natural_synthetic_graphite_production",
+      "to": "anode_material_manufacturing",
+      "type": "supply",
+      "weight": 5
+    },
+    {
+      "from": "electrolyte_key_raw_material_production",
+      "to": "electrolyte_manufacturing",
+      "type": "supply",
+      "weight": 4
+    },
+    {
+      "from": "copper_aluminum_foil_manufacturing",
+      "to": "secondary_battery_production",
+      "type": "supply",
+      "weight": 4
+    },
+    {
+      "from": "electricity_energy_supply",
+      "to": "secondary_battery_production",
+      "type": "supply",
+      "weight": 3
+    },
+    {
+      "from": "global_carbon_neutrality_goals",
+      "to": "ev_market_growth",
+      "type": "demand",
+      "weight": 5
+    },
+    {
+      "from": "global_carbon_neutrality_goals",
+      "to": "energy_storage_system_ess_expansion",
+      "type": "demand",
+      "weight": 5
+    },
+    {
+      "from": "global_carbon_neutrality_goals",
+      "to": "renewable_energy_generation_expansion",
+      "type": "demand",
+      "weight": 5
+    },
+    {
+      "from": "us_ira_cpa_policies",
+      "to": "secondary_battery_production",
+      "type": "influence",
+      "weight": 5
+    },
+    {
+      "from": "eu_crma_battery_act_regulations",
+      "to": "secondary_battery_production",
+      "type": "influence",
+      "weight": 4
+    },
+    {
+      "from": "china_domestic_first_strategy",
+      "to": "cathode_material_manufacturing",
+      "type": "influence",
+      "weight": 3
+    },
+    {
+      "from": "critical_mineral_supply_chain_reshaping",
+      "to": "lithium_mining_refining",
+      "type": "influence",
+      "weight": 4
+    },
+    {
+      "from": "critical_mineral_supply_chain_reshaping",
+      "to": "nickel_cobalt_manganese_mining_refining",
+      "type": "influence",
+      "weight": 4
+    },
+    {
+      "from": "global_interest_rate_hike_economic_slowdown",
+      "to": "ev_market_growth",
+      "type": "influence",
+      "weight": 4
+    },
+    {
+      "from": "renewable_energy_generation_expansion",
+      "to": "energy_storage_system_ess_expansion",
+      "type": "demand",
+      "weight": 4
+    },
+    {
+      "from": "ev_market_growth",
+      "to": "charging_infrastructure_buildout",
+      "type": "demand",
+      "weight": 4
+    },
+    {
+      "from": "charging_infrastructure_buildout",
+      "to": "ev_market_growth",
+      "type": "influence",
+      "weight": 4
+    },
+    {
+      "from": "solid_state_battery_development",
+      "to": "secondary_battery_production",
+      "type": "substitute",
+      "weight": 5
+    },
+    {
+      "from": "sodium_ion_battery",
+      "to": "secondary_battery_production",
+      "type": "substitute",
+      "weight": 3
+    },
+    {
+      "from": "hydrogen_fuel_cell",
+      "to": "ev_market_growth",
+      "type": "substitute",
+      "weight": 4
+    },
+    {
+      "from": "next_gen_anode_silicon_li_metal",
+      "to": "anode_material_manufacturing",
+      "type": "substitute",
+      "weight": 5
+    },
+    {
+      "from": "lfp_battery_tech_advancement",
+      "to": "cathode_material_manufacturing",
+      "type": "substitute",
+      "weight": 4
+    },
+    {
+      "from": "tech_theft_protection_issues",
+      "to": "secondary_battery_production",
+      "type": "influence",
+      "weight": 4
+    },
+    {
+      "from": "ev_market_growth",
+      "to": "battery_recycling_reuse",
+      "type": "demand",
+      "weight": 3
+    },
+    {
+      "from": "energy_storage_system_ess_expansion",
+      "to": "battery_recycling_reuse",
+      "type": "demand",
+      "weight": 3
+    },
+    {
+      "from": "battery_recycling_reuse",
+      "to": "lithium_mining_refining",
+      "type": "supply",
+      "weight": 4
+    },
+    {
+      "from": "battery_recycling_reuse",
+      "to": "nickel_cobalt_manganese_mining_refining",
+      "type": "supply",
+      "weight": 4
+    },
+    {
+      "from": "us_ira_cpa_policies",
+      "to": "critical_mineral_supply_chain_reshaping",
+      "type": "influence",
+      "weight": 5
+    },
+    {
+      "from": "eu_crma_battery_act_regulations",
+      "to": "battery_recycling_reuse",
+      "type": "influence",
+      "weight": 4
+    },
+    {
+      "from": "china_domestic_first_strategy",
+      "to": "critical_mineral_supply_chain_reshaping",
+      "type": "influence",
+      "weight": 4
+    },
+    {
+      "from": "lfp_battery_tech_advancement",
+      "to": "ev_market_growth",
+      "type": "influence",
+      "weight": 4
+    }
+  ]
+}

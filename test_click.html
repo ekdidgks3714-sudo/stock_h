@@ -1,0 +1,292 @@
+<html>
+    <head><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+        <meta charset="utf-8">
+        
+            <script src="lib/bindings/utils.js"></script>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/dist/vis-network.min.css" integrity="sha512-WgxfT5LWjfszlPHXRmBWHkV2eceiWTOBvrKCNbdgDYTHrT2AeLCGbF4sZlZw3UMN3WtL0tGUoIAKsu8mllg/XA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/vis-network.min.js" integrity="sha512-LnvoEWDFrqGHlHmDD2101OrLcbsfkrzoSpvtSQtxK3RMnRV0eOkhhBN2dXHKRrUU8p2DGRTk35n4O8nWSVe1mQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+            
+        
+<center>
+<h1></h1>
+</center>
+
+<!-- <link rel="stylesheet" href="../node_modules/vis/dist/vis.min.css" type="text/css" />
+<script type="text/javascript" src="../node_modules/vis/dist/vis.js"> </script>-->
+        <link
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6"
+          crossorigin="anonymous"
+        />
+        <script
+          src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf"
+          crossorigin="anonymous"
+        ></script>
+
+
+        <center>
+          <h1></h1>
+        </center>
+        <style type="text/css">
+
+             #mynetwork {
+                 width: 100%;
+                 height: 700px;
+                 background-color: #12122A;
+                 border: 1px solid lightgray;
+                 position: relative;
+                 float: left;
+             }
+
+             
+
+             
+
+             
+        </style>
+    </head>
+
+
+    <body>
+        <div class="card" style="width: 100%">
+            
+            
+            <div id="mynetwork" class="card-body"></div>
+        </div>
+
+        
+        
+
+        <script type="text/javascript">
+
+              // initialize global variables.
+              var edges;
+              var nodes;
+              var allNodes;
+              var allEdges;
+              var nodeColors;
+              var originalNodes;
+              var network;
+              var container;
+              var options, data;
+              var filter = {
+                  item : '',
+                  property : '',
+                  value : []
+              };
+
+              
+
+              
+
+              // This method is responsible for drawing the graph, returns the drawn network
+              function drawGraph() {
+                  var container = document.getElementById('mynetwork');
+
+                  
+
+                  // parsing and collecting nodes and edges from the python
+                  nodes = new vis.DataSet([{"color": {"background": "#4ECDC4", "border": "#2BA8A0", "highlight": {"background": "#4ECDC4", "border": "#FFFFFF"}, "hover": {"background": "#4ECDC4", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "secondary_battery_cell_manufacturing", "label": "\uc774\ucc28\uc804\uc9c0 \uc140 \uc81c\uc870", "physics": false, "shape": "dot", "size": 58, "title": "\ub2e4\uc591\ud55c \ud575\uc2ec \uc18c\uc7ac\ub4e4\uc744 \uc870\ub9bd\ud558\uc5ec \ucd5c\uc885 \ubc30\ud130\ub9ac \uc140\uc744 \uc0dd\uc0b0\ud558\ub294 \ud575\uc2ec \uacf5\uc815\uc73c\ub85c, \uc131\ub2a5\uacfc \ube44\uc6a9 \uacbd\uc7c1\ub825\uc744 \uc88c\uc6b0\ud569\ub2c8\ub2e4.", "x": 0, "y": 0}, {"color": {"background": "#4ECDC4", "border": "#2BA8A0", "highlight": {"background": "#4ECDC4", "border": "#FFFFFF"}, "hover": {"background": "#4ECDC4", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "cathode_material", "label": "\uc591\uadf9\uc7ac", "physics": true, "shape": "dot", "size": 36, "title": "\ubc30\ud130\ub9ac\uc758 \uc6a9\ub7c9\uacfc \ucd9c\ub825, \uc548\uc815\uc131\uc744 \uacb0\uc815\ud558\ub294 \ud575\uc2ec \uc18c\uc7ac\ub85c, \ub2c8\ucf08, \ucf54\ubc1c\ud2b8, \ub9dd\uac04, \uc54c\ub8e8\ubbf8\ub284 \ub4f1\uc758 \uae08\uc18d \uc6d0\ub8cc\ub85c \uc81c\uc870\ub429\ub2c8\ub2e4.", "x": 320, "y": 0}, {"color": {"background": "#4ECDC4", "border": "#2BA8A0", "highlight": {"background": "#4ECDC4", "border": "#FFFFFF"}, "hover": {"background": "#4ECDC4", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "anode_material", "label": "\uc74c\uadf9\uc7ac", "physics": true, "shape": "dot", "size": 36, "title": "\ubc30\ud130\ub9ac \ucda9\uc804 \uc2dc \ub9ac\ud2ac \uc774\uc628\uc744 \uc800\uc7a5\ud558\uace0 \ubc29\uc804 \uc2dc \ubc30\ucd9c\ud558\ub294 \uc5ed\ud560\uc744 \ud558\uba70, \uc8fc\ub85c \ud751\uc5f0\uc744 \uae30\ubc18\uc73c\ub85c \ud569\ub2c8\ub2e4.", "x": 199, "y": 250}, {"color": {"background": "#4ECDC4", "border": "#2BA8A0", "highlight": {"background": "#4ECDC4", "border": "#FFFFFF"}, "hover": {"background": "#4ECDC4", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "electrolyte", "label": "\uc804\ud574\uc561", "physics": true, "shape": "dot", "size": 36, "title": "\uc591\uadf9\uacfc \uc74c\uadf9 \uc0ac\uc774\uc5d0\uc11c \ub9ac\ud2ac \uc774\uc628\uc758 \uc774\ub3d9 \ud1b5\ub85c \uc5ed\ud560\uc744 \ud558\ub294 \uc561\uccb4\ub85c, \ubc30\ud130\ub9ac\uc758 \uc131\ub2a5\uacfc \uc548\uc804\uc131\uc5d0 \uc9c1\uc811\uc801\uc778 \uc601\ud5a5\uc744 \uc90d\ub2c8\ub2e4.", "x": -71, "y": 311}, {"color": {"background": "#4ECDC4", "border": "#2BA8A0", "highlight": {"background": "#4ECDC4", "border": "#FFFFFF"}, "hover": {"background": "#4ECDC4", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "separator", "label": "\ubd84\ub9ac\ub9c9", "physics": true, "shape": "dot", "size": 36, "title": "\uc591\uadf9\uacfc \uc74c\uadf9\uc758 \uc9c1\uc811\uc801\uc778 \uc811\ucd09\uc744 \ub9c9\uc544 \ub2e8\ub77d\uc744 \ubc29\uc9c0\ud558\uace0 \ub9ac\ud2ac \uc774\uc628\ub9cc \ud1b5\uacfc\uc2dc\ud0a4\ub294 \uc5ed\ud560\uc744 \ud558\ub294 \ud575\uc2ec \uc548\uc804 \uc18c\uc7ac\uc785\ub2c8\ub2e4.", "x": -288, "y": 138}, {"color": {"background": "#4ECDC4", "border": "#2BA8A0", "highlight": {"background": "#4ECDC4", "border": "#FFFFFF"}, "hover": {"background": "#4ECDC4", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "battery_module_pack_assembly", "label": "\ubc30\ud130\ub9ac \ubaa8\ub4c8/\ud329 \uc870\ub9bd", "physics": true, "shape": "dot", "size": 36, "title": "\uc0dd\uc0b0\ub41c \ubc30\ud130\ub9ac \uc140\uc744 \uc5ec\ub7ec \uac1c \ubb36\uc5b4 \ubaa8\ub4c8\ub85c \ub9cc\ub4e4\uace0, \uc774\ub97c \ub2e4\uc2dc \uc678\ubd80 \ucda9\uaca9\uacfc \uc5f4\ub85c\ubd80\ud130 \ubcf4\ud638\ud558\ub294 \ud329\uc73c\ub85c \uc870\ub9bd\ud569\ub2c8\ub2e4.", "x": -288, "y": -138}, {"color": {"background": "#4ECDC4", "border": "#2BA8A0", "highlight": {"background": "#4ECDC4", "border": "#FFFFFF"}, "hover": {"background": "#4ECDC4", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "battery_equipment_process_tech", "label": "\ubc30\ud130\ub9ac \uc7a5\ube44/\uacf5\uc815 \uae30\uc220", "physics": true, "shape": "dot", "size": 36, "title": "\uc774\ucc28\uc804\uc9c0 \uc0dd\uc0b0 \ub77c\uc778\uc758 \ud575\uc2ec \uc7a5\ube44\uc640 \uacf5\uc815 \uae30\uc220\ub85c, \uc0dd\uc0b0 \ud6a8\uc728\uc131\uacfc \uc218\uc728, \ube44\uc6a9 \uacbd\uc7c1\ub825\uc744 \uc88c\uc6b0\ud569\ub2c8\ub2e4.", "x": -71, "y": -311}, {"color": {"background": "#4ECDC4", "border": "#2BA8A0", "highlight": {"background": "#4ECDC4", "border": "#FFFFFF"}, "hover": {"background": "#4ECDC4", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "waste_battery_recycling", "label": "\ud3d0\ubc30\ud130\ub9ac \uc7ac\ud65c\uc6a9", "physics": true, "shape": "dot", "size": 36, "title": "\uc0ac\uc6a9 \ud6c4 \uc218\uba85\uc774 \ub2e4\ud55c \ubc30\ud130\ub9ac\uc5d0\uc11c \ub9ac\ud2ac, \ub2c8\ucf08, \ucf54\ubc1c\ud2b8 \ub4f1 \uace0\uac00\uc758 \ud575\uc2ec \uad11\ubb3c\uc744 \ud68c\uc218\ud558\uc5ec \uc7ac\ud65c\uc6a9\ud558\ub294 \uc0b0\uc5c5\uc785\ub2c8\ub2e4.", "x": 199, "y": -250}, {"color": {"background": "#FFB347", "border": "#C07A10", "highlight": {"background": "#FFB347", "border": "#FFFFFF"}, "hover": {"background": "#FFB347", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "us_ira_legislation", "label": "\ubbf8\uad6d IRA \ubc95\uc548", "physics": true, "shape": "diamond", "size": 24, "title": "\ubbf8\uad6d \ub0b4 \uc804\uae30\ucc28 \ubc0f \ubc30\ud130\ub9ac \uc0dd\uc0b0\uc744 \uc7a5\ub824\ud558\uc5ec \uc911\uad6d \uc758\uc874\ub3c4\ub97c \ub0ae\ucd94\uace0 \uc790\uad6d \uc0b0\uc5c5\uc744 \uc721\uc131\ud558\ub294 \uc815\ucc45\uc785\ub2c8\ub2e4.", "x": -288, "y": -345}, {"color": {"background": "#FFB347", "border": "#C07A10", "highlight": {"background": "#FFB347", "border": "#FFFFFF"}, "hover": {"background": "#FFB347", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "eu_crma_legislation", "label": "\uc720\ub7fd CRMA \ubc95\uc548", "physics": true, "shape": "diamond", "size": 24, "title": "\uc720\ub7fd\uc5f0\ud569\uc758 \ud575\uc2ec\uc6d0\uc790\uc7ac\ubc95\uc73c\ub85c, \uc5ed\ub0b4 \ud575\uc2ec \uad11\ubb3c \uacf5\uae09\ub9dd\uc744 \ud655\ubcf4\ud558\uace0 \uc21c\ud658\uacbd\uc81c\ub97c \ucd09\uc9c4\ud558\uc5ec \uc804\ub7b5\uc801 \uc790\uc728\uc131\uc744 \uac15\ud654\ud569\ub2c8\ub2e4.", "x": 444, "y": 70}, {"color": {"background": "#FFB347", "border": "#C07A10", "highlight": {"background": "#FFB347", "border": "#FFFFFF"}, "hover": {"background": "#FFB347", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "carbon_neutrality_policy", "label": "\ud0c4\uc18c \uc911\ub9bd \uc815\ucc45", "physics": true, "shape": "diamond", "size": 24, "title": "\uc804 \uc138\uacc4\uc801\uc73c\ub85c \ud0c4\uc18c \ubc30\ucd9c\ub7c9\uc744 \uc81c\ub85c\ud654\ud558\ub824\ub294 \ub178\ub825\uc73c\ub85c, \uc804\uae30\ucc28, ESS \ub4f1 \uce5c\ud658\uacbd \uc5d0\ub108\uc9c0 \uc804\ud658 \uc218\uc694\ub97c \ucd09\uc9c4\ud569\ub2c8\ub2e4.", "x": -70, "y": 444}, {"color": {"background": "#FFB347", "border": "#C07A10", "highlight": {"background": "#FFB347", "border": "#FFFFFF"}, "hover": {"background": "#FFB347", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "global_supply_chain_reorganization", "label": "\uae00\ub85c\ubc8c \uacf5\uae09\ub9dd \uc7ac\ud3b8", "physics": true, "shape": "diamond", "size": 24, "title": "\uc9c0\uc815\ud559\uc801 \uac08\ub4f1\uacfc \ubcf4\ud638\ubb34\uc5ed\uc8fc\uc758 \uc2ec\ud654\ub85c \uc778\ud574 \uae30\uc5c5\ub4e4\uc774 \uacf5\uae09\ub9dd\uc744 \ub2e4\ubcc0\ud654\ud558\uace0 \uc790\uad6d\ud654\ud558\ub294 \ucd94\uc138\uc785\ub2c8\ub2e4.", "x": 75, "y": 443}, {"color": {"background": "#FFB347", "border": "#C07A10", "highlight": {"background": "#FFB347", "border": "#FFFFFF"}, "hover": {"background": "#FFB347", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "resource_nationalism", "label": "\uc790\uc6d0 \ubbfc\uc871\uc8fc\uc758", "physics": true, "shape": "diamond", "size": 24, "title": "\uc8fc\uc694 \uc790\uc6d0 \ubcf4\uc720\uad6d\ub4e4\uc774 \uc790\uad6d \ub0b4 \uc790\uc6d0 \uac1c\ubc1c \ubc0f \uac00\uacf5\uc744 \uac15\ud654\ud558\uace0 \uc218\ucd9c\uc744 \ud1b5\uc81c\ud558\ub824\ub294 \uacbd\ud5a5\uc73c\ub85c, \ubc30\ud130\ub9ac \ud575\uc2ec \uad11\ubb3c\uc744 \ud655\ubcf4\ud558\uae30 \uc704\ud55c \uc9c0\uc815\ud559\uc801 \uacbd\uc7c1\uc744 \uc2ec\ud654\uc2dc\ud0b5\ub2c8\ub2e4.", "x": -38, "y": -448}, {"color": {"background": "#6BCF7F", "border": "#3A9E4F", "highlight": {"background": "#6BCF7F", "border": "#FFFFFF"}, "hover": {"background": "#6BCF7F", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "lithium", "label": "\ub9ac\ud2ac", "physics": true, "shape": "diamond", "size": 24, "title": "\uc774\ucc28\uc804\uc9c0\uc758 \ud575\uc2ec \uc6d0\ub8cc\ub85c, \ub192\uc740 \uc5d0\ub108\uc9c0 \ubc00\ub3c4\ub97c \uad6c\ud604\ud558\ub294 \ub370 \ud544\uc218\uc801\uc774\uba70 \uac00\uaca9 \ubcc0\ub3d9\uc131\uc774 \ud07d\ub2c8\ub2e4.", "x": -200, "y": -403}, {"color": {"background": "#6BCF7F", "border": "#3A9E4F", "highlight": {"background": "#6BCF7F", "border": "#FFFFFF"}, "hover": {"background": "#6BCF7F", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "nickel_cobalt", "label": "\ub2c8\ucf08/\ucf54\ubc1c\ud2b8", "physics": true, "shape": "diamond", "size": 24, "title": "\uc591\uadf9\uc7ac\uc758 \uc8fc \uc6d0\ub8cc\ub85c, \ub2c8\ucf08\uc740 \ubc30\ud130\ub9ac \uc5d0\ub108\uc9c0 \ubc00\ub3c4\ub97c \ub192\uc774\uace0 \ucf54\ubc1c\ud2b8\ub294 \uc548\uc815\uc131\uc744 \ud5a5\uc0c1\uc2dc\ud0a4\uba70, \uacf5\uae09\ub9dd \ub9ac\uc2a4\ud06c\uac00 \ub192\uc2b5\ub2c8\ub2e4.", "x": 350, "y": -282}, {"color": {"background": "#6BCF7F", "border": "#3A9E4F", "highlight": {"background": "#6BCF7F", "border": "#FFFFFF"}, "hover": {"background": "#6BCF7F", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "graphite", "label": "\ud751\uc5f0", "physics": true, "shape": "diamond", "size": 24, "title": "\uc74c\uadf9\uc7ac\uc758 \uc8fc \uc6d0\ub8cc\ub85c, \ub9ac\ud2ac \uc774\uc628\uc744 \uc548\uc815\uc801\uc73c\ub85c \uc800\uc7a5\ud558\uace0 \ubc29\ucd9c\ud558\ub294 \uc5ed\ud560\uc744 \ud558\uba70, \ub300\ubd80\ubd84 \uc911\uad6d\uc5d0\uc11c \uacf5\uae09\ub429\ub2c8\ub2e4.", "x": 384, "y": 233}, {"color": {"background": "#6BCF7F", "border": "#3A9E4F", "highlight": {"background": "#6BCF7F", "border": "#FFFFFF"}, "hover": {"background": "#6BCF7F", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "copper_foil", "label": "\ub3d9\ubc15", "physics": true, "shape": "diamond", "size": 24, "title": "\ubc30\ud130\ub9ac \uc74c\uadf9\uc5d0\uc11c \uc804\uc790\ub97c \ubaa8\uc73c\uace0 \uc774\ub3d9\uc2dc\ud0a4\ub294 \uc5ed\ud560\uc744 \ud558\ub294 \uc587\uc740 \uad6c\ub9ac\ub9c9\uc73c\ub85c, \uc804\uae30\ucc28 \ubc30\ud130\ub9ac \uc6a9\ub7c9 \uc99d\ub300\uc5d0 \ud544\uc218\uc801\uc785\ub2c8\ub2e4.", "x": -396, "y": 212}, {"color": {"background": "#6BCF7F", "border": "#3A9E4F", "highlight": {"background": "#6BCF7F", "border": "#FFFFFF"}, "hover": {"background": "#6BCF7F", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "mining_refining_technology", "label": "\uad11\ubb3c \ucc44\uad74/\uc815\uc81c \uae30\uc220", "physics": true, "shape": "diamond", "size": 24, "title": "\ubc30\ud130\ub9ac \ud575\uc2ec \uad11\ubb3c\uc744 \ud6a8\uc728\uc801\uc774\uace0 \uce5c\ud658\uacbd\uc801\uc73c\ub85c \ucc44\uad74 \ubc0f \uc815\uc81c\ud558\ub294 \uae30\uc220\ub85c, \uc6d0\uac00 \uacbd\uc7c1\ub825\uacfc \uacf5\uae09 \uc548\uc815\uc131\uc5d0 \uc911\uc694\ud569\ub2c8\ub2e4.", "x": 442, "y": 83}, {"color": {"background": "#6BCF7F", "border": "#3A9E4F", "highlight": {"background": "#6BCF7F", "border": "#FFFFFF"}, "hover": {"background": "#6BCF7F", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "power_supply_renewable_energy", "label": "\uc804\ub825 \uacf5\uae09/\uc7ac\uc0dd\uc5d0\ub108\uc9c0", "physics": true, "shape": "diamond", "size": 24, "title": "\ubc30\ud130\ub9ac \uc0dd\uc0b0 \uacf5\uc815\uc740 \uc804\ub825 \uc18c\ubaa8\uac00 \ud06c\uba70, \uce5c\ud658\uacbd \uc7ac\uc0dd\uc5d0\ub108\uc9c0 \uc0ac\uc6a9\uc740 \ud0c4\uc18c \ubc30\ucd9c \uaddc\uc81c \ub300\uc751\uc5d0 \ud544\uc218\uc801\uc785\ub2c8\ub2e4.", "x": 88, "y": 441}, {"color": {"background": "#B39DDB", "border": "#7B6BA8", "highlight": {"background": "#B39DDB", "border": "#FFFFFF"}, "hover": {"background": "#B39DDB", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "electric_vehicle_market", "label": "\uc804\uae30\ucc28 \uc2dc\uc7a5", "physics": true, "shape": "diamond", "size": 24, "title": "\uc774\ucc28\uc804\uc9c0\uc758 \ucd5c\ub300 \uc218\uc694\ucc98\ub85c, \uac01\uad6d \uc815\ubd80\uc758 \uce5c\ud658\uacbd \uc815\ucc45\uacfc \uc18c\ube44\uc790\ub4e4\uc758 \ud658\uacbd \uc778\uc2dd\uc774 \uc131\uc7a5\uc744 \uacac\uc778\ud558\uace0 \uc788\uc2b5\ub2c8\ub2e4.", "x": -449, "y": -15}, {"color": {"background": "#B39DDB", "border": "#7B6BA8", "highlight": {"background": "#B39DDB", "border": "#FFFFFF"}, "hover": {"background": "#B39DDB", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "ess_market", "label": "ESS \uc2dc\uc7a5", "physics": true, "shape": "diamond", "size": 24, "title": "\uc0dd\uc0b0\ub41c \uc804\ub825\uc744 \uc800\uc7a5\ud558\uace0 \ud544\uc694\ud55c \uc2dc\uc810\uc5d0 \uacf5\uae09\ud558\ub294 \uc5d0\ub108\uc9c0 \uc800\uc7a5 \uc2dc\uc2a4\ud15c \uc2dc\uc7a5\uc73c\ub85c, \uc7ac\uc0dd\uc5d0\ub108\uc9c0 \ud655\uc0b0\uacfc \ud568\uaed8 \uc131\uc7a5\ud569\ub2c8\ub2e4.", "x": 443, "y": 74}, {"color": {"background": "#B39DDB", "border": "#7B6BA8", "highlight": {"background": "#B39DDB", "border": "#FFFFFF"}, "hover": {"background": "#B39DDB", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "ev_charging_infrastructure", "label": "\uc804\uae30\ucc28 \ucda9\uc804 \uc778\ud504\ub77c", "physics": true, "shape": "diamond", "size": 24, "title": "\uc804\uae30\ucc28 \ubcf4\uae09 \ud655\ub300\ub97c \uc704\ud574 \ud544\uc218\uc801\uc778 \ucda9\uc804\uc18c \ubc0f \uad00\ub828 \uc124\ube44\ub85c, \uc811\uadfc\uc131\uacfc \ud3b8\uc758\uc131\uc774 \uc2dc\uc7a5 \uc131\uc7a5\uc5d0 \uc911\uc694\ud55c \uc694\uc18c\uc785\ub2c8\ub2e4.", "x": 142, "y": 426}, {"color": {"background": "#B39DDB", "border": "#7B6BA8", "highlight": {"background": "#B39DDB", "border": "#FFFFFF"}, "hover": {"background": "#B39DDB", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "urban_air_mobility", "label": "\ub3c4\uc2ec\ud56d\uacf5\ubaa8\ube4c\ub9ac\ud2f0 (UAM)", "physics": true, "shape": "diamond", "size": 24, "title": "\uc804\uae30 \ub3d9\ub825\uc744 \uae30\ubc18\uc73c\ub85c \ub3c4\uc2ec \uc0c1\uacf5\uc744 \ud65c\uc6a9\ud558\ub294 \ubbf8\ub798 \uc774\ub3d9 \uc218\ub2e8\uc73c\ub85c, \uace0\uc131\ub2a5 \uacbd\ub7c9 \ubc30\ud130\ub9ac \uae30\uc220\uc774 \ud575\uc2ec\uc774\uba70, \ubbf8\ub798 \ubaa8\ube4c\ub9ac\ud2f0 \uc11c\ube44\uc2a4\uc758 \uc911\uc694\ud55c \ud55c \ucd95\uc744 \ub2f4\ub2f9\ud569\ub2c8\ub2e4.", "x": -264, "y": -363}, {"color": {"background": "#F38181", "border": "#C05555", "highlight": {"background": "#F38181", "border": "#FFFFFF"}, "hover": {"background": "#F38181", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "solid_state_battery", "label": "\uc804\uace0\uccb4 \ubc30\ud130\ub9ac", "physics": true, "shape": "triangle", "size": 24, "title": "\uc561\uccb4 \uc804\ud574\uc561 \ub300\uc2e0 \uace0\uccb4 \uc804\ud574\uc9c8\uc744 \uc0ac\uc6a9\ud558\uc5ec \uc5d0\ub108\uc9c0 \ubc00\ub3c4\uc640 \uc548\uc804\uc131\uc744 \ud68d\uae30\uc801\uc73c\ub85c \ub192\uc778 \ucc28\uc138\ub300 \ubc30\ud130\ub9ac\uc785\ub2c8\ub2e4.", "x": -557, "y": -161}, {"color": {"background": "#F38181", "border": "#C05555", "highlight": {"background": "#F38181", "border": "#FFFFFF"}, "hover": {"background": "#F38181", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "hydrogen_fuel_cell", "label": "\uc218\uc18c \uc5f0\ub8cc\uc804\uc9c0", "physics": true, "shape": "triangle", "size": 24, "title": "\uc218\uc18c\uc640 \uc0b0\uc18c\uc758 \ud654\ud559 \ubc18\uc751\uc73c\ub85c \uc804\uae30\ub97c \uc0dd\uc0b0\ud558\ub294 \uc7a5\uce58\ub85c, \uc804\uae30\ucc28 \ubc0f \ubc1c\uc804\uc6a9 \uc5d0\ub108\uc9c0\uc6d0\uc73c\ub85c\uc11c \uc774\ucc28\uc804\uc9c0\uc640 \uacbd\uc7c1\ud569\ub2c8\ub2e4.", "x": 107, "y": 570}, {"color": {"background": "#F38181", "border": "#C05555", "highlight": {"background": "#F38181", "border": "#FFFFFF"}, "hover": {"background": "#F38181", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "sodium_ion_battery", "label": "\ub098\ud2b8\ub968 \uc774\uc628 \ubc30\ud130\ub9ac", "physics": true, "shape": "triangle", "size": 24, "title": "\ub9ac\ud2ac\ubcf4\ub2e4 \ud48d\ubd80\ud55c \ub098\ud2b8\ub968\uc744 \uc0ac\uc6a9\ud558\ub294 \ubc30\ud130\ub9ac\ub85c, \uc800\ub834\ud55c \uac00\uaca9\uc774 \uc7a5\uc810\uc774\ub098 \uc5d0\ub108\uc9c0 \ubc00\ub3c4\uac00 \ub0ae\uc544 \ud2b9\uc815 \uc6a9\ub3c4\uc5d0\uc11c \uc774\ucc28\uc804\uc9c0\uc640 \uacbd\uc7c1\ud569\ub2c8\ub2e4.", "x": -491, "y": -308}, {"color": {"background": "#F38181", "border": "#C05555", "highlight": {"background": "#F38181", "border": "#FFFFFF"}, "hover": {"background": "#F38181", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "lfp_battery_technology_advancement", "label": "LFP \ubc30\ud130\ub9ac \uae30\uc220 \ubc1c\uc804", "physics": true, "shape": "triangle", "size": 24, "title": "\ub9ac\ud2ac\uc778\uc0b0\ucca0(LFP) \uae30\ubc18 \ubc30\ud130\ub9ac\uc758 \uc131\ub2a5 \uac1c\uc120\uc73c\ub85c, \uc800\uac00\ud615 \uc804\uae30\ucc28 \ubc0f ESS \uc2dc\uc7a5\uc5d0\uc11c NCM/NCA \ubc30\ud130\ub9ac\uc640 \uacbd\uc7c1\uc774 \uc2ec\ud654\ub429\ub2c8\ub2e4.", "x": 211, "y": -540}, {"color": {"background": "#F38181", "border": "#C05555", "highlight": {"background": "#F38181", "border": "#FFFFFF"}, "hover": {"background": "#F38181", "border": "#FFFFFFCC"}}, "font": {"color": "#E0E0E0"}, "id": "long_duration_energy_storage_tech", "label": "\uc7a5\uc8fc\uae30 \uc5d0\ub108\uc9c0 \uc800\uc7a5 \uae30\uc220", "physics": true, "shape": "triangle", "size": 24, "title": "\ub808\ub3c5\uc2a4 \ud750\ub984 \ubc30\ud130\ub9ac, \uc555\ucd95 \uacf5\uae30 \uc800\uc7a5 \ub4f1 \ub9ac\ud2ac\uc774\uc628 \ubc30\ud130\ub9ac\ubcf4\ub2e4 \uc7a5\uc2dc\uac04 \uc5d0\ub108\uc9c0 \uc800\uc7a5\uc774 \uac00\ub2a5\ud55c \uae30\uc220\ub85c, \ub300\uaddc\ubaa8 ESS \uc2dc\uc7a5\uc5d0\uc11c \uacbd\uc7c1\ud569\ub2c8\ub2e4.", "x": 579, "y": 23}]);
+                  edges = new vis.DataSet([{"arrows": "to", "color": "#FFB347", "dashes": false, "from": "us_ira_legislation", "title": "", "to": "global_supply_chain_reorganization", "width": 6.0}, {"arrows": "to", "color": "#FFB347", "dashes": false, "from": "eu_crma_legislation", "title": "", "to": "global_supply_chain_reorganization", "width": 6.0}, {"arrows": "to", "color": "#6BCF7F", "dashes": false, "from": "carbon_neutrality_policy", "title": "", "to": "electric_vehicle_market", "width": 7.5}, {"arrows": "to", "color": "#6BCF7F", "dashes": false, "from": "carbon_neutrality_policy", "title": "", "to": "ess_market", "width": 7.5}, {"arrows": "to", "color": "#FFB347", "dashes": false, "from": "resource_nationalism", "title": "", "to": "lithium", "width": 6.0}, {"arrows": "to", "color": "#FFB347", "dashes": false, "from": "resource_nationalism", "title": "", "to": "nickel_cobalt", "width": 6.0}, {"arrows": "to", "color": "#FFB347", "dashes": false, "from": "global_supply_chain_reorganization", "title": "", "to": "mining_refining_technology", "width": 4.5}, {"arrows": "to", "color": "#4ECDC4", "dashes": false, "from": "mining_refining_technology", "title": "", "to": "lithium", "width": 6.0}, {"arrows": "to", "color": "#4ECDC4", "dashes": false, "from": "mining_refining_technology", "title": "", "to": "nickel_cobalt", "width": 6.0}, {"arrows": "to", "color": "#4ECDC4", "dashes": false, "from": "mining_refining_technology", "title": "", "to": "graphite", "width": 4.5}, {"arrows": "to", "color": "#4ECDC4", "dashes": false, "from": "mining_refining_technology", "title": "", "to": "copper_foil", "width": 4.5}, {"arrows": "to", "color": "#4ECDC4", "dashes": false, "from": "lithium", "title": "", "to": "cathode_material", "width": 7.5}, {"arrows": "to", "color": "#4ECDC4", "dashes": false, "from": "nickel_cobalt", "title": "", "to": "cathode_material", "width": 7.5}, {"arrows": "to", "color": "#4ECDC4", "dashes": false, "from": "graphite", "title": "", "to": "anode_material", "width": 6.0}, {"arrows": "to", "color": "#4ECDC4", "dashes": false, "from": "power_supply_renewable_energy", "title": "", "to": "secondary_battery_cell_manufacturing", "width": 4.5}, {"arrows": "to", "color": "#4ECDC4", "dashes": false, "from": "power_supply_renewable_energy", "title": "", "to": "cathode_material", "width": 4.5}, {"arrows": "to", "color": "#4ECDC4", "dashes": false, "from": "cathode_material", "title": "", "to": "secondary_battery_cell_manufacturing", "width": 7.5}, {"arrows": "to", "color": "#4ECDC4", "dashes": false, "from": "anode_material", "title": "", "to": "secondary_battery_cell_manufacturing", "width": 7.5}, {"arrows": "to", "color": "#4ECDC4", "dashes": false, "from": "electrolyte", "title": "", "to": "secondary_battery_cell_manufacturing", "width": 6.0}, {"arrows": "to", "color": "#4ECDC4", "dashes": false, "from": "separator", "title": "", "to": "secondary_battery_cell_manufacturing", "width": 6.0}, {"arrows": "to", "color": "#4ECDC4", "dashes": false, "from": "copper_foil", "title": "", "to": "secondary_battery_cell_manufacturing", "width": 4.5}, {"arrows": "to", "color": "#4ECDC4", "dashes": false, "from": "battery_equipment_process_tech", "title": "", "to": "secondary_battery_cell_manufacturing", "width": 6.0}, {"arrows": "to", "color": "#4ECDC4", "dashes": false, "from": "secondary_battery_cell_manufacturing", "title": "", "to": "battery_module_pack_assembly", "width": 7.5}, {"arrows": "to", "color": "#6BCF7F", "dashes": false, "from": "battery_module_pack_assembly", "title": "", "to": "electric_vehicle_market", "width": 7.5}, {"arrows": "to", "color": "#6BCF7F", "dashes": false, "from": "battery_module_pack_assembly", "title": "", "to": "ess_market", "width": 6.0}, {"arrows": "to", "color": "#6BCF7F", "dashes": false, "from": "battery_module_pack_assembly", "title": "", "to": "urban_air_mobility", "width": 4.5}, {"arrows": "to", "color": "#6BCF7F", "dashes": false, "from": "electric_vehicle_market", "title": "", "to": "ev_charging_infrastructure", "width": 6.0}, {"arrows": "to", "color": "#6BCF7F", "dashes": false, "from": "electric_vehicle_market", "title": "", "to": "waste_battery_recycling", "width": 4.5}, {"arrows": "to", "color": "#6BCF7F", "dashes": false, "from": "ess_market", "title": "", "to": "waste_battery_recycling", "width": 3.0}, {"arrows": "to", "color": "#4ECDC4", "dashes": false, "from": "waste_battery_recycling", "title": "", "to": "lithium", "width": 4.5}, {"arrows": "to", "color": "#4ECDC4", "dashes": false, "from": "waste_battery_recycling", "title": "", "to": "nickel_cobalt", "width": 4.5}, {"arrows": "to", "color": "#FFB347", "dashes": false, "from": "us_ira_legislation", "title": "", "to": "secondary_battery_cell_manufacturing", "width": 6.0}, {"arrows": "to", "color": "#FFB347", "dashes": false, "from": "eu_crma_legislation", "title": "", "to": "secondary_battery_cell_manufacturing", "width": 6.0}, {"arrows": "to", "color": "#FFB347", "dashes": false, "from": "carbon_neutrality_policy", "title": "", "to": "power_supply_renewable_energy", "width": 6.0}, {"arrows": "to", "color": "#6BCF7F", "dashes": false, "from": "electric_vehicle_market", "title": "", "to": "cathode_material", "width": 6.0}, {"arrows": "to", "color": "#6BCF7F", "dashes": false, "from": "electric_vehicle_market", "title": "", "to": "anode_material", "width": 6.0}, {"arrows": "to", "color": "#FFB347", "dashes": false, "from": "ev_charging_infrastructure", "title": "", "to": "electric_vehicle_market", "width": 6.0}, {"arrows": "to", "color": "#FFB347", "dashes": false, "from": "global_supply_chain_reorganization", "title": "", "to": "battery_equipment_process_tech", "width": 4.5}, {"arrows": "to", "color": "#FFB347", "dashes": false, "from": "resource_nationalism", "title": "", "to": "waste_battery_recycling", "width": 4.5}, {"arrows": "to", "color": "#6BCF7F", "dashes": false, "from": "urban_air_mobility", "title": "", "to": "battery_equipment_process_tech", "width": 4.5}, {"arrows": "to", "color": "#4ECDC4", "dashes": false, "from": "lithium", "title": "", "to": "electrolyte", "width": 3.0}, {"arrows": "to", "color": "#4ECDC4", "dashes": false, "from": "nickel_cobalt", "title": "", "to": "electrolyte", "width": 3.0}, {"arrows": "to", "color": "#6BCF7F", "dashes": false, "from": "ess_market", "title": "", "to": "battery_equipment_process_tech", "width": 4.5}, {"arrows": "to", "color": "#E63946", "dashes": true, "from": "solid_state_battery", "title": "", "to": "secondary_battery_cell_manufacturing", "width": 7.5}, {"arrows": "to", "color": "#E63946", "dashes": true, "from": "hydrogen_fuel_cell", "title": "", "to": "electric_vehicle_market", "width": 6.0}, {"arrows": "to", "color": "#E63946", "dashes": true, "from": "sodium_ion_battery", "title": "", "to": "ess_market", "width": 4.5}, {"arrows": "to", "color": "#E63946", "dashes": true, "from": "lfp_battery_technology_advancement", "title": "", "to": "cathode_material", "width": 6.0}, {"arrows": "to", "color": "#E63946", "dashes": true, "from": "long_duration_energy_storage_tech", "title": "", "to": "ess_market", "width": 6.0}]);
+
+                  nodeColors = {};
+                  allNodes = nodes.get({ returnType: "Object" });
+                  for (nodeId in allNodes) {
+                    nodeColors[nodeId] = allNodes[nodeId].color;
+                  }
+                  allEdges = edges.get({ returnType: "Object" });
+                  // adding nodes and edges to the graph
+                  data = {nodes: nodes, edges: edges};
+
+                  var options = {"physics": {"enabled": true, "barnesHut": {"gravitationalConstant": -52000, "centralGravity": 0.04, "springLength": 390, "springConstant": 0.013, "damping": 0.14, "avoidOverlap": 1.0}, "stabilization": {"enabled": true, "iterations": 800, "updateInterval": 10, "fit": true}, "minVelocity": 0.75}, "interaction": {"hover": true, "tooltipDelay": 80, "hideEdgesOnDrag": true, "navigationButtons": true, "keyboard": true, "multiselect": true, "zoomView": true}, "edges": {"smooth": {"enabled": true, "type": "cubicBezier", "forceDirection": "none", "roundness": 0.45}, "shadow": {"enabled": true, "color": "rgba(0,0,0,0.2)", "size": 5}, "selectionWidth": 3}, "nodes": {"font": {"face": "NotoSansKR,sans-serif", "strokeWidth": 4, "strokeColor": "#12122A"}, "shadow": {"enabled": true, "color": "rgba(0,0,0,0.45)", "size": 12, "x": 2, "y": 3}, "scaling": {"label": {"enabled": true, "min": 10, "max": 22}}}};
+
+                  
+
+
+                  
+
+                  window._visNet = network = new vis.Network(container, data, options);
+
+                  
+
+                  
+
+                  
+
+
+                  
+
+                  return network;
+
+              }
+              drawGraph();
+        </script>
+    
+<style>
+#_np::-webkit-scrollbar{width:4px}
+#_np::-webkit-scrollbar-track{background:transparent}
+#_np::-webkit-scrollbar-thumb{background:#4ECDC466;border-radius:4px}
+._s{font-size:11px;font-weight:700;color:#7EC8D0;letter-spacing:.6px;
+  margin:13px 0 6px;display:flex;align-items:center;gap:6px;text-transform:uppercase}
+._s::after{content:'';flex:1;height:1px;background:#ffffff12}
+</style>
+
+<div id="_np" style="
+  position:fixed;right:14px;top:14px;width:316px;max-height:86vh;overflow-y:auto;
+  background:rgba(10,10,26,0.97);border:1px solid #4ECDC455;border-radius:14px;
+  padding:16px;color:#d8d8d8;font-family:'Noto Sans KR',sans-serif;
+  display:none;z-index:9999;box-shadow:0 14px 52px rgba(0,0,0,0.72);
+">
+  <!-- 헤더 -->
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+    <span id="_np_badge" style="padding:3px 10px;border-radius:20px;
+      font-size:10px;font-weight:700;letter-spacing:.6px"></span>
+    <button onclick="document.getElementById('_np').style.display='none'"
+      style="background:none;border:none;cursor:pointer;color:#555;
+             font-size:17px;line-height:1;padding:0;margin-left:8px">✕</button>
+  </div>
+
+  <h3 id="_np_label" style="margin:0 0 10px;color:#FFD700;font-size:15px;
+    line-height:1.45;word-break:keep-all"></h3>
+
+  <!-- 개념 요약 -->
+  <div id="_np_summary" style="font-size:12px;line-height:1.78;color:#c0c0c0;
+    background:#ffffff09;border-radius:8px;padding:10px 12px;
+    border-left:2px solid #4ECDC499;margin-bottom:2px"></div>
+
+  <!-- 시장 동향 -->
+  <div id="_w_trend">
+    <div class="_s">📊 시장 동향 &amp; 기술 현황</div>
+    <div id="_np_trend" style="font-size:12px;line-height:1.78;color:#bbb"></div>
+  </div>
+
+  <!-- 미래 전망 -->
+  <div id="_w_outlook">
+    <div class="_s">🔭 미래 전망 &amp; 성장 포인트</div>
+    <div id="_np_outlook" style="font-size:12px;line-height:1.78;color:#bbb"></div>
+  </div>
+
+  <!-- 국내 종목 -->
+  <div id="_w_kr">
+    <div class="_s">🇰🇷 국내 주요 종목</div>
+    <div id="_np_kr"></div>
+  </div>
+
+  <!-- 해외 종목 -->
+  <div id="_w_us">
+    <div class="_s">🇺🇸 글로벌 주요 종목</div>
+    <div id="_np_us"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var NI={"secondary_battery_cell_manufacturing": {"label": "이차전지 셀 제조", "group": "midstream", "summary": "다양한 핵심 소재들을 조립하여 최종 배터리 셀을 생산하는 핵심 공정으로, 성능과 비용 경쟁력을 좌우합니다.", "market_trend": "", "outlook": "", "stocks_kr": [{"name": "LG에너지솔루션", "ticker": "373220.KQ", "market": "KR", "operating_margin": 6.3}, {"name": "삼성SDI", "ticker": "006400.KS", "market": "KR", "operating_margin": 6.8}], "stocks_us": []}, "cathode_material": {"label": "양극재", "group": "midstream", "summary": "배터리의 용량과 출력, 안정성을 결정하는 핵심 소재로, 니켈, 코발트, 망간, 알루미늄 등의 금속 원료로 제조됩니다.", "market_trend": "", "outlook": "", "stocks_kr": [{"name": "에코프로비엠", "ticker": "247540.KQ", "market": "KR", "operating_margin": 5.4}, {"name": "포스코퓨처엠", "ticker": "003670.KS", "market": "KR", "operating_margin": 4.1}], "stocks_us": []}, "anode_material": {"label": "음극재", "group": "midstream", "summary": "배터리 충전 시 리튬 이온을 저장하고 방전 시 배출하는 역할을 하며, 주로 흑연을 기반으로 합니다.", "market_trend": "", "outlook": "", "stocks_kr": [{"name": "포스코퓨처엠", "ticker": "003670.KS", "market": "KR", "operating_margin": 4.1}], "stocks_us": []}, "electrolyte": {"label": "전해액", "group": "midstream", "summary": "양극과 음극 사이에서 리튬 이온의 이동 통로 역할을 하는 액체로, 배터리의 성능과 안전성에 직접적인 영향을 줍니다.", "market_trend": "", "outlook": "", "stocks_kr": [{"name": "엔켐", "ticker": "348370.KQ", "market": "KR", "operating_margin": 1.2}, {"name": "솔브레인", "ticker": "357780.KQ", "market": "KR", "operating_margin": 10.5}], "stocks_us": []}, "separator": {"label": "분리막", "group": "midstream", "summary": "양극과 음극의 직접적인 접촉을 막아 단락을 방지하고 리튬 이온만 통과시키는 역할을 하는 핵심 안전 소재입니다.", "market_trend": "", "outlook": "", "stocks_kr": [{"name": "SK아이이테크놀로지", "ticker": "361610.KQ", "market": "KR", "operating_margin": 1.9}], "stocks_us": []}, "battery_module_pack_assembly": {"label": "배터리 모듈/팩 조립", "group": "midstream", "summary": "생산된 배터리 셀을 여러 개 묶어 모듈로 만들고, 이를 다시 외부 충격과 열로부터 보호하는 팩으로 조립합니다.", "market_trend": "", "outlook": "", "stocks_kr": [{"name": "LG에너지솔루션", "ticker": "373220.KQ", "market": "KR", "operating_margin": 6.3}, {"name": "현대모비스", "ticker": "012330.KS", "market": "KR", "operating_margin": 3.7}], "stocks_us": []}, "battery_equipment_process_tech": {"label": "배터리 장비/공정 기술", "group": "midstream", "summary": "이차전지 생산 라인의 핵심 장비와 공정 기술로, 생산 효율성과 수율, 비용 경쟁력을 좌우합니다.", "market_trend": "", "outlook": "", "stocks_kr": [{"name": "피엔티", "ticker": "137400.KQ", "market": "KR", "operating_margin": 10.1}, {"name": "원익피앤이", "ticker": "131390.KQ", "market": "KR", "operating_margin": 3.5}], "stocks_us": []}, "waste_battery_recycling": {"label": "폐배터리 재활용", "group": "midstream", "summary": "사용 후 수명이 다한 배터리에서 리튬, 니켈, 코발트 등 고가의 핵심 광물을 회수하여 재활용하는 산업입니다.", "market_trend": "", "outlook": "", "stocks_kr": [{"name": "성일하이텍", "ticker": "365340.KQ", "market": "KR", "operating_margin": 11.2}, {"name": "포스코홀딩스", "ticker": "005490.KS", "market": "KR", "operating_margin": 8.5}], "stocks_us": []}, "us_ira_legislation": {"label": "미국 IRA 법안", "group": "macro", "summary": "미국 내 전기차 및 배터리 생산을 장려하여 중국 의존도를 낮추고 자국 산업을 육성하는 정책입니다.", "market_trend": "", "outlook": "", "stocks_kr": [], "stocks_us": []}, "eu_crma_legislation": {"label": "유럽 CRMA 법안", "group": "macro", "summary": "유럽연합의 핵심원자재법으로, 역내 핵심 광물 공급망을 확보하고 순환경제를 촉진하여 전략적 자율성을 강화합니다.", "market_trend": "", "outlook": "", "stocks_kr": [], "stocks_us": []}, "carbon_neutrality_policy": {"label": "탄소 중립 정책", "group": "macro", "summary": "전 세계적으로 탄소 배출량을 제로화하려는 노력으로, 전기차, ESS 등 친환경 에너지 전환 수요를 촉진합니다.", "market_trend": "", "outlook": "", "stocks_kr": [], "stocks_us": []}, "global_supply_chain_reorganization": {"label": "글로벌 공급망 재편", "group": "macro", "summary": "지정학적 갈등과 보호무역주의 심화로 인해 기업들이 공급망을 다변화하고 자국화하는 추세입니다.", "market_trend": "", "outlook": "", "stocks_kr": [], "stocks_us": []}, "resource_nationalism": {"label": "자원 민족주의", "group": "macro", "summary": "주요 자원 보유국들이 자국 내 자원 개발 및 가공을 강화하고 수출을 통제하려는 경향으로, 배터리 핵심 광물을 확보하기 위한 지정학적 경쟁을 심화시킵니다.", "market_trend": "", "outlook": "", "stocks_kr": [], "stocks_us": []}, "lithium": {"label": "리튬", "group": "upstream", "summary": "이차전지의 핵심 원료로, 높은 에너지 밀도를 구현하는 데 필수적이며 가격 변동성이 큽니다.", "market_trend": "", "outlook": "", "stocks_kr": [{"name": "포스코홀딩스", "ticker": "005490.KS", "market": "KR", "operating_margin": 8.5}], "stocks_us": [{"name": "SQM", "ticker": "SQM", "market": "US", "operating_margin": 29.5}]}, "nickel_cobalt": {"label": "니켈/코발트", "group": "upstream", "summary": "양극재의 주 원료로, 니켈은 배터리 에너지 밀도를 높이고 코발트는 안정성을 향상시키며, 공급망 리스크가 높습니다.", "market_trend": "", "outlook": "", "stocks_kr": [{"name": "에코프로", "ticker": "086520.KQ", "market": "KR", "operating_margin": 2.2}], "stocks_us": []}, "graphite": {"label": "흑연", "group": "upstream", "summary": "음극재의 주 원료로, 리튬 이온을 안정적으로 저장하고 방출하는 역할을 하며, 대부분 중국에서 공급됩니다.", "market_trend": "", "outlook": "", "stocks_kr": [], "stocks_us": []}, "copper_foil": {"label": "동박", "group": "upstream", "summary": "배터리 음극에서 전자를 모으고 이동시키는 역할을 하는 얇은 구리막으로, 전기차 배터리 용량 증대에 필수적입니다.", "market_trend": "", "outlook": "", "stocks_kr": [{"name": "SKC", "ticker": "011790.KS", "market": "KR", "operating_margin": -1.9}, {"name": "솔루스첨단소재", "ticker": "336370.KQ", "market": "KR", "operating_margin": -13.0}], "stocks_us": []}, "mining_refining_technology": {"label": "광물 채굴/정제 기술", "group": "upstream", "summary": "배터리 핵심 광물을 효율적이고 친환경적으로 채굴 및 정제하는 기술로, 원가 경쟁력과 공급 안정성에 중요합니다.", "market_trend": "", "outlook": "", "stocks_kr": [], "stocks_us": []}, "power_supply_renewable_energy": {"label": "전력 공급/재생에너지", "group": "upstream", "summary": "배터리 생산 공정은 전력 소모가 크며, 친환경 재생에너지 사용은 탄소 배출 규제 대응에 필수적입니다.", "market_trend": "", "outlook": "", "stocks_kr": [], "stocks_us": []}, "electric_vehicle_market": {"label": "전기차 시장", "group": "downstream", "summary": "이차전지의 최대 수요처로, 각국 정부의 친환경 정책과 소비자들의 환경 인식이 성장을 견인하고 있습니다.", "market_trend": "", "outlook": "", "stocks_kr": [{"name": "현대차", "ticker": "005380.KS", "market": "KR", "operating_margin": 9.3}], "stocks_us": [{"name": "테슬라", "ticker": "TSLA", "market": "US", "operating_margin": 9.2}]}, "ess_market": {"label": "ESS 시장", "group": "downstream", "summary": "생산된 전력을 저장하고 필요한 시점에 공급하는 에너지 저장 시스템 시장으로, 재생에너지 확산과 함께 성장합니다.", "market_trend": "", "outlook": "", "stocks_kr": [{"name": "한화솔루션", "ticker": "009830.KS", "market": "KR", "operating_margin": 4.1}, {"name": "LS ELECTRIC", "ticker": "000620.KS", "market": "KR", "operating_margin": 9.5}], "stocks_us": []}, "ev_charging_infrastructure": {"label": "전기차 충전 인프라", "group": "downstream", "summary": "전기차 보급 확대를 위해 필수적인 충전소 및 관련 설비로, 접근성과 편의성이 시장 성장에 중요한 요소입니다.", "market_trend": "", "outlook": "", "stocks_kr": [{"name": "SK시그넷", "ticker": "426970.KQ", "market": "KR", "operating_margin": -2.5}], "stocks_us": []}, "urban_air_mobility": {"label": "도심항공모빌리티 (UAM)", "group": "downstream", "summary": "전기 동력을 기반으로 도심 상공을 활용하는 미래 이동 수단으로, 고성능 경량 배터리 기술이 핵심이며, 미래 모빌리티 서비스의 중요한 한 축을 담당합니다.", "market_trend": "", "outlook": "", "stocks_kr": [], "stocks_us": []}, "solid_state_battery": {"label": "전고체 배터리", "group": "substitute", "summary": "액체 전해액 대신 고체 전해질을 사용하여 에너지 밀도와 안전성을 획기적으로 높인 차세대 배터리입니다.", "market_trend": "", "outlook": "", "stocks_kr": [], "stocks_us": []}, "hydrogen_fuel_cell": {"label": "수소 연료전지", "group": "substitute", "summary": "수소와 산소의 화학 반응으로 전기를 생산하는 장치로, 전기차 및 발전용 에너지원으로서 이차전지와 경쟁합니다.", "market_trend": "", "outlook": "", "stocks_kr": [{"name": "두산퓨얼셀", "ticker": "336260.KS", "market": "KR", "operating_margin": 0.5}], "stocks_us": []}, "sodium_ion_battery": {"label": "나트륨 이온 배터리", "group": "substitute", "summary": "리튬보다 풍부한 나트륨을 사용하는 배터리로, 저렴한 가격이 장점이나 에너지 밀도가 낮아 특정 용도에서 이차전지와 경쟁합니다.", "market_trend": "", "outlook": "", "stocks_kr": [], "stocks_us": []}, "lfp_battery_technology_advancement": {"label": "LFP 배터리 기술 발전", "group": "substitute", "summary": "리튬인산철(LFP) 기반 배터리의 성능 개선으로, 저가형 전기차 및 ESS 시장에서 NCM/NCA 배터리와 경쟁이 심화됩니다.", "market_trend": "", "outlook": "", "stocks_kr": [], "stocks_us": [{"name": "CATL", "ticker": "300750.SZ", "market": "CN", "operating_margin": 10.3}]}, "long_duration_energy_storage_tech": {"label": "장주기 에너지 저장 기술", "group": "substitute", "summary": "레독스 흐름 배터리, 압축 공기 저장 등 리튬이온 배터리보다 장시간 에너지 저장이 가능한 기술로, 대규모 ESS 시장에서 경쟁합니다.", "market_trend": "", "outlook": "", "stocks_kr": [], "stocks_us": []}};
+  var GC={"macro": "#FFB347", "upstream": "#6BCF7F", "midstream": "#4ECDC4", "downstream": "#B39DDB", "substitute": "#F38181", "sector": "#FF6B35", "core": "#4ECDC4", "material": "#95E1D3"};
+  var GL={"macro": "\uac70\uc2dc/\uc815\ucc45", "upstream": "\uc6d0\uc790\uc7ac/\uc18c\uc7ac", "midstream": "\ud575\uc2ec \uc81c\uc870", "downstream": "\uc218\uc694\ucc98/\uc778\ud504\ub77c", "substitute": "\ub300\uccb4\uae30\uc220", "sector": "\uba54\uc778 \uc139\ud130", "core": "\ud575\uc2ec \uc0b0\uc5c5", "material": "\ubd80\ud488/\uc18c\uc7ac"};
+
+  /* 텍스트를 bullet 리스트 또는 단락으로 변환 */
+  function fmt(t){
+    if(!t)return'';
+    var lines=t.split(/\n/).map(function(l){return l.replace(/^[\s\-•*]+/,'').trim();}).filter(Boolean);
+    if(lines.length<2)return'<p style="margin:0;line-height:1.78">'+t+'</p>';
+    return'<ul style="margin:0;padding:0;list-style:none">'
+      +lines.map(function(l){
+        return'<li style="display:flex;gap:7px;margin-bottom:5px">'
+          +'<span style="color:#4ECDC4;flex-shrink:0;margin-top:2px">›</span>'
+          +'<span>'+l+'</span></li>';
+      }).join('')+'</ul>';
+  }
+
+  /* 종목 카드 렌더링 */
+  function renderStocks(list,elId){
+    var el=document.getElementById(elId);
+    if(!el)return;
+    if(!list||!list.length){el.innerHTML='<p style="color:#444;font-size:11px;margin:0">—</p>';return;}
+    el.innerHTML=list.map(function(s){
+      var m=s.operating_margin!=null?s.operating_margin.toFixed(1)+'%':'—';
+      var mc=(s.operating_margin!=null&&s.operating_margin>=0)?'#4ECDC4':'#F38181';
+      var tc=(s.ticker||'').replace(/\.K[SQ]$/,'');
+      var url=s.market==='KR'
+        ?'https://finance.naver.com/item/main.naver?code='+tc
+        :'https://finance.yahoo.com/quote/'+(s.ticker||'');
+      return'<a href="'+url+'" target="_blank" style="display:flex;justify-content:space-between;'
+        +'align-items:center;text-decoration:none;background:#ffffff07;border-radius:8px;'
+        +'padding:8px 11px;margin-bottom:5px;border:1px solid #ffffff0d;transition:background .15s"'
+        +' onmouseover="this.style.background='#ffffff12'" onmouseout="this.style.background='#ffffff07'">'
+        +'<span>'
+        +'<b style="color:#eee;font-size:13px">'+s.name+'</b><br>'
+        +'<span style="color:#555;font-size:11px">'+s.ticker+'</span>'
+        +'</span>'
+        +'<span style="color:'+mc+';font-weight:700;font-size:13px;white-space:nowrap">'+m+'</span>'
+        +'</a>';
+    }).join('');
+  }
+
+  function vis(id,show){
+    var el=document.getElementById(id);
+    if(el)el.style.display=show?'block':'none';
+  }
+
+  function _showPanel(nid){
+    var d=NI[nid]; if(!d)return;
+    /* badge */
+    var gc=GC[d.group]||'#888';
+    var b=document.getElementById('_np_badge');
+    b.textContent=GL[d.group]||d.group;
+    b.style.cssText='padding:3px 10px;border-radius:20px;font-size:10px;font-weight:700;'
+      +'letter-spacing:.6px;background:'+gc+'22;color:'+gc+';border:1px solid '+gc+'55';
+    /* 텍스트 섹션 */
+    document.getElementById('_np_label').textContent=d.label;
+    document.getElementById('_np_summary').innerHTML=fmt(d.summary||d.description||'');
+    document.getElementById('_np_trend').innerHTML=fmt(d.market_trend);
+    vis('_w_trend',!!d.market_trend);
+    document.getElementById('_np_outlook').innerHTML=fmt(d.outlook);
+    vis('_w_outlook',!!d.outlook);
+    /* 종목 섹션 */
+    renderStocks(d.stocks_kr,'_np_kr');
+    vis('_w_kr',!!(d.stocks_kr&&d.stocks_kr.length));
+    renderStocks(d.stocks_us,'_np_us');
+    vis('_w_us',!!(d.stocks_us&&d.stocks_us.length));
+    /* 패널 열기 */
+    var p=document.getElementById('_np');
+    p.scrollTop=0;
+    p.style.display='block';
+  }
+
+  /* window._visNet 에 network가 할당되면 클릭 핸들러 등록 */
+  (function poll(){
+    if(window._visNet){
+      window._visNet.on('click',function(p){
+        if(p.nodes&&p.nodes.length>0)_showPanel(String(p.nodes[0]));
+        else{var el=document.getElementById('_np');if(el)el.style.display='none';}
+      });
+    }else{setTimeout(poll,100);}
+  })();
+})();
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  var dbg = document.createElement('div');
+  dbg.id='_dbg';
+  dbg.style.cssText='position:fixed;left:10px;top:10px;background:red;color:white;padding:8px;z-index:99999;font-size:14px';
+  dbg.textContent='JS loaded';
+  document.body.appendChild(dbg);
+  
+  (function chk(){
+    if(window._visNet){
+      document.getElementById('_dbg').textContent='visNet found';
+      document.getElementById('_dbg').style.background='green';
+      window._visNet.on('click', function(p){
+        document.getElementById('_dbg').textContent='CLICKED nodes:'+JSON.stringify(p.nodes);
+        document.getElementById('_dbg').style.background='blue';
+      });
+    }else{
+      setTimeout(chk,200);
+    }
+  })();
+});
+</script></body>
+</html>

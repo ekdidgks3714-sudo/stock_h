@@ -1,0 +1,902 @@
+{
+  "sector_id": "shipbuilding_sector",
+  "sector_name": "조선",
+  "metadata": {
+    "created": "2026-05-03",
+    "source": "gemini_generated"
+  },
+  "nodes": [
+    {
+      "id": "shipbuilding_sector",
+      "label": "조선",
+      "level": 1,
+      "group": "sector",
+      "hidden": false,
+      "tooltip": {
+        "description": "선박 및 해양 구조물 설계, 건조, 수리 및 개조 산업.",
+        "stocks": [
+          {
+            "ticker": "009540.KS",
+            "name": "HD한국조선해양",
+            "market": "KS",
+            "operating_margin": 1.1
+          },
+          {
+            "ticker": "010140.KS",
+            "name": "삼성중공업",
+            "market": "KS",
+            "operating_margin": 1.5
+          },
+          {
+            "ticker": "042660.KS",
+            "name": "한화오션",
+            "market": "KS",
+            "operating_margin": 1.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "ship_design_engineering",
+      "label": "선박 설계 및\n엔지니어링",
+      "level": 2,
+      "group": null,
+      "hidden": false,
+      "tooltip": {
+        "description": "선박의 구조, 성능, 기능 등을 결정하고 설계 도면을 작성하는 과정.",
+        "stocks": [
+          {
+            "ticker": "329180.KS",
+            "name": "HD현대중공업",
+            "market": "KS",
+            "operating_margin": 0.1
+          },
+          {
+            "ticker": "010140.KS",
+            "name": "삼성중공업",
+            "market": "KS",
+            "operating_margin": 1.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "hull_construction",
+      "label": "선체 건조",
+      "level": 2,
+      "group": null,
+      "hidden": false,
+      "tooltip": {
+        "description": "강재 가공부터 블록 조립, 도장까지 선박의 뼈대를 만드는 과정.",
+        "stocks": [
+          {
+            "ticker": "009540.KS",
+            "name": "HD한국조선해양",
+            "market": "KS",
+            "operating_margin": 1.1
+          },
+          {
+            "ticker": "010140.KS",
+            "name": "삼성중공업",
+            "market": "KS",
+            "operating_margin": 1.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "outfitting_system_integration",
+      "label": "선박 의장 및\n시스템 통합",
+      "level": 2,
+      "group": null,
+      "hidden": false,
+      "tooltip": {
+        "description": "엔진, 발전기, 통신/항해 장비 등 선박 내부 시스템 설치 및 연결.",
+        "stocks": [
+          {
+            "ticker": "035250.KS",
+            "name": "HD현대인프라코어",
+            "market": "KS",
+            "operating_margin": 5.7
+          },
+          {
+            "ticker": "077970.KS",
+            "name": "STX엔진",
+            "market": "KS",
+            "operating_margin": 2.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "offshore_special_vessels",
+      "label": "해양플랜트 및\n특수선",
+      "level": 2,
+      "group": null,
+      "hidden": false,
+      "tooltip": {
+        "description": "석유/가스 시추 설비, FPSO, LNG-FSRU 및 잠수함 등 특수 목적 선박 건조.",
+        "stocks": [
+          {
+            "ticker": "010140.KS",
+            "name": "삼성중공업",
+            "market": "KS",
+            "operating_margin": 1.5
+          },
+          {
+            "ticker": "042660.KS",
+            "name": "한화오션",
+            "market": "KS",
+            "operating_margin": 1.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "ship_repair_conversion",
+      "label": "선박 수리 및\n개조",
+      "level": 2,
+      "group": null,
+      "hidden": false,
+      "tooltip": {
+        "description": "운항 중인 선박의 정비, 수리, 성능 개선 및 개조 서비스 제공.",
+        "stocks": [
+          {
+            "ticker": "010620.KS",
+            "name": "현대미포조선",
+            "market": "KS",
+            "operating_margin": 1.7
+          },
+          {
+            "ticker": "009540.KS",
+            "name": "HD한국조선해양",
+            "market": "KS",
+            "operating_margin": 1.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "shipbuilding_equipment_mfg",
+      "label": "조선 기자재 제조",
+      "level": 2,
+      "group": null,
+      "hidden": false,
+      "tooltip": {
+        "description": "선박 건조에 필요한 엔진, 프로펠러, 갑판 기계 등 핵심 부품 제조.",
+        "stocks": [
+          {
+            "ticker": "460930.KS",
+            "name": "현대힘스",
+            "market": "KS",
+            "operating_margin": 7.0
+          },
+          {
+            "ticker": "034300.KS",
+            "name": "케이프",
+            "market": "KS",
+            "operating_margin": 1.3
+          }
+        ]
+      }
+    },
+    {
+      "id": "cad_cam_software",
+      "label": "CAD/CAM 소프트웨어",
+      "level": 3,
+      "group": null,
+      "hidden": true,
+      "tooltip": {
+        "description": "선박 설계 및 생산 자동화를 위한 전문 소프트웨어.",
+        "stocks": [
+          {
+            "ticker": "269620.KS",
+            "name": "시스웍",
+            "market": "KS",
+            "operating_margin": -13.0
+          },
+          {
+            "ticker": "032190.KS",
+            "name": "다우데이타",
+            "market": "KS",
+            "operating_margin": 5.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "simulation_testing_tools",
+      "label": "시뮬레이션 및\n시험 장비",
+      "level": 3,
+      "group": null,
+      "hidden": true,
+      "tooltip": {
+        "description": "선박 성능, 안정성, 환경 영향 등을 가상으로 검증하는 장비.",
+        "stocks": [
+          {
+            "ticker": "090710.KS",
+            "name": "휴림로봇",
+            "market": "KS",
+            "operating_margin": -13.6
+          },
+          {
+            "ticker": "170790.KS",
+            "name": "파이오링크",
+            "market": "KS",
+            "operating_margin": 20.4
+          }
+        ]
+      }
+    },
+    {
+      "id": "steel_plates",
+      "label": "선박용 후판",
+      "level": 3,
+      "group": null,
+      "hidden": true,
+      "tooltip": {
+        "description": "선박의 외벽 및 내부 구조를 이루는 고장력 강판.",
+        "stocks": [
+          {
+            "ticker": "005490.KS",
+            "name": "포스코홀딩스",
+            "market": "KS",
+            "operating_margin": 6.4
+          },
+          {
+            "ticker": "004020.KS",
+            "name": "현대제철",
+            "market": "KS",
+            "operating_margin": 2.1
+          },
+          {
+            "ticker": "001230.KS",
+            "name": "동국제강",
+            "market": "KS",
+            "operating_margin": 7.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "welding_robotics",
+      "label": "용접 로봇 및\n자동화 설비",
+      "level": 3,
+      "group": null,
+      "hidden": true,
+      "tooltip": {
+        "description": "선박 블록 조립 및 용접 작업의 효율성을 높이는 장비.",
+        "stocks": [
+          {
+            "ticker": "460930.KS",
+            "name": "현대힘스",
+            "market": "KS",
+            "operating_margin": 7.0
+          },
+          {
+            "ticker": "117730.KS",
+            "name": "티로보틱스",
+            "market": "KS",
+            "operating_margin": -18.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "coatings_paints",
+      "label": "선박 도료 및\n코팅제",
+      "level": 3,
+      "group": null,
+      "hidden": true,
+      "tooltip": {
+        "description": "선체 부식 방지 및 미관 개선을 위한 특수 도료.",
+        "stocks": [
+          {
+            "ticker": "002380.KS",
+            "name": "KCC",
+            "market": "KS",
+            "operating_margin": 3.5
+          },
+          {
+            "ticker": "000390.KS",
+            "name": "삼화페인트",
+            "market": "KS",
+            "operating_margin": 0.1
+          },
+          {
+            "ticker": "090430.KS",
+            "name": "노루페인트",
+            "market": "KS",
+            "operating_margin": 3.8
+          }
+        ]
+      }
+    },
+    {
+      "id": "marine_engines",
+      "label": "선박용 엔진",
+      "level": 3,
+      "group": null,
+      "hidden": true,
+      "tooltip": {
+        "description": "선박의 추진력을 제공하는 핵심 동력 장치.",
+        "stocks": [
+          {
+            "ticker": "035250.KS",
+            "name": "HD현대인프라코어",
+            "market": "KS",
+            "operating_margin": 5.7
+          },
+          {
+            "ticker": "077970.KS",
+            "name": "STX엔진",
+            "market": "KS",
+            "operating_margin": 2.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "navigation_communication",
+      "label": "항해 및\n통신 장비",
+      "level": 3,
+      "group": null,
+      "hidden": true,
+      "tooltip": {
+        "description": "선박의 안전 운항 및 외부와의 정보 교환을 위한 장비.",
+        "stocks": [
+          {
+            "ticker": "065570.KS",
+            "name": "삼영이엔씨",
+            "market": "KS",
+            "operating_margin": 11.2
+          },
+          {
+            "ticker": "041020.KS",
+            "name": "인프라웨어",
+            "market": "KS",
+            "operating_margin": -2.3
+          }
+        ]
+      }
+    },
+    {
+      "id": "pumps_valves_piping",
+      "label": "펌프, 밸브 및\n배관",
+      "level": 3,
+      "group": null,
+      "hidden": true,
+      "tooltip": {
+        "description": "선박 내 유체 이동 및 제어를 위한 설비.",
+        "stocks": [
+          {
+            "ticker": "062970.KS",
+            "name": "피케이밸브",
+            "market": "KS",
+            "operating_margin": 10.7
+          },
+          {
+            "ticker": "013030.KS",
+            "name": "하이록코리아",
+            "market": "KS",
+            "operating_margin": 18.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "subsea_equipment",
+      "label": "해저 장비",
+      "level": 3,
+      "group": null,
+      "hidden": true,
+      "tooltip": {
+        "description": "해양 시추 및 생산을 위한 심해저 탐사 및 설치 장비.",
+        "stocks": [
+          {
+            "ticker": "017960.KS",
+            "name": "한국카본",
+            "market": "KS",
+            "operating_margin": 7.4
+          },
+          {
+            "ticker": "042660.KS",
+            "name": "한화오션",
+            "market": "KS",
+            "operating_margin": 1.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "control_automation_systems",
+      "label": "제어 및\n자동화 시스템",
+      "level": 3,
+      "group": null,
+      "hidden": true,
+      "tooltip": {
+        "description": "해양플랜트의 복잡한 공정을 제어하고 효율적으로 운영하는 시스템.",
+        "stocks": [
+          {
+            "ticker": "267260.KS",
+            "name": "현대일렉트릭",
+            "market": "KS",
+            "operating_margin": 7.7
+          },
+          {
+            "ticker": "000620.KS",
+            "name": "LS ELECTRIC",
+            "market": "KS",
+            "operating_margin": 6.9
+          }
+        ]
+      }
+    },
+    {
+      "id": "repair_dock_facilities",
+      "label": "수리 도크 및\n설비",
+      "level": 3,
+      "group": null,
+      "hidden": true,
+      "tooltip": {
+        "description": "선박을 입거시켜 수리, 정비, 개조 작업을 수행하는 시설.",
+        "stocks": [
+          {
+            "ticker": "010620.KS",
+            "name": "현대미포조선",
+            "market": "KS",
+            "operating_margin": 1.7
+          },
+          {
+            "ticker": "009540.KS",
+            "name": "HD한국조선해양",
+            "market": "KS",
+            "operating_margin": 1.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "diagnostic_inspection_tools",
+      "label": "진단 및\n검사 장비",
+      "level": 3,
+      "group": null,
+      "hidden": true,
+      "tooltip": {
+        "description": "선박의 결함 및 성능을 비파괴적으로 진단하고 검사하는 장비.",
+        "stocks": [
+          {
+            "ticker": "064290.KS",
+            "name": "인텍플러스",
+            "market": "KS",
+            "operating_margin": 11.8
+          },
+          {
+            "ticker": "254120.KS",
+            "name": "자비스",
+            "market": "KS",
+            "operating_margin": -12.7
+          }
+        ]
+      }
+    },
+    {
+      "id": "propulsion_systems",
+      "label": "추진 시스템",
+      "level": 3,
+      "group": null,
+      "hidden": true,
+      "tooltip": {
+        "description": "선박의 속도와 방향을 제어하는 프로펠러, 스러스터 등.",
+        "stocks": [
+          {
+            "ticker": "017960.KS",
+            "name": "한국카본",
+            "market": "KS",
+            "operating_margin": 7.4
+          },
+          {
+            "ticker": "077970.KS",
+            "name": "STX엔진",
+            "market": "KS",
+            "operating_margin": 2.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "deck_machinery",
+      "label": "갑판 기계",
+      "level": 3,
+      "group": null,
+      "hidden": true,
+      "tooltip": {
+        "description": "선박의 계류, 하역, 구명정 작동 등을 위한 갑판 위 기계 장비.",
+        "stocks": [
+          {
+            "ticker": "054620.KS",
+            "name": "삼영엠텍",
+            "market": "KS",
+            "operating_margin": 3.0
+          },
+          {
+            "ticker": "365850.KS",
+            "name": "하이에어코리아",
+            "market": "KS",
+            "operating_margin": 4.8
+          }
+        ]
+      }
+    },
+    {
+      "id": "living_quarter_materials",
+      "label": "거주 구역 자재",
+      "level": 3,
+      "group": null,
+      "hidden": true,
+      "tooltip": {
+        "description": "선실, 주방, 화장실 등 선원 및 승객의 생활 공간에 사용되는 자재.",
+        "stocks": [
+          {
+            "ticker": "099470.KS",
+            "name": "동방선기",
+            "market": "KS",
+            "operating_margin": -6.7
+          },
+          {
+            "ticker": "170030.KS",
+            "name": "현대공업",
+            "market": "KS",
+            "operating_margin": 2.8
+          }
+        ]
+      }
+    },
+    {
+      "id": "autonomous_ship_tech",
+      "label": "자율운항 선박 기술",
+      "level": 4,
+      "group": "substitute",
+      "hidden": false,
+      "tooltip": {
+        "description": "인공지능 기반으로 스스로 운항, 장애물 회피, 최적 경로를 결정하는 기술.",
+        "stocks": [
+          {
+            "ticker": "011200.KS",
+            "name": "HMM",
+            "market": "KS",
+            "operating_margin": 15.0
+          },
+          {
+            "ticker": "018260.KS",
+            "name": "삼성SDS",
+            "market": "KS",
+            "operating_margin": 6.9
+          }
+        ]
+      }
+    },
+    {
+      "id": "eco_low_carbon_ships",
+      "label": "친환경/저탄소\n연료 선박",
+      "level": 4,
+      "group": "substitute",
+      "hidden": false,
+      "tooltip": {
+        "description": "LNG, 메탄올, 암모니아, 수소 등 친환경 연료를 사용하는 선박 기술.",
+        "stocks": [
+          {
+            "ticker": "009540.KS",
+            "name": "HD한국조선해양",
+            "market": "KS",
+            "operating_margin": 1.1
+          },
+          {
+            "ticker": "336260.KS",
+            "name": "두산퓨얼셀",
+            "market": "KS",
+            "operating_margin": -13.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "modular_construction",
+      "label": "모듈러 건조 공법",
+      "level": 4,
+      "group": "substitute",
+      "hidden": false,
+      "tooltip": {
+        "description": "선박을 여러 개의 대형 모듈로 나누어 육상에서 제작 후 조립하는 공법.",
+        "stocks": [
+          {
+            "ticker": "460930.KS",
+            "name": "현대힘스",
+            "market": "KS",
+            "operating_margin": 7.0
+          },
+          {
+            "ticker": "010140.KS",
+            "name": "삼성중공업",
+            "market": "KS",
+            "operating_margin": 1.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "smart_yard_digital_twin",
+      "label": "스마트 야드/\n디지털 트윈",
+      "level": 4,
+      "group": "substitute",
+      "hidden": false,
+      "tooltip": {
+        "description": "조선소 전 공정을 디지털화하고 가상 모델로 시뮬레이션하여 효율을 극대화하는 기술.",
+        "stocks": [
+          {
+            "ticker": "267250.KS",
+            "name": "HD현대",
+            "market": "KS",
+            "operating_margin": 2.1
+          },
+          {
+            "ticker": "032850.KS",
+            "name": "비트컴퓨터",
+            "market": "KS",
+            "operating_margin": 10.6
+          }
+        ]
+      }
+    },
+    {
+      "id": "offshore_wind_vessels",
+      "label": "해상풍력 터빈\n설치선",
+      "level": 4,
+      "group": "substitute",
+      "hidden": false,
+      "tooltip": {
+        "description": "해상풍력 발전 터빈 설치 및 유지보수에 특화된 선박 건조.",
+        "stocks": [
+          {
+            "ticker": "010140.KS",
+            "name": "삼성중공업",
+            "market": "KS",
+            "operating_margin": 1.5
+          },
+          {
+            "ticker": "100090.KS",
+            "name": "SK오션플랜트",
+            "market": "KS",
+            "operating_margin": 2.2
+          }
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "shipbuilding_sector",
+      "to": "ship_design_engineering",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "shipbuilding_sector",
+      "to": "hull_construction",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "shipbuilding_sector",
+      "to": "outfitting_system_integration",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "shipbuilding_sector",
+      "to": "offshore_special_vessels",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "shipbuilding_sector",
+      "to": "ship_repair_conversion",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "shipbuilding_sector",
+      "to": "shipbuilding_equipment_mfg",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "ship_design_engineering",
+      "to": "cad_cam_software",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "ship_design_engineering",
+      "to": "simulation_testing_tools",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "hull_construction",
+      "to": "steel_plates",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "hull_construction",
+      "to": "welding_robotics",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "hull_construction",
+      "to": "coatings_paints",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "outfitting_system_integration",
+      "to": "marine_engines",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "outfitting_system_integration",
+      "to": "navigation_communication",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "outfitting_system_integration",
+      "to": "pumps_valves_piping",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "offshore_special_vessels",
+      "to": "subsea_equipment",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "offshore_special_vessels",
+      "to": "control_automation_systems",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "ship_repair_conversion",
+      "to": "repair_dock_facilities",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "ship_repair_conversion",
+      "to": "diagnostic_inspection_tools",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "shipbuilding_equipment_mfg",
+      "to": "propulsion_systems",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "shipbuilding_equipment_mfg",
+      "to": "deck_machinery",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "shipbuilding_equipment_mfg",
+      "to": "living_quarter_materials",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "steel_plates",
+      "to": "welding_robotics",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "marine_engines",
+      "to": "propulsion_systems",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "pumps_valves_piping",
+      "to": "marine_engines",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "control_automation_systems",
+      "to": "marine_engines",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "cad_cam_software",
+      "to": "welding_robotics",
+      "type": "regular",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "ship_design_engineering",
+      "to": "autonomous_ship_tech",
+      "type": "substitute",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "hull_construction",
+      "to": "modular_construction",
+      "type": "substitute",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "outfitting_system_integration",
+      "to": "eco_low_carbon_ships",
+      "type": "substitute",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "ship_repair_conversion",
+      "to": "smart_yard_digital_twin",
+      "type": "substitute",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "shipbuilding_equipment_mfg",
+      "to": "eco_low_carbon_ships",
+      "type": "substitute",
+      "label": null,
+      "weight": 2
+    },
+    {
+      "from": "offshore_special_vessels",
+      "to": "offshore_wind_vessels",
+      "type": "substitute",
+      "label": null,
+      "weight": 2
+    }
+  ]
+}
